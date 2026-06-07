@@ -141,3 +141,55 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+__MACOSX/
+
+# Editors / IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+
+# WebExtension build / release artifacts
+web-ext-artifacts/
+*.xpi
+*.zip
+
+# Local extension runtime files
+.web-extension-id
+
+# Local build / packaging folders
+artifacts/
+artifact/
+release/
+releases/
+packages/
+package/
+tmp/
+temp/
+work/
+*_work/
+*_audit/
+audit*/
+*_debug/
+
+# Local validation / generated reports
+web-ext-report.json
+amo-validation*.json
+validation-report*.json
+
+# Local backups
+*.bak
+*.backup
+*.orig
+*.rej
