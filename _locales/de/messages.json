@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Was in about:config aktiviert werden sollte"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Öffnen Sie <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Suchen Sie <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> und setzen Sie den Wert auf <code>true</code>, wenn auch angeheftete Tabs bei Bedarf wiederhergestellt werden sollen."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Suchen Sie <code>browser.sessionstore.restore_on_demand</code> und setzen Sie den Wert auf <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Konnte nicht Stummschalten Tabs mit Ton: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Stummschalten Tabs mit Ton: $changed$, fehlgeschlagen: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Stummschalten Tabs mit Ton: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatisches Entladen nach Zeit"
+  },
+  "autoDiscardSection": {
+    "message": "Automatisches Entladen"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Laden Tabs im fokussierten Fenster"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Browser-Inaktivitätszeit vor dem Entladen"
+  },
+  "checkPeriodMinutes": {
+    "message": "Häufigkeit der Tab-Prüfung"
+  },
+  "checkTabsSection": {
+    "message": "Tab-Prüfungen"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Abbrechen Tab-Laden in diesem Fenster"
+  },
+  "contextClearAllProtections": {
+    "message": "Schutz vor dem Entladen von allen Tabs entfernen"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Alle inaktiven Tabs entladen"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Alle inaktiven ungeschützten Tabs entladen"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Entladen inaktive Tabs in diesem Fenster"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Inaktive Tabs in anderen Fenstern entladen"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Entladen inaktive ungeschützte Tabs in diesem Fenster"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Entladen Tabs mit Ton in diesem Fenster"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Entladen inaktive ungeschützte Tabs in anderen Fenstern"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Laden alle Tabs in diesem Fenster"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Stummschalten Tabs mit Ton in diesem Fenster"
+  },
+  "contextSettingTurnOff": {
+    "message": "Ausschalten"
+  },
+  "contextSettingTurnOn": {
+    "message": "Einschalten"
+  },
+  "contextSettings": {
+    "message": "Einstellungen…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Schutz für diesen Tab umschalten"
+  },
+  "currentTabProtection": {
+    "message": "Diesen Tab nicht entladen"
+  },
+  "currentTabUnprotection": {
+    "message": "Entladen dieses Tabs erlauben"
+  },
+  "discardAfterMinutes": {
+    "message": "Zeit, um einen Tab im Speicher zu behalten"
+  },
+  "discardProtectionSection": {
+    "message": "Schutz vor Tab-Entladung"
+  },
+  "discardedCount": {
+    "message": "Entladen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Fertig"
+  },
+  "errorDetails": {
+    "message": "Fehler. Details befinden sich in der Konsole der Erweiterung."
+  },
+  "extensionDescription": {
+    "message": "Erweiterter Tab-Ruhezustand für Firefox mit einem datenschutzorientierten Design."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Allgemeine Informationen"
+  },
+  "generalInfoParagraph1": {
+    "message": "Erweiterter Tab-Ruhezustand für Firefox mit einem datenschutzorientierten Design."
+  },
+  "generalInfoParagraph2": {
+    "message": "Die Erweiterung nutzt den eingebauten Mechanismus des Browsers zum Entladen von Tabs aus dem Speicher: Der Tab wird nicht geschlossen, bleibt in der Tableiste und wird erneut geladen, wenn Sie zu ihm zurückkehren."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Das zeitbasierte automatische Entladen entlädt Tabs, die länger inaktiv waren als die ausgewählte Zeit, in der ein Tab im Speicher bleiben soll."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Das tatsächliche Entladen erfolgt bei der nächsten automatischen Tab-Prüfung."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Der Tab-Schutz verhindert das automatische und manuelle Entladen dieses Tabs während der aktuellen Browsersitzung."
+  },
+  "howItWorksHeading": {
+    "message": "Hauptmodi"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Das Limit für Tabs im Speicher zählt die aktuell geladenen Tabs und entlädt alte inaktive Tabs, wenn die Anzahl der geladenen Tabs das ausgewählte Limit überschreitet."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Die Häufigkeit der Tab-Prüfung beeinflusst sowohl das zeitbasierte automatische Entladen als auch das Limit für geladene Tabs."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Ein kürzeres Intervall lässt die Erweiterung schneller reagieren; ein längeres Intervall führt Hintergrundprüfungen seltener aus."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Wenn der Browser die Ausführung der Erweiterung in privaten Fenstern erlaubt, wird die Einstellung „Private Tabs nicht entladen“ angezeigt."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Wenn der Zugriff auf private Fenster nicht erlaubt ist, kann die Erweiterung private Tabs nicht sehen oder verwalten und blendet diese Einstellung in der Oberfläche aus."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Aktive und geschützte Tabs zählen zum Limit, werden aber nicht entladen."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Schutzregeln haben Vorrang vor dem Limit für geladene Tabs. Wenn die Anzahl geschützter geladener Tabs höher ist als das gewählte Limit, können mehr Tabs geladen bleiben als der Limitwert."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Dieser Schutz bleibt beim Aktivieren oder Deaktivieren von Erweiterungsmodi erhalten, wird aber beim Neustart des Browsers zurückgesetzt."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Fenster- und Fokus-Entladung kann inaktive Tabs aus minimierten Fenstern entladen und nachdem der Browser für die gewählte Inaktivitätszeit nicht fokussiert war."
+  },
+  "infoMessagePrefix": {
+    "message": "Hinweis:"
+  },
+  "infoTab": {
+    "message": "Informationen"
+  },
+  "interfaceSection": {
+    "message": "Oberfläche"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Die Erweiterung kann den aktiven Tab eines Fensters nicht entladen. Wenn mehrere Fenster geöffnet sind, hat jedes Fenster seinen eigenen aktiven Tab, der geladen bleiben kann."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Wenn ein Tab vom Browser oder einer anderen Erweiterung als vor automatischem Entladen geschützt markiert wurde, überspringt HiberTab ihn in automatischen und sanften Modi immer."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Dafür gibt es keine separate Einstellung: Dieses technische Kennzeichen wird als Tab-Schutz behandelt. Der strikte manuelle Befehl bleibt eine ausdrückliche erzwungene Aktion des Benutzers."
+  },
+  "limitationsHeading": {
+    "message": "Einschränkungen"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Die Erweiterung liest keine Seiteninhalte und prüft keine Formularfelder: Wenn der Browser das Entladen eines Tabs verweigert, merkt sich die Erweiterung nur die technische Tab-ID und versucht es nicht erneut, bis Sie zu diesem Tab zurückkehren, ihn schließen oder den Browser neu starten."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Die Erweiterung begrenzt den Speicher nicht in Megabyte. Stattdessen arbeitet sie mit verständlichen Regeln: Zeit, um einen Tab im Speicher zu behalten, und Limit geladener Tabs."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Die Erweiterung zeigt keine Liste geschützter Tabs mit Adressen oder Titeln an, weil sie keine URLs oder Tab-Titel liest."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Stattdessen zeigt die Erweiterung die Anzahl der geschützten Tabs an und stellt Befehle bereit, um einen Tab zu schützen oder den Schutz von allen Tabs zu entfernen."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Einige Tabs können das Entladen verweigern, wenn der Browser sie als nicht sicher entladbar einstuft, zum Beispiel wegen beforeunload, nicht gespeicherter Daten oder besonderem Seitenverhalten."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Dies gilt auch für minimierte oder nicht fokussierte Fenster: HiberTab kann dort inaktive Tabs entladen, aber der Browser erlaubt nicht, den aktiven Tab dieses Fensters zu entladen."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Tab-Laden abgebrochen — gestartet: $started$, fehlgeschlagen: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Tab-Laden abgebrochen — gestartet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Konnte nicht Tab-Laden: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Tab-Laden — gestartet: $started$, fehlgeschlagen: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Tab-Laden — gestartet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Wenn der Befehl aus dem Kontextmenü eines Tabs ausgeführt wird, bleibt auch der Tab geladen, über den das Menü geöffnet wurde."
+  },
+  "manualDiscardHeading": {
+    "message": "Manuelle Steuerung"
+  },
+  "manualHardParagraph": {
+    "message": "Der Befehl „Alle inaktiven Tabs entladen“ ist ein harter manueller Entladebefehl: Er kann angeheftete Tabs, Tabs mit Audio und Tabs entladen, die vom Browser als vor automatischem Entladen geschützt markiert wurden, wenn der Browser dies zulässt."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Aktive Tabs, bereits entladene Tabs, private Tabs bei deaktiviertem privatem Entladen, manuell geschützte Tabs und Tabs, deren Entladen der Browser bereits verweigert hat, werden dennoch nicht berührt."
+  },
+  "manualSoftParagraph": {
+    "message": "Der Befehl „Alle inaktiven ungeschützten Tabs entladen“ ist ein sanfter manueller Entladebefehl: Er respektiert zusätzlich die Einstellungen „Schutz vor dem Entladen“ und überspringt immer Tabs, die vom Browser oder einer anderen Erweiterung als vor automatischem Entladen geschützt markiert wurden."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limit geladener Tabs"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limit für Tabs im Speicher"
+  },
+  "noAudibleTabsFound": {
+    "message": "Keine Tabs mit Ton gefunden"
+  },
+  "noTabLoadingInWindow": {
+    "message": "In diesem Fenster läuft kein Tab-Laden"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Keine entladenen Tabs gefunden"
+  },
+  "offShort": {
+    "message": "Aus"
+  },
+  "openFullSettings": {
+    "message": "Vollständige Einstellungen öffnen"
+  },
+  "openOptions": {
+    "message": "Einstellungen"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — Einstellungen"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — Einstellungen",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Einstellungen konnten nicht gespeichert werden. Details befinden sich in der Konsole der Erweiterung."
+  },
+  "optionsSubtitle": {
+    "message": "Erweiterter Tab-Ruhezustand für Firefox mit einem datenschutzorientierten Design."
+  },
+  "popupCommandsTab": {
+    "message": "Befehle"
+  },
+  "popupStatusLoading": {
+    "message": "Status wird geladen…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Entladen alle Tabs"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Entladen alle ungeschützten Tabs"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Entladen Tabs in diesem Fenster"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Entladen Tabs in anderen Fenstern"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Entladen alle ungeschützten Tabs in diesem Fenster"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Entladen Tabs mit Ton in diesem Fenster"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Entladen alle ungeschützten Tabs in anderen Fenstern"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Popup-Bereiche"
+  },
+  "privacyHeading": {
+    "message": "Datenschutz"
+  },
+  "privacyNoAllSites": {
+    "message": "Keine Berechtigung zum Zugriff auf alle Websites."
+  },
+  "privacyNoContent": {
+    "message": "Kein Zugriff auf Seiteninhalte oder Website-Daten."
+  },
+  "privacyNoContentScripts": {
+    "message": "Keine Inhaltsskripte und kein in Seiten injizierter Code."
+  },
+  "privacyNoHistory": {
+    "message": "Kein Zugriff auf den Browserverlauf."
+  },
+  "privacyNoUrls": {
+    "message": "Kein Zugriff auf URLs, Tab-Titel oder Website-Symbole."
+  },
+  "privacyParagraph1": {
+    "message": "Die Erweiterung verwendet nur minimale Berechtigungen für Timer, Kontextmenüs und das Speichern von Einstellungen."
+  },
+  "privacyParagraph2": {
+    "message": "Sie arbeitet mit dem technischen Tab-Zustand und speichert nur Einstellungen, temporäre Tab-IDs und Zeitstempel, die zum Entladen und Schützen von Tabs benötigt werden."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Kürzlich verwendete Tabs nicht entladen"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Anzahl der kürzlich verwendeten Tabs, die geladen bleiben"
+  },
+  "protectionCleared": {
+    "message": "Schutz entfernt"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Empfohlene about:config-Einstellungen"
+  },
+  "resetDefaults": {
+    "message": "Auf Standardwerte zurücksetzen"
+  },
+  "settingsTab": {
+    "message": "Einstellungen"
+  },
+  "showInContextMenu": {
+    "message": "Im Tab-Kontextmenü anzeigen"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Tabs im aktiven Fenster nicht aus dem Speicher freigeben"
+  },
+  "skipAudibleTabs": {
+    "message": "Tabs mit Audio nicht entladen"
+  },
+  "skipPinnedTabs": {
+    "message": "Angeheftete Tabs nicht entladen"
+  },
+  "skipPrivateTabs": {
+    "message": "Private Tabs nicht entladen"
+  },
+  "startupHeading": {
+    "message": "Laden inaktiver Tabs beim Browserstart deaktivieren"
+  },
+  "startupIntroParagraph1": {
+    "message": "Wenn der Browser beim Start viele Fenster und Tabs wiederherstellt, können Sie das Laden inaktiver Tabs beim Start in den Browsereinstellungen deaktivieren."
+  },
+  "startupIntroParagraph2": {
+    "message": "Inaktive Hintergrund-Tabs bleiben dann in der Tableiste, laden ihren Inhalt aber erst, wenn Sie sie auswählen."
+  },
+  "startupLoadingTab": {
+    "message": "Laden beim Start"
+  },
+  "startupRulesHeading": {
+    "message": "Wie dies mit den Regeln der Erweiterung zusammenarbeitet"
+  },
+  "startupRulesParagraph1": {
+    "message": "Die Einstellungen „Schutz vor dem Entladen“ funktionieren nach dem Start des Browsers weiterhin für automatisches und sanftes manuelles Entladen."
+  },
+  "startupRulesParagraph2": {
+    "message": "Sie ersetzen die Tab-Wiederherstellung bei Bedarf nicht, sondern ergänzen sie während der normalen Browsernutzung."
+  },
+  "startupRulesParagraph3": {
+    "message": "Wenn der Browser beim Start trotzdem inaktive Tabs lädt, prüfen Sie diese beiden <code>about:config</code>-Einstellungen und die Einstellungen des Browsers zur Wiederherstellung der vorherigen Sitzung."
+  },
+  "statsDisabled": {
+    "message": "Automatisches Entladen: aus, Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Geladen $loaded$, Entladen $unloaded$, Geschützt $protected$, Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Tab-Prüfung"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Tab-Laden läuft bereits"
+  },
+  "tabLoadingCanceled": {
+    "message": "Tab-Laden abgebrochen"
+  },
+  "tabLoadingSection": {
+    "message": "Tab-Laden"
+  },
+  "tabUnloadingSection": {
+    "message": "Entladen inaktiver Tabs"
+  },
+  "tabs100Label": {
+    "message": "100 Tabs"
+  },
+  "tabs10Label": {
+    "message": "10 Tabs"
+  },
+  "tabs150Label": {
+    "message": "150 Tabs"
+  },
+  "tabs15Label": {
+    "message": "15 Tabs"
+  },
+  "tabs200Label": {
+    "message": "200 Tabs"
+  },
+  "tabs20Label": {
+    "message": "20 Tabs"
+  },
+  "tabs300Label": {
+    "message": "300 Tabs"
+  },
+  "tabs30Label": {
+    "message": "30 Tabs"
+  },
+  "tabs400Label": {
+    "message": "400 Tabs"
+  },
+  "tabs40Label": {
+    "message": "40 Tabs"
+  },
+  "tabs500Label": {
+    "message": "500 Tabs"
+  },
+  "tabs50Label": {
+    "message": "50 Tabs"
+  },
+  "tabs600Label": {
+    "message": "600 Tabs"
+  },
+  "tabs60Label": {
+    "message": "60 Tabs"
+  },
+  "tabs700Label": {
+    "message": "700 Tabs"
+  },
+  "tabs70Label": {
+    "message": "70 Tabs"
+  },
+  "tabs80Label": {
+    "message": "80 Tabs"
+  },
+  "tabs90Label": {
+    "message": "90 Tabs"
+  },
+  "tabsCount": {
+    "message": "$count$ Tabs",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Einstellungsbereiche"
+  },
+  "time10Label": {
+    "message": "10 Minuten"
+  },
+  "time10Menu": {
+    "message": "10 Min."
+  },
+  "time15Label": {
+    "message": "15 Minuten"
+  },
+  "time15Menu": {
+    "message": "15 Min."
+  },
+  "time1Label": {
+    "message": "1 Minute"
+  },
+  "time1Menu": {
+    "message": "1 Min."
+  },
+  "time20Label": {
+    "message": "20 Minuten"
+  },
+  "time20Menu": {
+    "message": "20 Min."
+  },
+  "time2Label": {
+    "message": "2 Minuten"
+  },
+  "time2Menu": {
+    "message": "2 Min."
+  },
+  "time30Label": {
+    "message": "30 Minuten"
+  },
+  "time30Menu": {
+    "message": "30 Min."
+  },
+  "time5Label": {
+    "message": "5 Minuten"
+  },
+  "time5Menu": {
+    "message": "5 Min."
+  },
+  "time60Label": {
+    "message": "60 Minuten"
+  },
+  "time60Menu": {
+    "message": "60 Min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 Minuten"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 Min."
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Entladen inaktive Tabs in minimierten Fenstern"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Entladen inaktive Tabs wenn der Browser nicht fokussiert ist"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Warum die Erweiterung dies nicht selbst umschalten kann"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Diese Einstellungen gehören zu den internen Sitzungswiederherstellungs-Einstellungen des Browsers."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Eine normale WebExtension kann Werte in <code>about:config</code> nicht frei ändern und nicht eingreifen, bevor der Sitzungswiederherstellungs-Mechanismus des Browsers startet."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Deshalb zeigt HiberTab keinen Schalter an, der diese Einstellung nicht ändern könnte."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Der echte Schutz vor dem Laden muss manuell in den Browsereinstellungen aktiviert werden. Nach dem Start des Browsers verwaltet die Erweiterung das Entladen von Tabs weiterhin nach ihren eigenen Regeln."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Fenster- und Fokus-Entladung"
+  },
+  "windowTabsProtection": {
+    "message": "Nicht entladen Tabs in diesem Fenster"
+  },
+  "windowTabsUnprotection": {
+    "message": "Entladen erlauben für Tabs in diesem Fenster"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Stummschaltung aufheben für stummgeschaltete Tabs in diesem Fenster"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Konnte nicht Stummschaltung aufheben für stummgeschaltete Tabs: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Stummschaltung aufheben für stummgeschaltete Tabs: $changed$, fehlgeschlagen: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Stummschaltung aufheben für stummgeschaltete Tabs: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Keine stummgeschalteten Tabs in diesem Fenster gefunden"
+  },
+  "hotkeysTab": {
+    "message": "Tastenkürzel"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Bezeichnung"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Tastenkürzel"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Nicht festgelegt"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Tastenkürzel-Einstellungen sind in diesem Browser nicht verfügbar."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Entladen alle Tabs"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Entladen alle ungeschützten Tabs"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Entladen inaktive Tabs im fokussierten Fenster"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Entladen inaktive ungeschützte Tabs im fokussierten Fenster"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Entladen Tabs mit Ton im fokussierten Fenster"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Entladen inaktive Tabs in anderen Fenstern"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Entladen inaktive ungeschützte Tabs in anderen Fenstern"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Laden alle Tabs im fokussierten Fenster"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Abbrechen Tab-Laden im fokussierten Fenster"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Stummschalten Tabs mit Ton im fokussierten Fenster"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Stummschaltung aufheben für stummgeschaltete Tabs im fokussierten Fenster"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Entladeschutz für diesen Tab umschalten"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Umschalten Schutz vor Tab-Entladung im fokussierten Fenster"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Löschen Schutz vor Tab-Entladung"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Öffnen Sie HiberTab Einstellungen"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Aktionen"
+  },
+  "hotkeysChange": {
+    "message": "Ändern"
+  },
+  "hotkeysClear": {
+    "message": "Löschen"
+  },
+  "hotkeysCancel": {
+    "message": "Abbrechen"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Neues Tastenkürzel drücken…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Tastenkürzel gespeichert."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Tastenkürzel gelöscht."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Das Bearbeiten von Tastenkürzeln ist in diesem Browser nicht verfügbar."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Tastenkürzel konnte nicht gespeichert werden. Versuchen Sie ein anderes."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Drücken Sie ein Tastenkürzel mit Strg, Alt oder Command plus einer weiteren Taste."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Änderung des Tastenkürzels abgebrochen."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Befehle"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Einstellungen"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Umschalten Entladen inaktive Tabs in minimierten Fenstern"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Umschalten Laden Tabs im fokussierten Fenster"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Umschalten Nicht entladen Tabs"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Umschalten Nicht entladen Tabs mit Ton"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Umschalten Nicht entladen Tabs im aktiven Fenster"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Umschalten Nicht entladen Tabs"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Umschalten im Tab-Kontextmenü"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Befehle — Tastenkürzel"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Einstellungen — Tastenkürzel"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Entladene Tabs"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Warum HiberTab das nicht selbst macht"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab entlädt Tabs über den eingebauten Verwerfen-Mechanismus des Browsers."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox stellt WebExtensions keine sichere offizielle API bereit, um einzelne Tabs in der Tab-Leiste des Browsers zu gestalten."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Deshalb muss das Aussehen entladener Tabs über die benutzerdefinierte Theme-Datei userChrome.css des Browsers konfiguriert werden, nicht über die Erweiterung."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "So aktivierst du userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Öffnen Sie <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Suche <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> und setze den Wert auf <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Öffnen Sie <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Suche <code>Profile Folder</code> / <code>Profilordner</code> und öffne diesen Ordner."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Erstelle im Profilordner einen Ordner namens <code>chrome</code>, falls er noch nicht existiert."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Erstelle im Ordner <code>chrome</code> eine Datei namens <code>userChrome.css</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Füge das CSS-Beispiel unten ein."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Starte Firefox oder LibreWolf vollständig neu."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typische macOS-Pfade"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typische Pfade zu userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Am sichersten ist es weiterhin, den echten Profilordner über about:support zu öffnen, weil Profilnamen bei jeder Installation unterschiedlich sind."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS-Beispiel"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Der Favicon-Effekt wird nur auf das Favicon-Bild angewendet. Es werden keine Filtereffekte auf den ganzen Tab angewendet."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-Beispiel für entladene Tabs"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "So deaktivierst du Effekte, die du nicht brauchst"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Alle CSS-Blöcke sind unabhängig. Du musst nicht alle verwenden."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Um einen Block zu deaktivieren, setze <code>/*</code> davor und <code>*/</code> dahinter. Um ihn wieder zu aktivieren, entferne diese beiden Kommentar-Markierungen."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Aktiviere nicht gleichzeitig den normalen Graustufen-Favicon-Block und den optionalen Graustufen-+Invertieren-Favicon-Block. Wähle einen Favicon-Stil."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Leistung"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Dieser Effekt sollte wenig kosten, weil der Filter auf das kleine Favicon-Bild begrenzt ist."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Die günstigere Reihenfolge ist: Text gestalten, das optionale Mondsymbol neben dem Favicon hinzufügen und Graustufen nur auf das Favicon anwenden. Vollständiges Invertieren bleibt besser optional."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Vermeide Weichzeichnung, Animationen, große Schatten und Filter auf dem ganzen Tab. Diese sind teurer und hier nicht nötig."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Wenn du hunderte Tabs offen hast und die leichteste Einrichtung willst, behalte nur die Blöcke für Textstil und Favicon-Stil."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Wichtige Einschränkung"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css ist eine Browserprofil-Anpassung und kein Teil von HiberTab. Updates von Firefox oder LibreWolf können interne Tab-Selektoren ändern, daher muss das CSS später eventuell angepasst werden."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Tab-Ladegeschwindigkeit"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Schnell"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Langsam"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab kann entladene Tabs im fokussierten Fenster nach einer kurzen Verzögerung automatisch laden. Die Einstellung für die Ladegeschwindigkeit gilt sowohl für das automatische Laden im fokussierten Fenster als auch für den manuellen Ladebefehl: Der schnelle Modus sendet Reload-Befehle in Stapeln, der langsame Modus startet Tabs vorsichtiger und kann abgebrochen werden, bevor verbleibende Tabs gestartet werden."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab kann angeheftete Tabs, Tabs mit Audio, Tabs im aktiven Fenster, kürzlich verwendete Tabs, manuell geschützte Tabs und private Tabs schützen, wenn der Zugriff auf private Fenster erlaubt ist. Vom Browser geschützte Tabs werden in automatischen und schonenden Modi immer respektiert."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Manuelle Befehle können Tabs im aktuellen Fenster, in anderen Fenstern oder in allen Fenstern entladen oder laden. Audiobefehle können hörbare Tabs entladen, hörbare Tabs stummschalten oder stummgeschaltete Tabs im aktuellen Fenster wieder aktivieren. Tastenkürzel können Befehle ausführen und ausgewählte Einstellungen umschalten, ohne das Popup zu öffnen."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Das Popup enthält die Tabs Befehle und Einstellungen für schnelle Aktionen und häufig verwendete Optionen. Die vollständige Einstellungsseite enthält Einstellungen, Tastenkürzel, Laden beim Start, Entladene Tabs und Informationen. Der HiberTab-Eintrag im Kontextmenü der Browser-Tabs kann ein- oder ausgeblendet werden, und die Seite für entladene Tabs erklärt das Styling über userChrome.css."
+  }
+}

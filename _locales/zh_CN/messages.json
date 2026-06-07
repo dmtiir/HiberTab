@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "在 about:config 中启用什么"
+  },
+  "aboutConfigStepOpen": {
+    "message": "打开 <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "如果您希望固定标签页也按需恢复，请找到 <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> 并将其值设置为 <code>true</code>。"
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "找到 <code>browser.sessionstore.restore_on_demand</code> 并将其值设置为 <code>true</code>。"
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "无法 有声音的标签页静音: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "有声音的标签页静音: $changed$, 失败: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "有声音的标签页静音: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "按时间自动释放内存"
+  },
+  "autoDiscardSection": {
+    "message": "自动释放内存"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "在当前聚焦窗口中的标签页加载"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "卸载前的浏览器非活动时间"
+  },
+  "checkPeriodMinutes": {
+    "message": "标签页检查频率"
+  },
+  "checkTabsSection": {
+    "message": "标签页检查"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "在此窗口中的标签页加载取消"
+  },
+  "contextClearAllProtections": {
+    "message": "清除所有标签页的内存释放保护"
+  },
+  "contextDiscardAllInactive": {
+    "message": "释放所有非活动标签页的内存"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "释放所有非活动且未受保护标签页的内存"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "在此窗口中的非活动标签页卸载"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "释放其他窗口中非活动标签页的内存"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "在此窗口中的未保护的非活动标签页卸载"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "在此窗口中的有声音的标签页卸载"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "在其他窗口中的未保护的非活动标签页卸载"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "在此窗口中的所有标签页加载"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "在此窗口中的有声音的标签页静音"
+  },
+  "contextSettingTurnOff": {
+    "message": "关闭"
+  },
+  "contextSettingTurnOn": {
+    "message": "开启"
+  },
+  "contextSettings": {
+    "message": "设置…"
+  },
+  "contextToggleTabProtection": {
+    "message": "切换此标签页的保护"
+  },
+  "currentTabProtection": {
+    "message": "不要卸载此标签页"
+  },
+  "currentTabUnprotection": {
+    "message": "允许卸载此标签页"
+  },
+  "discardAfterMinutes": {
+    "message": "标签页在内存中保留的时间"
+  },
+  "discardProtectionSection": {
+    "message": "标签页卸载保护"
+  },
+  "discardedCount": {
+    "message": "已释放内存：$count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "完成"
+  },
+  "errorDetails": {
+    "message": "错误。详细信息在扩展控制台中。"
+  },
+  "extensionDescription": {
+    "message": "面向 Firefox 的高级标签页休眠，采用隐私优先设计。"
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "一般信息"
+  },
+  "generalInfoParagraph1": {
+    "message": "面向 Firefox 的高级标签页休眠，采用隐私优先设计。"
+  },
+  "generalInfoParagraph2": {
+    "message": "扩展使用浏览器内置的标签页内存释放机制：标签页不会关闭，仍保留在标签栏上，并会在你返回该标签页时重新加载。"
+  },
+  "howItWorksAutoParagraph": {
+    "message": "按时间自动释放内存会将非活动时间超过所选保留时间的标签页从内存中释放。"
+  },
+  "howItWorksCheckParagraph": {
+    "message": "实际的内存释放会在下一次自动标签页检查时进行。"
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "标签页保护会在当前浏览器会话期间阻止该标签页被自动或手动卸载。"
+  },
+  "howItWorksHeading": {
+    "message": "主要模式"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "内存中的标签页限制会计算当前已加载的标签页；如果已加载标签页数量超过所选限制，就会将较早的非活动标签页从内存中释放。"
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "标签页检查频率会同时影响按时间自动释放内存和已加载标签页限制。"
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "较短的间隔会使扩展响应更快；较长的间隔会减少后台检查次数。"
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "如果浏览器允许扩展在隐私窗口中运行，则会显示“不要释放隐私标签页的内存”设置。"
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "如果未允许访问隐私窗口，扩展将无法看到或管理隐私标签页，并会在界面中隐藏此设置。"
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "活动标签页和受保护标签页会计入限制，但不会从内存中释放。"
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "保护规则优先于已加载标签页限制。如果受保护的已加载标签页数量高于所选限制，保持加载的标签页数量可能会超过该限制值。"
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "启用或禁用扩展模式时，此保护会保留，但在浏览器重启后会重置。"
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "窗口和焦点卸载可以卸载最小化窗口中的非活动标签页，也可以在浏览器未聚焦达到所选非活动时间后卸载标签页。"
+  },
+  "infoMessagePrefix": {
+    "message": "信息："
+  },
+  "infoTab": {
+    "message": "信息"
+  },
+  "interfaceSection": {
+    "message": "界面"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "扩展无法将窗口中的活动标签页从内存中释放。如果打开了多个窗口，每个窗口都有自己的活动标签页，该标签页可能会保持加载状态。"
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "如果标签页被浏览器或其他扩展标记为受自动释放保护，HiberTab 在自动模式和柔和模式下始终会跳过它。"
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "对此没有单独设置：此技术标记会被视为标签页保护。强制手动命令仍然是用户明确触发的强制操作。"
+  },
+  "limitationsHeading": {
+    "message": "限制"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "扩展不会读取页面内容或检查表单字段：如果浏览器拒绝释放某个标签页，扩展只会记住该标签页的技术标识符，并且在你返回该标签页、关闭它或重启浏览器之前不会再次尝试。"
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "扩展不会按兆字节限制内存。它使用更容易理解的规则：标签页在内存中保留的时间和已加载标签页数量限制。"
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "扩展不会显示带有地址或标题的受保护标签页列表，因为它不读取 URL 或标签页标题。"
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "扩展会改为显示受保护标签页的数量，并提供用于保护某个标签页或清除所有标签页保护的命令。"
+  },
+  "limitationsRejectedParagraph": {
+    "message": "如果浏览器认为释放某些标签页不安全，它们可能会拒绝被释放，例如因为 beforeunload、未保存的数据或特殊的页面行为。"
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "这也适用于最小化或未聚焦的窗口：HiberTab 可以卸载其中的非活动标签页，但浏览器不允许卸载该窗口的活动标签页。"
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "标签页加载已取消 — 已开始: $started$, 失败: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "标签页加载已取消 — 已开始: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "无法 标签页加载: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "标签页加载 — 已开始: $started$, 失败: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "标签页加载 — 已开始: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "如果命令从某个标签页的上下文菜单运行，打开该菜单的标签页也会保持加载状态。"
+  },
+  "manualDiscardHeading": {
+    "message": "手动控制"
+  },
+  "manualHardParagraph": {
+    "message": "“释放所有非活动标签页的内存”命令是强制型手动释放命令：如果浏览器允许，它可以将固定标签页、有声音的标签页，以及被浏览器标记为受自动释放保护的标签页从内存中释放。"
+  },
+  "manualHardSkipsParagraph": {
+    "message": "但它仍不会处理活动标签页、已经从内存中释放的标签页、隐私释放被禁用时的隐私标签页、手动保护的标签页，或浏览器已经拒绝释放的标签页。"
+  },
+  "manualSoftParagraph": {
+    "message": "“释放所有非活动且未受保护标签页的内存”命令是柔和型手动释放命令：它还会遵守“防止释放内存”设置，并始终跳过被浏览器或其他扩展标记为受自动释放保护的标签页。"
+  },
+  "maxLoadedTabsLimit": {
+    "message": "已加载标签页限制"
+  },
+  "memoryTabsLimitSection": {
+    "message": "内存中标签页数量限制"
+  },
+  "noAudibleTabsFound": {
+    "message": "未找到有声音的标签页"
+  },
+  "noTabLoadingInWindow": {
+    "message": "此窗口中没有标签页加载"
+  },
+  "noUnloadedTabsFound": {
+    "message": "未找到已卸载的标签页"
+  },
+  "offShort": {
+    "message": "关闭"
+  },
+  "openFullSettings": {
+    "message": "打开完整设置"
+  },
+  "openOptions": {
+    "message": "设置"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — 设置"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — 设置",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "无法保存设置。详细信息在扩展控制台中。"
+  },
+  "optionsSubtitle": {
+    "message": "面向 Firefox 的高级标签页休眠，采用隐私优先设计。"
+  },
+  "popupCommandsTab": {
+    "message": "命令"
+  },
+  "popupStatusLoading": {
+    "message": "正在加载状态…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "所有标签页卸载"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "所有未保护的标签页卸载"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "在此窗口中的标签页卸载"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "在其他窗口中的标签页卸载"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "在此窗口中的所有未保护的标签页卸载"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "在此窗口中的有声音的标签页卸载"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "在其他窗口中的所有未保护的标签页卸载"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "弹出窗口部分"
+  },
+  "privacyHeading": {
+    "message": "隐私"
+  },
+  "privacyNoAllSites": {
+    "message": "没有访问所有网站的权限。"
+  },
+  "privacyNoContent": {
+    "message": "不访问页面内容或网站数据。"
+  },
+  "privacyNoContentScripts": {
+    "message": "没有内容脚本，也不会向页面注入代码。"
+  },
+  "privacyNoHistory": {
+    "message": "不访问浏览器历史记录。"
+  },
+  "privacyNoUrls": {
+    "message": "不访问 URL、标签页标题或网站图标。"
+  },
+  "privacyParagraph1": {
+    "message": "扩展仅使用计时器、上下文菜单和设置存储所需的最小权限。"
+  },
+  "privacyParagraph2": {
+    "message": "扩展只处理标签页的技术状态，只保存释放和保护标签页所需的设置、临时标签页标识符和时间戳。"
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "不卸载最近使用的标签页"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "保持加载的最近标签页数量"
+  },
+  "protectionCleared": {
+    "message": "保护已清除"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "推荐的 about:config 设置"
+  },
+  "resetDefaults": {
+    "message": "恢复默认值"
+  },
+  "settingsTab": {
+    "message": "设置"
+  },
+  "showInContextMenu": {
+    "message": "在标签页上下文菜单中显示"
+  },
+  "skipActiveWindowTabs": {
+    "message": "不要释放活动窗口中标签页的内存"
+  },
+  "skipAudibleTabs": {
+    "message": "不要释放正在播放声音的标签页内存"
+  },
+  "skipPinnedTabs": {
+    "message": "不要释放固定标签页的内存"
+  },
+  "skipPrivateTabs": {
+    "message": "不要释放隐私标签页的内存"
+  },
+  "startupHeading": {
+    "message": "在浏览器启动时禁用非活动标签页加载"
+  },
+  "startupIntroParagraph1": {
+    "message": "如果浏览器在启动时恢复许多窗口和标签页，您可以使用浏览器自身设置禁用启动时加载非活动标签页。"
+  },
+  "startupIntroParagraph2": {
+    "message": "这样，后台非活动标签页会保留在标签栏中，但在您选择它们之前不会加载内容。"
+  },
+  "startupLoadingTab": {
+    "message": "启动加载"
+  },
+  "startupRulesHeading": {
+    "message": "这如何与扩展规则配合使用"
+  },
+  "startupRulesParagraph1": {
+    "message": "浏览器启动后，“防止释放内存”设置仍会用于自动释放和柔和手动释放。"
+  },
+  "startupRulesParagraph2": {
+    "message": "它们不会替代按需恢复标签页，而是在正常使用浏览器时对其进行补充。"
+  },
+  "startupRulesParagraph3": {
+    "message": "如果浏览器在启动时仍然开始加载非活动标签页，请检查这两个 <code>about:config</code> 首选项以及浏览器恢复上一会话的设置。"
+  },
+  "statsDisabled": {
+    "message": "自动释放内存：关闭，限制：$limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "已加载 $loaded$，已释放内存 $unloaded$，受保护 $protected$，限制：$limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "标签页检查"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "标签页加载已在运行"
+  },
+  "tabLoadingCanceled": {
+    "message": "标签页加载已取消"
+  },
+  "tabLoadingSection": {
+    "message": "标签页加载"
+  },
+  "tabUnloadingSection": {
+    "message": "非活动标签页卸载"
+  },
+  "tabs100Label": {
+    "message": "100 个标签页"
+  },
+  "tabs10Label": {
+    "message": "10 个标签页"
+  },
+  "tabs150Label": {
+    "message": "150 个标签页"
+  },
+  "tabs15Label": {
+    "message": "15 个标签页"
+  },
+  "tabs200Label": {
+    "message": "200 个标签页"
+  },
+  "tabs20Label": {
+    "message": "20 个标签页"
+  },
+  "tabs300Label": {
+    "message": "300 个标签页"
+  },
+  "tabs30Label": {
+    "message": "30 个标签页"
+  },
+  "tabs400Label": {
+    "message": "400 个标签页"
+  },
+  "tabs40Label": {
+    "message": "40 个标签页"
+  },
+  "tabs500Label": {
+    "message": "500 个标签页"
+  },
+  "tabs50Label": {
+    "message": "50 个标签页"
+  },
+  "tabs600Label": {
+    "message": "600 个标签页"
+  },
+  "tabs60Label": {
+    "message": "60 个标签页"
+  },
+  "tabs700Label": {
+    "message": "700 个标签页"
+  },
+  "tabs70Label": {
+    "message": "70 个标签页"
+  },
+  "tabs80Label": {
+    "message": "80 个标签页"
+  },
+  "tabs90Label": {
+    "message": "90 个标签页"
+  },
+  "tabsCount": {
+    "message": "$count$ 个标签页",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "设置部分"
+  },
+  "time10Label": {
+    "message": "10 分钟"
+  },
+  "time10Menu": {
+    "message": "10 分钟"
+  },
+  "time15Label": {
+    "message": "15 分钟"
+  },
+  "time15Menu": {
+    "message": "15 分钟"
+  },
+  "time1Label": {
+    "message": "1 分钟"
+  },
+  "time1Menu": {
+    "message": "1 分钟"
+  },
+  "time20Label": {
+    "message": "20 分钟"
+  },
+  "time20Menu": {
+    "message": "20 分钟"
+  },
+  "time2Label": {
+    "message": "2 分钟"
+  },
+  "time2Menu": {
+    "message": "2 分钟"
+  },
+  "time30Label": {
+    "message": "30 分钟"
+  },
+  "time30Menu": {
+    "message": "30 分钟"
+  },
+  "time5Label": {
+    "message": "5 分钟"
+  },
+  "time5Menu": {
+    "message": "5 分钟"
+  },
+  "time60Label": {
+    "message": "60 分钟"
+  },
+  "time60Menu": {
+    "message": "60 分钟"
+  },
+  "timeHalfLabel": {
+    "message": "0.5 分钟"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 分钟"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "在最小化窗口中的非活动标签页卸载"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "当浏览器未聚焦时的非活动标签页卸载"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "为什么扩展不能自行切换此项"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "这些首选项属于浏览器内部的会话恢复设置。"
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "普通 WebExtension 不能自由更改 <code>about:config</code> 的值，也不能在浏览器会话恢复机制启动之前介入。"
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "因此，HiberTab 不会显示一个实际上无法更改此设置的开关。"
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "真正的加载前保护需要在浏览器设置中手动启用。浏览器启动后，扩展会继续按自己的规则管理标签页内存释放。"
+  },
+  "windowFocusUnloadSection": {
+    "message": "窗口和焦点卸载"
+  },
+  "windowTabsProtection": {
+    "message": "在此窗口中的标签页不要卸载"
+  },
+  "windowTabsUnprotection": {
+    "message": "在此窗口中的标签页允许卸载"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "在此窗口中的已静音的标签页取消静音"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "无法 已静音的标签页取消静音: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "已静音的标签页取消静音: $changed$, 失败: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "已静音的标签页取消静音: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "此窗口中未找到已静音的标签页"
+  },
+  "hotkeysTab": {
+    "message": "快捷键"
+  },
+  "hotkeysCommandColumn": {
+    "message": "名称"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "快捷键"
+  },
+  "hotkeysNoShortcut": {
+    "message": "未设置"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "此浏览器不支持快捷键设置。"
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "所有标签页卸载"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "所有未保护的标签页卸载"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "在当前聚焦窗口中的非活动标签页卸载"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "在当前聚焦窗口中的未保护的非活动标签页卸载"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "在当前聚焦窗口中的有声音的标签页卸载"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "在其他窗口中的非活动标签页卸载"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "在其他窗口中的未保护的非活动标签页卸载"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "在当前聚焦窗口中的所有标签页加载"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "在当前聚焦窗口中的标签页加载取消"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "在当前聚焦窗口中的有声音的标签页静音"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "在当前聚焦窗口中的已静音的标签页取消静音"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "切换此标签页的卸载保护"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "在当前聚焦窗口中的标签页卸载保护切换"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "标签页卸载保护清除"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "打开 HiberTab 设置"
+  },
+  "hotkeysActionsColumn": {
+    "message": "操作"
+  },
+  "hotkeysChange": {
+    "message": "更改"
+  },
+  "hotkeysClear": {
+    "message": "清除"
+  },
+  "hotkeysCancel": {
+    "message": "取消"
+  },
+  "hotkeysPressShortcut": {
+    "message": "按下新的快捷键…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "快捷键已保存。"
+  },
+  "hotkeysShortcutCleared": {
+    "message": "快捷键已清除。"
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "此浏览器不支持编辑快捷键。"
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "无法保存快捷键。请尝试其他快捷键。"
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "请按下包含 Ctrl、Alt 或 Command 加另一个键的快捷键。"
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "快捷键更改已取消。"
+  },
+  "hotkeysCommandsGroup": {
+    "message": "命令"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "设置"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "在最小化窗口中的非活动标签页卸载切换"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "在当前聚焦窗口中的标签页加载切换"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "标签页不要卸载切换"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "有声音的标签页不要卸载切换"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "在活动窗口中的标签页不要卸载切换"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "标签页不要卸载切换"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "在标签页右键菜单中切换"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "命令 — 快捷键"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "设置 — 快捷键"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "已卸载标签"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "为什么 HiberTab 不自己完成这件事"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab 通过浏览器内置的丢弃机制卸载标签页。"
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox 没有向 WebExtensions 提供安全的官方 API，用于设置浏览器标签栏中单个标签页的样式。"
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "因此，已卸载标签页的外观必须通过浏览器的自定义主题文件 userChrome.css 配置，而不是通过扩展配置。"
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "如何启用 userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "打开 <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "找到 <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> 并将其值设为 <code>true</code>。"
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "打开 <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "找到 <code>Profile Folder</code> / <code>配置文件夹</code> 并打开该文件夹。"
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "如果配置文件夹内没有 <code>chrome</code> 文件夹，请创建它。"
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "在 <code>chrome</code> 文件夹内创建名为 <code>userChrome.css</code> 的文件。"
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "粘贴下面的 CSS 示例。"
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "完全重启 Firefox 或 LibreWolf。"
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "常见 macOS 路径"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "常见 userChrome.css 路径"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "最安全的方法仍然是从 about:support 打开真实的配置文件夹，因为每次安装的配置文件名都不同。"
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS 示例"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "favicon 效果只应用于 favicon 图像。它不会把滤镜效果应用到整个标签页。"
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "已卸载标签页的 CSS 示例"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "如何关闭不需要的效果"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "所有 CSS 代码块都是独立的。你不必全部使用。"
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "要关闭某个代码块，请在它前面放置 <code>/*</code>，在它后面放置 <code>*/</code>。要重新启用它，请删除这两个注释标记。"
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "不要同时启用普通 grayscale favicon 代码块和可选的 grayscale + invert favicon 代码块。请选择一种 favicon 样式。"
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "性能"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "这个效果应该开销较低，因为滤镜只限制在小的 favicon 图像上。"
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "较低开销的顺序是：设置文本样式，在 favicon 旁添加可选月亮标记，并只对 favicon 应用 grayscale。完整 invert 最好保持为可选。"
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "避免 blur、动画、大阴影以及作用于整个标签页的滤镜。这些开销更大，而且这里不需要。"
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "如果你同时打开数百个标签页并希望配置最轻量，请只保留文本样式和 favicon 样式代码块。"
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "重要限制"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css 是浏览器配置文件自定义项，不是 HiberTab 的一部分。Firefox 或 LibreWolf 更新可能会更改内部标签页选择器，因此 CSS 以后可能需要调整。"
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "标签页加载速度"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "快速"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "慢速"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab 可以在短暂防抖延迟后，自动加载当前聚焦窗口中已卸载的标签页。标签页加载速度设置同时适用于聚焦窗口的自动加载和手动加载命令：快速模式会快速分批发送重新加载命令，而慢速模式会更谨慎地启动标签页，并且可以在剩余标签页启动前取消。"
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab 可以保护固定标签页、有声音的标签页、活动窗口中的标签页、最近使用的标签页、手动保护的标签页，以及在允许访问隐私窗口时的隐私标签页。浏览器保护的标签页在自动模式和软模式中始终会被尊重。"
+  },
+  "infoManualControlsParagraph": {
+    "message": "手动控制可以在当前窗口、其他窗口或所有窗口中卸载或加载标签页。音频命令可以卸载有声音的标签页、静音有声音的标签页，或取消当前窗口中已静音标签页的静音。快捷键可以在不打开弹出窗口的情况下运行命令并切换所选设置。"
+  },
+  "infoInterfaceParagraph": {
+    "message": "弹出窗口包含“命令”和“设置”标签页，用于快速操作和常用选项。完整设置页面包含“设置”、“快捷键”、“启动加载”、“已卸载标签页视图”和“信息”标签页。浏览器标签页上下文菜单中的 HiberTab 项可以显示或隐藏，而已卸载标签页视图页面会说明如何通过 userChrome.css 为已卸载标签页设置样式。"
+  }
+}

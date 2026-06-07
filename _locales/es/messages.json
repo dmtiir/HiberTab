@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Qué activar en about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Abre <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Busque <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> y establezca su valor en <code>true</code> si quiere que las pestañas fijadas también se restauren bajo demanda."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Busque <code>browser.sessionstore.restore_on_demand</code> y establezca su valor en <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "No se pudo Silenciar pestañas con sonido: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Silenciar pestañas con sonido: $changed$, fallidos: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Silenciar pestañas con sonido: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Liberación automática de memoria por tiempo"
+  },
+  "autoDiscardSection": {
+    "message": "Liberación automática de memoria"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Cargar pestañas en la ventana enfocada"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Tiempo de inactividad del navegador antes de descargar"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frecuencia de comprobación de pestañas"
+  },
+  "checkTabsSection": {
+    "message": "Comprobación de pestañas"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Cancelar Carga de pestañas en esta ventana"
+  },
+  "contextClearAllProtections": {
+    "message": "Quitar la protección contra liberación de memoria de todas las pestañas"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Liberar de memoria todas las pestañas inactivas"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Liberar de memoria todas las pestañas inactivas no protegidas"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Descargar pestañas inactivas en esta ventana"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Liberar de memoria las pestañas inactivas de otras ventanas"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Descargar pestañas inactivas sin protección en esta ventana"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Descargar pestañas con sonido en esta ventana"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Descargar pestañas inactivas sin protección en otras ventanas"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Cargar todas las pestañas en esta ventana"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Silenciar pestañas con sonido en esta ventana"
+  },
+  "contextSettingTurnOff": {
+    "message": "Desactivar"
+  },
+  "contextSettingTurnOn": {
+    "message": "Activar"
+  },
+  "contextSettings": {
+    "message": "Configuración…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Alternar protección de esta pestaña"
+  },
+  "currentTabProtection": {
+    "message": "No liberar de memoria esta pestaña"
+  },
+  "currentTabUnprotection": {
+    "message": "Permitir liberar de memoria esta pestaña"
+  },
+  "discardAfterMinutes": {
+    "message": "Tiempo para mantener una pestaña en memoria"
+  },
+  "discardProtectionSection": {
+    "message": "Protección contra descarga de pestañas"
+  },
+  "discardedCount": {
+    "message": "Liberadas de memoria: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Listo"
+  },
+  "errorDetails": {
+    "message": "Error. Los detalles están en la consola de la extensión."
+  },
+  "extensionDescription": {
+    "message": "Hibernación avanzada de pestañas para Firefox con un diseño centrado en la privacidad."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Información general"
+  },
+  "generalInfoParagraph1": {
+    "message": "Hibernación avanzada de pestañas para Firefox con un diseño centrado en la privacidad."
+  },
+  "generalInfoParagraph2": {
+    "message": "La extensión usa el mecanismo integrado del navegador para liberar pestañas de la memoria: la pestaña no se cierra, permanece en la barra de pestañas y se vuelve a cargar cuando regresas a ella."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "La liberación automática de memoria por tiempo libera de la memoria las pestañas que han estado inactivas durante más tiempo que el periodo seleccionado."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "La liberación real de memoria ocurre en la siguiente comprobación automática de pestañas."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "La protección de una pestaña impide su descarga automática y manual durante la sesión actual del navegador."
+  },
+  "howItWorksHeading": {
+    "message": "Modos principales"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "El límite de pestañas en memoria cuenta las pestañas cargadas actualmente y libera de la memoria las pestañas inactivas antiguas si el número de pestañas cargadas supera el límite seleccionado."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "La frecuencia de comprobación de pestañas afecta tanto a la liberación automática de memoria por tiempo como al límite de pestañas cargadas."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Un intervalo más corto hace que la extensión responda más rápido; un intervalo más largo ejecuta comprobaciones en segundo plano con menos frecuencia."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Si el navegador permite que la extensión funcione en ventanas privadas, aparece el ajuste “No liberar de memoria las pestañas privadas”."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Si no se permite el acceso a ventanas privadas, la extensión no puede ver ni gestionar pestañas privadas y oculta esta opción de la interfaz."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Las pestañas activas y protegidas se cuentan para el límite, pero no se liberan de la memoria."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Las reglas de protección tienen prioridad sobre el límite de pestañas cargadas. Si el número de pestañas cargadas protegidas es mayor que el límite seleccionado, pueden permanecer cargadas más pestañas que el valor del límite."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Esta protección se conserva al activar o desactivar los modos de la extensión, pero se restablece al reiniciar el navegador."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "La descarga por ventana y foco puede descargar pestañas inactivas de ventanas minimizadas y después de que el navegador no haya estado enfocado durante el tiempo seleccionado."
+  },
+  "infoMessagePrefix": {
+    "message": "Información:"
+  },
+  "infoTab": {
+    "message": "Información"
+  },
+  "interfaceSection": {
+    "message": "Interfaz"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "La extensión no puede liberar de la memoria la pestaña activa de una ventana. Si hay varias ventanas abiertas, cada una tiene su propia pestaña activa y esa pestaña puede permanecer cargada."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Si una pestaña está marcada por el navegador u otra extensión como protegida contra la liberación automática de memoria, HiberTab siempre la omite en los modos automático y suave."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "No hay una opción separada para esto: esta marca técnica se trata como protección de la pestaña. El comando manual estricto sigue siendo una acción forzada explícita del usuario."
+  },
+  "limitationsHeading": {
+    "message": "Limitaciones"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "La extensión no lee el contenido de las páginas ni inspecciona campos de formularios: si el navegador se niega a liberar una pestaña de la memoria, la extensión solo recuerda el identificador técnico de la pestaña y no vuelve a intentarlo hasta que regreses a esa pestaña, la cierres o reinicies el navegador."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "La extensión no limita la memoria en megabytes. En su lugar, funciona mediante reglas comprensibles: tiempo para mantener una pestaña en memoria y límite de pestañas cargadas."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "La extensión no muestra una lista de pestañas protegidas con direcciones o títulos porque no lee URL ni títulos de pestañas."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "En su lugar, muestra el número de pestañas protegidas y ofrece comandos para proteger una pestaña o borrar la protección de todas las pestañas."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Algunas pestañas pueden negarse a ser liberadas de la memoria si el navegador considera que no es seguro hacerlo, por ejemplo por beforeunload, datos sin guardar o un comportamiento especial de la página."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Esto también se aplica a ventanas minimizadas o sin foco: HiberTab puede descargar allí pestañas inactivas, pero el navegador no permite descargar la pestaña activa de esa ventana."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Carga de pestañas cancelada — iniciadas: $started$, fallidos: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Carga de pestañas cancelada — iniciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "No se pudo Carga de pestañas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Carga de pestañas — iniciadas: $started$, fallidos: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Carga de pestañas — iniciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Si el comando se ejecuta desde el menú contextual de una pestaña, la pestaña desde la que se abrió el menú también permanece cargada."
+  },
+  "manualDiscardHeading": {
+    "message": "Controles manuales"
+  },
+  "manualHardParagraph": {
+    "message": "El comando “Liberar de memoria todas las pestañas inactivas” es un comando manual fuerte: puede liberar de la memoria pestañas fijadas, pestañas con audio y pestañas que el navegador haya marcado como protegidas contra la liberación automática de memoria, si el navegador lo permite."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Aun así, no toca las pestañas activas, las pestañas ya liberadas de la memoria, las pestañas privadas cuando la liberación privada está desactivada, las pestañas protegidas manualmente ni las pestañas que el navegador ya se negó a liberar de la memoria."
+  },
+  "manualSoftParagraph": {
+    "message": "El comando “Liberar de memoria todas las pestañas inactivas no protegidas” es un comando manual suave: además respeta los ajustes de “Protección contra liberación de memoria” y siempre omite las pestañas que el navegador u otra extensión hayan marcado como protegidas contra la liberación automática de memoria."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Límite de pestañas cargadas"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Límite de pestañas en memoria"
+  },
+  "noAudibleTabsFound": {
+    "message": "No se encontraron pestañas con sonido"
+  },
+  "noTabLoadingInWindow": {
+    "message": "No hay carga de pestañas en esta ventana"
+  },
+  "noUnloadedTabsFound": {
+    "message": "No se encontraron pestañas descargadas"
+  },
+  "offShort": {
+    "message": "Desactivado"
+  },
+  "openFullSettings": {
+    "message": "Abrir ajustes completos"
+  },
+  "openOptions": {
+    "message": "Configuración"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — configuración"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — configuración",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "No se pudo guardar la configuración. Los detalles están en la consola de la extensión."
+  },
+  "optionsSubtitle": {
+    "message": "Hibernación avanzada de pestañas para Firefox con un diseño centrado en la privacidad."
+  },
+  "popupCommandsTab": {
+    "message": "Comandos"
+  },
+  "popupStatusLoading": {
+    "message": "Cargando estado…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Descargar todas las pestañas"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Descargar todas las pestañas sin protección"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Descargar pestañas en esta ventana"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Descargar pestañas en otras ventanas"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Descargar todas las pestañas sin protección en esta ventana"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Descargar pestañas con sonido en esta ventana"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Descargar todas las pestañas sin protección en otras ventanas"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Secciones del panel emergente"
+  },
+  "privacyHeading": {
+    "message": "Privacidad"
+  },
+  "privacyNoAllSites": {
+    "message": "Sin permiso para acceder a todos los sitios web."
+  },
+  "privacyNoContent": {
+    "message": "Sin acceso al contenido de páginas ni a datos de sitios web."
+  },
+  "privacyNoContentScripts": {
+    "message": "Sin scripts de contenido ni código inyectado en páginas."
+  },
+  "privacyNoHistory": {
+    "message": "Sin acceso al historial del navegador."
+  },
+  "privacyNoUrls": {
+    "message": "Sin acceso a URL, títulos de pestañas ni iconos de sitios."
+  },
+  "privacyParagraph1": {
+    "message": "La extensión usa solo los permisos mínimos para temporizadores, menús contextuales y almacenamiento de configuración."
+  },
+  "privacyParagraph2": {
+    "message": "Trabaja con el estado técnico de las pestañas y solo guarda ajustes, identificadores temporales de pestañas y marcas de tiempo necesarios para liberar pestañas de la memoria y protegerlas."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "No descargar pestañas usadas recientemente"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Número de pestañas recientes que se mantienen cargadas"
+  },
+  "protectionCleared": {
+    "message": "Protección quitada"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Configuración recomendada de about:config"
+  },
+  "resetDefaults": {
+    "message": "Restablecer valores predeterminados"
+  },
+  "settingsTab": {
+    "message": "Configuración"
+  },
+  "showInContextMenu": {
+    "message": "Mostrar en el menú contextual de pestañas"
+  },
+  "skipActiveWindowTabs": {
+    "message": "No liberar de memoria las pestañas de la ventana activa"
+  },
+  "skipAudibleTabs": {
+    "message": "No liberar de memoria las pestañas con audio"
+  },
+  "skipPinnedTabs": {
+    "message": "No liberar de memoria las pestañas fijadas"
+  },
+  "skipPrivateTabs": {
+    "message": "No liberar de memoria las pestañas privadas"
+  },
+  "startupHeading": {
+    "message": "Desactivar la carga de pestañas inactivas al iniciar el navegador"
+  },
+  "startupIntroParagraph1": {
+    "message": "Si el navegador restaura muchas ventanas y pestañas al iniciar, puede desactivar la carga de pestañas inactivas al inicio mediante la configuración del propio navegador."
+  },
+  "startupIntroParagraph2": {
+    "message": "Entonces las pestañas inactivas en segundo plano permanecen en la barra de pestañas, pero no cargan su contenido hasta que las seleccione."
+  },
+  "startupLoadingTab": {
+    "message": "Carga al inicio"
+  },
+  "startupRulesHeading": {
+    "message": "Cómo funciona esto con las reglas de la extensión"
+  },
+  "startupRulesParagraph1": {
+    "message": "Los ajustes de “Protección contra liberación de memoria” siguen funcionando para la liberación automática y la liberación manual suave después de iniciar el navegador."
+  },
+  "startupRulesParagraph2": {
+    "message": "No sustituye la restauración de pestañas bajo demanda; la complementa durante el uso normal del navegador."
+  },
+  "startupRulesParagraph3": {
+    "message": "Si el navegador sigue cargando pestañas inactivas al iniciar, compruebe estas dos preferencias de <code>about:config</code> y la configuración del navegador para restaurar la sesión anterior."
+  },
+  "statsDisabled": {
+    "message": "Liberación automática de memoria: desactivada, Límite: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Cargadas $loaded$, Liberadas de memoria $unloaded$, Protegidas $protected$, Límite: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Comprobación de pestañas"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "La carga de pestañas ya está en marcha"
+  },
+  "tabLoadingCanceled": {
+    "message": "Carga de pestañas cancelada"
+  },
+  "tabLoadingSection": {
+    "message": "Carga de pestañas"
+  },
+  "tabUnloadingSection": {
+    "message": "Descarga de pestañas inactivas"
+  },
+  "tabs100Label": {
+    "message": "100 pestañas"
+  },
+  "tabs10Label": {
+    "message": "10 pestañas"
+  },
+  "tabs150Label": {
+    "message": "150 pestañas"
+  },
+  "tabs15Label": {
+    "message": "15 pestañas"
+  },
+  "tabs200Label": {
+    "message": "200 pestañas"
+  },
+  "tabs20Label": {
+    "message": "20 pestañas"
+  },
+  "tabs300Label": {
+    "message": "300 pestañas"
+  },
+  "tabs30Label": {
+    "message": "30 pestañas"
+  },
+  "tabs400Label": {
+    "message": "400 pestañas"
+  },
+  "tabs40Label": {
+    "message": "40 pestañas"
+  },
+  "tabs500Label": {
+    "message": "500 pestañas"
+  },
+  "tabs50Label": {
+    "message": "50 pestañas"
+  },
+  "tabs600Label": {
+    "message": "600 pestañas"
+  },
+  "tabs60Label": {
+    "message": "60 pestañas"
+  },
+  "tabs700Label": {
+    "message": "700 pestañas"
+  },
+  "tabs70Label": {
+    "message": "70 pestañas"
+  },
+  "tabs80Label": {
+    "message": "80 pestañas"
+  },
+  "tabs90Label": {
+    "message": "90 pestañas"
+  },
+  "tabsCount": {
+    "message": "$count$ pestañas",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Secciones de configuración"
+  },
+  "time10Label": {
+    "message": "10 minutos"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minutos"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minuto"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minutos"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minutos"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minutos"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minutos"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minutos"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minutos"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Descargar pestañas inactivas en ventanas minimizadas"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Descargar pestañas inactivas cuando el navegador no está enfocado"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Por qué la extensión no puede cambiar esto por sí misma"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Estas preferencias pertenecen a la configuración interna de restauración de sesión del navegador."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Una WebExtension normal no puede cambiar libremente los valores de <code>about:config</code> ni intervenir antes de que se inicie el mecanismo de restauración de sesión del navegador."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Por eso HiberTab no muestra un interruptor que no podría cambiar esta configuración."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "La protección real antes de la carga debe activarse manualmente en la configuración del navegador. Después de que el navegador se inicie, la extensión seguirá gestionando la liberación de memoria de las pestañas según sus propias reglas."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Descarga por ventana y foco"
+  },
+  "windowTabsProtection": {
+    "message": "No descargar pestañas en esta ventana"
+  },
+  "windowTabsUnprotection": {
+    "message": "Permitir descargar pestañas en esta ventana"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Activar sonido de pestañas silenciadas en esta ventana"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "No se pudo Activar sonido de pestañas silenciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Activar sonido de pestañas silenciadas: $changed$, fallidos: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Activar sonido de pestañas silenciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "No se encontraron pestañas silenciadas en esta ventana"
+  },
+  "hotkeysTab": {
+    "message": "Atajos"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nombre"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Atajo"
+  },
+  "hotkeysNoShortcut": {
+    "message": "No definido"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "La configuración de atajos no está disponible en este navegador."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Descargar todas las pestañas"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Descargar todas las pestañas sin protección"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Descargar pestañas inactivas en la ventana enfocada"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Descargar pestañas inactivas sin protección en la ventana enfocada"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Descargar pestañas con sonido en la ventana enfocada"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Descargar pestañas inactivas en otras ventanas"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Descargar pestañas inactivas sin protección en otras ventanas"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Cargar todas las pestañas en la ventana enfocada"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Cancelar Carga de pestañas en la ventana enfocada"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Silenciar pestañas con sonido en la ventana enfocada"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Activar sonido de pestañas silenciadas en la ventana enfocada"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Alternar la protección contra descarga para esta pestaña"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Alternar Protección contra descarga de pestañas en la ventana enfocada"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Borrar Protección contra descarga de pestañas"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Abre HiberTab Ajustes"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Acciones"
+  },
+  "hotkeysChange": {
+    "message": "Cambiar"
+  },
+  "hotkeysClear": {
+    "message": "Borrar"
+  },
+  "hotkeysCancel": {
+    "message": "Cancelar"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Pulsa un nuevo atajo…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Atajo guardado."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Atajo borrado."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "La edición de atajos no está disponible en este navegador."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "No se pudo guardar el atajo. Prueba otro."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Pulsa un atajo con Ctrl, Alt o Command más otra tecla."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Cambio de atajo cancelado."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Comandos"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Ajustes"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Alternar Descargar pestañas inactivas en ventanas minimizadas"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Alternar Cargar pestañas en la ventana enfocada"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Alternar No descargar pestañas"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Alternar No descargar pestañas con sonido"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Alternar No descargar pestañas en la ventana activa"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Alternar No descargar pestañas"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Alternar en el menú contextual de la pestaña"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Comandos — Atajo"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Ajustes — Atajo"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Pestañas descargadas"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Por qué HiberTab no hace esto por sí mismo"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab descarga pestañas mediante el mecanismo integrado de descarte del navegador."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox no ofrece a WebExtensions una API oficial segura para dar estilo a pestañas individuales en la barra de pestañas del navegador."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Por eso, el aspecto de las pestañas descargadas debe configurarse mediante el archivo de tema personalizado userChrome.css del navegador, no mediante la extensión."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Cómo activar userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Abre <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Busca <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> y cambia su valor a <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Abre <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Busca <code>Profile Folder</code> / <code>Carpeta del perfil</code> y abre esa carpeta."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Crea una carpeta llamada <code>chrome</code> dentro de la carpeta del perfil si no existe."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Crea un archivo llamado <code>userChrome.css</code> dentro de la carpeta <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Pega el ejemplo CSS de abajo."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Reinicia Firefox o LibreWolf por completo."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Rutas típicas en macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Rutas típicas de userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Lo más seguro sigue siendo abrir la carpeta real del perfil desde about:support, porque los nombres de perfil son diferentes en cada instalación."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Ejemplo CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "El efecto del favicon se aplica solo a la imagen del favicon. No aplica filtros a toda la pestaña."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Ejemplo CSS para pestañas descargadas"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Cómo desactivar efectos que no necesitas"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Todos los bloques CSS son independientes. No tienes que usarlos todos."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Para desactivar un bloque, pon <code>/*</code> antes y <code>*/</code> después. Para volver a activarlo, elimina esos dos marcadores de comentario."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "No actives al mismo tiempo el bloque normal de favicon en escala de grises y el bloque opcional de favicon en escala de grises + inversión. Elige un solo estilo de favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Rendimiento"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Este efecto debería ser ligero porque el filtro se limita a la pequeña imagen del favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "El orden de menor coste es: dar estilo al texto, añadir el marcador lunar opcional junto al favicon y aplicar escala de grises solo al favicon. Es mejor dejar la inversión completa como opcional."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Evita desenfoque, animaciones, sombras grandes y filtros en toda la pestaña. Son más costosos y no hacen falta aquí."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Si mantienes cientos de pestañas abiertas y quieres la configuración más ligera, deja solo los bloques de estilo de texto y favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Limitación importante"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css es una personalización del perfil del navegador, no parte de HiberTab. Las actualizaciones de Firefox o LibreWolf pueden cambiar los selectores internos de pestañas, por lo que el CSS puede necesitar ajustes más adelante."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Velocidad de carga de pestañas"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Rápida"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lenta"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab puede cargar automáticamente las pestañas descargadas en la ventana enfocada tras una breve espera. La velocidad de carga se aplica tanto a la carga automática de la ventana enfocada como al comando manual: el modo rápido envía comandos de recarga por lotes, mientras que el modo lento inicia las pestañas con más cuidado y puede cancelarse antes de iniciar las restantes."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab puede proteger pestañas fijadas, pestañas con audio, pestañas en la ventana activa, pestañas usadas recientemente, pestañas protegidas manualmente y pestañas privadas cuando se permite el acceso a ventanas privadas. Las pestañas protegidas por el navegador siempre se respetan en los modos automático y suave."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Los controles manuales pueden descargar o cargar pestañas en la ventana actual, en otras ventanas o en todas las ventanas. Los comandos de audio pueden descargar pestañas audibles, silenciarlas o reactivar el sonido de pestañas silenciadas en la ventana actual. Los atajos pueden ejecutar comandos y cambiar ajustes sin abrir el popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "El popup tiene las pestañas Comandos y Configuración para acciones rápidas y opciones frecuentes. La página completa de ajustes contiene Configuración, Atajos, Carga al inicio, Pestañas descargadas e Información. La entrada de HiberTab en el menú contextual de pestañas se puede mostrar u ocultar, y la página de pestañas descargadas explica cómo estilarlas con userChrome.css."
+  }
+}

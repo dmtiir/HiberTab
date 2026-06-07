@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Τι να ενεργοποιήσετε στο about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Ανοίξτε <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Βρείτε το <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> και ορίστε την τιμή σε <code>true</code> αν θέλετε να γίνεται επαναφορά και των καρφιτσωμένων καρτελών κατ’ απαίτηση."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Βρείτε το <code>browser.sessionstore.restore_on_demand</code> και ορίστε την τιμή σε <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Δεν ήταν δυνατή η ενέργεια Σίγαση καρτέλες με ήχο: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Σίγαση καρτέλες με ήχο: $changed$, απέτυχαν: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Σίγαση καρτέλες με ήχο: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Αυτόματη αποφόρτωση βάσει χρόνου"
+  },
+  "autoDiscardSection": {
+    "message": "Αυτόματη αποφόρτωση"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Φόρτωση καρτέλες στο εστιασμένο παράθυρο"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Χρόνος αδράνειας προγράμματος πριν από την αποφόρτωση"
+  },
+  "checkPeriodMinutes": {
+    "message": "Συχνότητα ελέγχου καρτελών"
+  },
+  "checkTabsSection": {
+    "message": "Έλεγχος καρτελών"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Ακύρωση Φόρτωση καρτελών σε αυτό το παράθυρο"
+  },
+  "contextClearAllProtections": {
+    "message": "Εκκαθάριση προστασίας από αποφόρτωση από όλες τις καρτέλες"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Αποφόρτωση όλων των ανενεργών καρτελών"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Αποφόρτωση όλων των ανενεργών μη προστατευμένων καρτελών"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Αποφόρτωση ανενεργές καρτέλες σε αυτό το παράθυρο"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Αποφόρτωση ανενεργών καρτελών σε άλλα παράθυρα"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Αποφόρτωση ανενεργές μη προστατευμένες καρτέλες σε αυτό το παράθυρο"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Αποφόρτωση καρτέλες με ήχο σε αυτό το παράθυρο"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Αποφόρτωση ανενεργές μη προστατευμένες καρτέλες σε άλλα παράθυρα"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Φόρτωση όλες οι καρτέλες σε αυτό το παράθυρο"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Σίγαση καρτέλες με ήχο σε αυτό το παράθυρο"
+  },
+  "contextSettingTurnOff": {
+    "message": "Απενεργοποίηση"
+  },
+  "contextSettingTurnOn": {
+    "message": "Ενεργοποίηση"
+  },
+  "contextSettings": {
+    "message": "Ρυθμίσεις…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Εναλλαγή προστασίας αυτής της καρτέλας"
+  },
+  "currentTabProtection": {
+    "message": "Να μην αποφορτωθεί αυτή η καρτέλα"
+  },
+  "currentTabUnprotection": {
+    "message": "Να επιτρέπεται η αποφόρτωση αυτής της καρτέλας"
+  },
+  "discardAfterMinutes": {
+    "message": "Χρόνος διατήρησης καρτέλας στη μνήμη"
+  },
+  "discardProtectionSection": {
+    "message": "Προστασία από αποφόρτωση καρτελών"
+  },
+  "discardedCount": {
+    "message": "Αποφορτώθηκαν: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Ολοκληρώθηκε"
+  },
+  "errorDetails": {
+    "message": "Σφάλμα. Οι λεπτομέρειες βρίσκονται στην κονσόλα της επέκτασης."
+  },
+  "extensionDescription": {
+    "message": "Προηγμένη αδρανοποίηση καρτελών για Firefox με σχεδίαση που δίνει προτεραιότητα στο απόρρητο."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Γενικές πληροφορίες"
+  },
+  "generalInfoParagraph1": {
+    "message": "Προηγμένη αδρανοποίηση καρτελών για Firefox με σχεδίαση που δίνει προτεραιότητα στο απόρρητο."
+  },
+  "generalInfoParagraph2": {
+    "message": "Η επέκταση χρησιμοποιεί τον ενσωματωμένο μηχανισμό αποφόρτωσης καρτελών του προγράμματος περιήγησης: η καρτέλα δεν κλείνει, παραμένει στη γραμμή καρτελών και φορτώνεται ξανά όταν επιστρέψετε σε αυτήν."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Η αυτόματη αποφόρτωση βάσει χρόνου αποφορτώνει καρτέλες που ήταν ανενεργές για περισσότερο από τον επιλεγμένο χρόνο διατήρησης στη μνήμη."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Η πραγματική αποφόρτωση γίνεται στον επόμενο αυτόματο έλεγχο καρτελών."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Η προστασία καρτέλας αποτρέπει την αυτόματη και χειροκίνητη αποφόρτωση αυτής της καρτέλας κατά την τρέχουσα συνεδρία του προγράμματος περιήγησης."
+  },
+  "howItWorksHeading": {
+    "message": "Κύριες λειτουργίες"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Το όριο καρτελών στη μνήμη μετρά τις τρέχουσες φορτωμένες καρτέλες και αποφορτώνει παλιές ανενεργές καρτέλες αν ο αριθμός των φορτωμένων καρτελών ξεπεράσει το επιλεγμένο όριο."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Η συχνότητα ελέγχου καρτελών επηρεάζει τόσο την αυτόματη αποφόρτωση βάσει χρόνου όσο και το όριο φορτωμένων καρτελών."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Μικρότερο διάστημα κάνει την επέκταση να αντιδρά γρηγορότερα· μεγαλύτερο διάστημα εκτελεί ελέγχους στο παρασκήνιο πιο σπάνια."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Αν το πρόγραμμα περιήγησης επιτρέπει στην επέκταση να εκτελείται σε ιδιωτικά παράθυρα, εμφανίζεται η ρύθμιση «Να μην αποφορτώνονται οι ιδιωτικές καρτέλες»."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Αν δεν επιτρέπεται πρόσβαση σε ιδιωτικά παράθυρα, η επέκταση δεν μπορεί να δει ή να διαχειριστεί ιδιωτικές καρτέλες και αποκρύπτει αυτή τη ρύθμιση από τη διεπαφή."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Οι ενεργές και προστατευμένες καρτέλες μετρούν στο όριο, αλλά δεν αποφορτώνονται."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Οι κανόνες προστασίας έχουν προτεραιότητα έναντι του ορίου φορτωμένων καρτελών. Αν ο αριθμός των προστατευμένων φορτωμένων καρτελών είναι μεγαλύτερος από το επιλεγμένο όριο, μπορεί να παραμείνουν φορτωμένες περισσότερες καρτέλες από την τιμή του ορίου."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Αυτή η προστασία διατηρείται όταν ενεργοποιούνται ή απενεργοποιούνται λειτουργίες της επέκτασης, αλλά μηδενίζεται με την επανεκκίνηση του προγράμματος περιήγησης."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Η αποφόρτωση παραθύρου και εστίασης μπορεί να αποφορτώνει ανενεργές καρτέλες από ελαχιστοποιημένα παράθυρα και αφού το πρόγραμμα περιήγησης δεν έχει εστίαση για τον επιλεγμένο χρόνο αδράνειας."
+  },
+  "infoMessagePrefix": {
+    "message": "Πληροφορία:"
+  },
+  "infoTab": {
+    "message": "Πληροφορίες"
+  },
+  "interfaceSection": {
+    "message": "Διεπαφή"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Η επέκταση δεν μπορεί να αποφορτώσει την ενεργή καρτέλα ενός παραθύρου. Αν είναι ανοιχτά πολλά παράθυρα, κάθε παράθυρο έχει τη δική του ενεργή καρτέλα και αυτή μπορεί να παραμείνει φορτωμένη."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Αν μια καρτέλα έχει επισημανθεί από το πρόγραμμα περιήγησης ή άλλη επέκταση ως προστατευμένη από αυτόματη αποφόρτωση, το HiberTab την παραλείπει πάντα στις αυτόματες και ήπιες λειτουργίες."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Δεν υπάρχει ξεχωριστή ρύθμιση για αυτό: αυτή η τεχνική ένδειξη αντιμετωπίζεται ως προστασία καρτέλας. Η αυστηρή χειροκίνητη εντολή παραμένει ρητή εξαναγκασμένη ενέργεια του χρήστη."
+  },
+  "limitationsHeading": {
+    "message": "Περιορισμοί"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Η επέκταση δεν διαβάζει περιεχόμενο σελίδων και δεν εξετάζει πεδία φορμών: αν το πρόγραμμα περιήγησης αρνηθεί να αποφορτώσει μια καρτέλα, η επέκταση θυμάται μόνο το τεχνικό αναγνωριστικό της καρτέλας και δεν ξαναδοκιμάζει μέχρι να επιστρέψετε σε αυτήν, να την κλείσετε ή να επανεκκινήσετε το πρόγραμμα περιήγησης."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Η επέκταση δεν περιορίζει τη μνήμη σε megabyte. Αντίθετα, λειτουργεί με κατανοητούς κανόνες: χρόνο διατήρησης καρτέλας στη μνήμη και όριο φορτωμένων καρτελών."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Η επέκταση δεν εμφανίζει λίστα προστατευμένων καρτελών με διευθύνσεις ή τίτλους, επειδή δεν διαβάζει URL ή τίτλους καρτελών."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Αντί γι’ αυτό, εμφανίζει τον αριθμό των προστατευμένων καρτελών και παρέχει εντολές για την προστασία μιας καρτέλας ή την εκκαθάριση της προστασίας από όλες τις καρτέλες."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Ορισμένες καρτέλες μπορεί να αρνηθούν να αποφορτωθούν αν το πρόγραμμα περιήγησης θεωρεί ότι δεν είναι ασφαλές, για παράδειγμα λόγω beforeunload, μη αποθηκευμένων δεδομένων ή ειδικής συμπεριφοράς σελίδας."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Αυτό ισχύει και για ελαχιστοποιημένα ή μη εστιασμένα παράθυρα: το HiberTab μπορεί να αποφορτώνει ανενεργές καρτέλες εκεί, αλλά το πρόγραμμα περιήγησης δεν επιτρέπει την αποφόρτωση της ενεργής καρτέλας αυτού του παραθύρου."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Η φόρτωση καρτελών ακυρώθηκε — ξεκίνησαν: $started$, απέτυχαν: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Η φόρτωση καρτελών ακυρώθηκε — ξεκίνησαν: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Δεν ήταν δυνατή η ενέργεια Φόρτωση καρτελών: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Φόρτωση καρτελών — ξεκίνησαν: $started$, απέτυχαν: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Φόρτωση καρτελών — ξεκίνησαν: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Αν η εντολή εκτελεστεί από το μενού περιβάλλοντος μιας καρτέλας, η καρτέλα από την οποία άνοιξε το μενού παραμένει επίσης φορτωμένη."
+  },
+  "manualDiscardHeading": {
+    "message": "Χειροκίνητα στοιχεία ελέγχου"
+  },
+  "manualHardParagraph": {
+    "message": "Η εντολή «Αποφόρτωση όλων των ανενεργών καρτελών» είναι αυστηρή χειροκίνητη εντολή: μπορεί να αποφορτώσει καρφιτσωμένες καρτέλες, καρτέλες με ήχο και καρτέλες που το πρόγραμμα περιήγησης έχει επισημάνει ως προστατευμένες από αυτόματη αποφόρτωση, αν το επιτρέπει το πρόγραμμα περιήγησης."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Παρόλα αυτά, δεν αγγίζει ενεργές καρτέλες, ήδη αποφορτωμένες καρτέλες, ιδιωτικές καρτέλες όταν η ιδιωτική αποφόρτωση είναι απενεργοποιημένη, χειροκίνητα προστατευμένες καρτέλες ή καρτέλες που το πρόγραμμα περιήγησης έχει ήδη αρνηθεί να αποφορτώσει."
+  },
+  "manualSoftParagraph": {
+    "message": "Η εντολή «Αποφόρτωση όλων των ανενεργών μη προστατευμένων καρτελών» είναι ήπια χειροκίνητη εντολή: σέβεται επιπλέον τις ρυθμίσεις «Προστασία από αποφόρτωση» και παραλείπει πάντα καρτέλες που το πρόγραμμα περιήγησης ή άλλη επέκταση έχει επισημάνει ως προστατευμένες από αυτόματη αποφόρτωση."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Όριο φορτωμένων καρτελών"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Όριο καρτελών στη μνήμη"
+  },
+  "noAudibleTabsFound": {
+    "message": "Δεν βρέθηκαν καρτέλες με ήχο"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Δεν υπάρχει φόρτωση καρτελών σε αυτό το παράθυρο"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Δεν βρέθηκαν αποφορτωμένες καρτέλες"
+  },
+  "offShort": {
+    "message": "Ανενεργό"
+  },
+  "openFullSettings": {
+    "message": "Άνοιγμα πλήρων ρυθμίσεων"
+  },
+  "openOptions": {
+    "message": "Ρυθμίσεις"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — ρυθμίσεις"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — ρυθμίσεις",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων. Οι λεπτομέρειες βρίσκονται στην κονσόλα της επέκτασης."
+  },
+  "optionsSubtitle": {
+    "message": "Προηγμένη αδρανοποίηση καρτελών για Firefox με σχεδίαση που δίνει προτεραιότητα στο απόρρητο."
+  },
+  "popupCommandsTab": {
+    "message": "Εντολές"
+  },
+  "popupStatusLoading": {
+    "message": "Φόρτωση κατάστασης…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Αποφόρτωση όλες οι καρτέλες"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Αποφόρτωση όλες οι μη προστατευμένες καρτέλες"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Αποφόρτωση καρτέλες σε αυτό το παράθυρο"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Αποφόρτωση καρτέλες σε άλλα παράθυρα"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Αποφόρτωση όλες οι μη προστατευμένες καρτέλες σε αυτό το παράθυρο"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Αποφόρτωση καρτέλες με ήχο σε αυτό το παράθυρο"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Αποφόρτωση όλες οι μη προστατευμένες καρτέλες σε άλλα παράθυρα"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Ενότητες αναδυόμενου"
+  },
+  "privacyHeading": {
+    "message": "Απόρρητο"
+  },
+  "privacyNoAllSites": {
+    "message": "Καμία άδεια πρόσβασης σε όλους τους ιστότοπους."
+  },
+  "privacyNoContent": {
+    "message": "Καμία πρόσβαση στο περιεχόμενο σελίδων ή σε δεδομένα ιστότοπων."
+  },
+  "privacyNoContentScripts": {
+    "message": "Χωρίς content scripts και χωρίς κώδικα που εισάγεται στις σελίδες."
+  },
+  "privacyNoHistory": {
+    "message": "Καμία πρόσβαση στο ιστορικό περιήγησης."
+  },
+  "privacyNoUrls": {
+    "message": "Καμία πρόσβαση σε URL, τίτλους καρτελών ή εικονίδια ιστότοπων."
+  },
+  "privacyParagraph1": {
+    "message": "Η επέκταση χρησιμοποιεί μόνο τις ελάχιστες άδειες για χρονοδιακόπτες, μενού περιβάλλοντος και αποθήκευση ρυθμίσεων."
+  },
+  "privacyParagraph2": {
+    "message": "Λειτουργεί με την τεχνική κατάσταση των καρτελών και αποθηκεύει μόνο ρυθμίσεις, προσωρινά αναγνωριστικά καρτελών και χρονικές σημάνσεις που χρειάζονται για την αποφόρτωση και την προστασία καρτελών."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Να μην εκφορτώνονται οι πρόσφατα χρησιμοποιημένες καρτέλες"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Αριθμός πρόσφατων καρτελών που παραμένουν φορτωμένες"
+  },
+  "protectionCleared": {
+    "message": "Η προστασία εκκαθαρίστηκε"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Προτεινόμενες ρυθμίσεις about:config"
+  },
+  "resetDefaults": {
+    "message": "Επαναφορά προεπιλογών"
+  },
+  "settingsTab": {
+    "message": "Ρυθμίσεις"
+  },
+  "showInContextMenu": {
+    "message": "Εμφάνιση στο μενού περιβάλλοντος της καρτέλας"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Να μη γίνεται αποδέσμευση από τη μνήμη των καρτελών στο ενεργό παράθυρο"
+  },
+  "skipAudibleTabs": {
+    "message": "Να μην αποφορτώνονται οι καρτέλες με ήχο"
+  },
+  "skipPinnedTabs": {
+    "message": "Να μην αποφορτώνονται οι καρφιτσωμένες καρτέλες"
+  },
+  "skipPrivateTabs": {
+    "message": "Να μην αποφορτώνονται οι ιδιωτικές καρτέλες"
+  },
+  "startupHeading": {
+    "message": "Απενεργοποίηση φόρτωσης ανενεργών καρτελών κατά την εκκίνηση του προγράμματος περιήγησης"
+  },
+  "startupIntroParagraph1": {
+    "message": "Αν το πρόγραμμα περιήγησης επαναφέρει πολλά παράθυρα και καρτέλες κατά την εκκίνηση, μπορείτε να απενεργοποιήσετε τη φόρτωση ανενεργών καρτελών κατά την εκκίνηση από τις ίδιες τις ρυθμίσεις του προγράμματος περιήγησης."
+  },
+  "startupIntroParagraph2": {
+    "message": "Τότε οι ανενεργές καρτέλες στο παρασκήνιο παραμένουν στη γραμμή καρτελών, αλλά δεν φορτώνουν το περιεχόμενό τους μέχρι να τις επιλέξετε."
+  },
+  "startupLoadingTab": {
+    "message": "Φόρτωση εκκίνησης"
+  },
+  "startupRulesHeading": {
+    "message": "Πώς λειτουργεί αυτό με τους κανόνες της επέκτασης"
+  },
+  "startupRulesParagraph1": {
+    "message": "Οι ρυθμίσεις «Προστασία από αποφόρτωση» συνεχίζουν να λειτουργούν για την αυτόματη και την ήπια χειροκίνητη αποφόρτωση μετά την εκκίνηση του προγράμματος περιήγησης."
+  },
+  "startupRulesParagraph2": {
+    "message": "Δεν αντικαθιστούν την επαναφορά καρτελών κατ’ απαίτηση· τη συμπληρώνουν κατά τη συνηθισμένη χρήση του προγράμματος περιήγησης."
+  },
+  "startupRulesParagraph3": {
+    "message": "Αν το πρόγραμμα περιήγησης εξακολουθεί να φορτώνει ανενεργές καρτέλες κατά την εκκίνηση, ελέγξτε αυτές τις δύο προτιμήσεις στο <code>about:config</code> και τις ρυθμίσεις επαναφοράς προηγούμενης συνεδρίας του προγράμματος περιήγησης."
+  },
+  "statsDisabled": {
+    "message": "Αυτόματη αποφόρτωση: ανενεργή, Όριο: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Φορτωμένες $loaded$, Αποφορτωμένες $unloaded$, Προστατευμένες $protected$, Όριο: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Έλεγχος καρτελών"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Η φόρτωση καρτελών εκτελείται ήδη"
+  },
+  "tabLoadingCanceled": {
+    "message": "Η φόρτωση καρτελών ακυρώθηκε"
+  },
+  "tabLoadingSection": {
+    "message": "Φόρτωση καρτελών"
+  },
+  "tabUnloadingSection": {
+    "message": "Αποφόρτωση ανενεργών καρτελών"
+  },
+  "tabs100Label": {
+    "message": "100 καρτέλες"
+  },
+  "tabs10Label": {
+    "message": "10 καρτέλες"
+  },
+  "tabs150Label": {
+    "message": "150 καρτέλες"
+  },
+  "tabs15Label": {
+    "message": "15 καρτέλες"
+  },
+  "tabs200Label": {
+    "message": "200 καρτέλες"
+  },
+  "tabs20Label": {
+    "message": "20 καρτέλες"
+  },
+  "tabs300Label": {
+    "message": "300 καρτέλες"
+  },
+  "tabs30Label": {
+    "message": "30 καρτέλες"
+  },
+  "tabs400Label": {
+    "message": "400 καρτέλες"
+  },
+  "tabs40Label": {
+    "message": "40 καρτέλες"
+  },
+  "tabs500Label": {
+    "message": "500 καρτέλες"
+  },
+  "tabs50Label": {
+    "message": "50 καρτέλες"
+  },
+  "tabs600Label": {
+    "message": "600 καρτέλες"
+  },
+  "tabs60Label": {
+    "message": "60 καρτέλες"
+  },
+  "tabs700Label": {
+    "message": "700 καρτέλες"
+  },
+  "tabs70Label": {
+    "message": "70 καρτέλες"
+  },
+  "tabs80Label": {
+    "message": "80 καρτέλες"
+  },
+  "tabs90Label": {
+    "message": "90 καρτέλες"
+  },
+  "tabsCount": {
+    "message": "$count$ καρτέλες",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Ενότητες ρυθμίσεων"
+  },
+  "time10Label": {
+    "message": "10 λεπτά"
+  },
+  "time10Menu": {
+    "message": "10 λεπ."
+  },
+  "time15Label": {
+    "message": "15 λεπτά"
+  },
+  "time15Menu": {
+    "message": "15 λεπ."
+  },
+  "time1Label": {
+    "message": "1 λεπτό"
+  },
+  "time1Menu": {
+    "message": "1 λεπ."
+  },
+  "time20Label": {
+    "message": "20 λεπτά"
+  },
+  "time20Menu": {
+    "message": "20 λεπ."
+  },
+  "time2Label": {
+    "message": "2 λεπτά"
+  },
+  "time2Menu": {
+    "message": "2 λεπ."
+  },
+  "time30Label": {
+    "message": "30 λεπτά"
+  },
+  "time30Menu": {
+    "message": "30 λεπ."
+  },
+  "time5Label": {
+    "message": "5 λεπτά"
+  },
+  "time5Menu": {
+    "message": "5 λεπ."
+  },
+  "time60Label": {
+    "message": "60 λεπτά"
+  },
+  "time60Menu": {
+    "message": "60 λεπ."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 λεπτά"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 λ."
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Αποφόρτωση ανενεργές καρτέλες σε ελαχιστοποιημένα παράθυρα"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Αποφόρτωση ανενεργές καρτέλες όταν το πρόγραμμα περιήγησης δεν έχει εστίαση"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Γιατί η επέκταση δεν μπορεί να το αλλάξει μόνη της"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Αυτές οι προτιμήσεις ανήκουν στις εσωτερικές ρυθμίσεις επαναφοράς συνεδρίας του προγράμματος περιήγησης."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Μια κανονική WebExtension δεν μπορεί να αλλάζει ελεύθερα τιμές του <code>about:config</code> ούτε να παρεμβαίνει πριν ξεκινήσει ο μηχανισμός επαναφοράς συνεδρίας του προγράμματος περιήγησης."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Γι’ αυτό το HiberTab δεν εμφανίζει διακόπτη που δεν θα μπορούσε πραγματικά να αλλάξει αυτή τη ρύθμιση."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Η πραγματική προστασία πριν από τη φόρτωση πρέπει να ενεργοποιηθεί χειροκίνητα στις ρυθμίσεις του προγράμματος περιήγησης. Μετά την εκκίνηση, η επέκταση θα συνεχίσει να διαχειρίζεται την αποφόρτωση καρτελών σύμφωνα με τους δικούς της κανόνες."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Αποφόρτωση παραθύρου και εστίασης"
+  },
+  "windowTabsProtection": {
+    "message": "Να μην αποφορτώνονται καρτέλες σε αυτό το παράθυρο"
+  },
+  "windowTabsUnprotection": {
+    "message": "Να επιτρέπεται η αποφόρτωση καρτέλες σε αυτό το παράθυρο"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Άρση σίγασης καρτέλες σε σίγαση σε αυτό το παράθυρο"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Δεν ήταν δυνατή η ενέργεια Άρση σίγασης καρτέλες σε σίγαση: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Άρση σίγασης καρτέλες σε σίγαση: $changed$, απέτυχαν: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Άρση σίγασης καρτέλες σε σίγαση: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Δεν βρέθηκαν καρτέλες σε σίγαση σε αυτό το παράθυρο"
+  },
+  "hotkeysTab": {
+    "message": "Συντομεύσεις"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Όνομα"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Συντόμευση"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Δεν έχει οριστεί"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Οι ρυθμίσεις συντομεύσεων δεν είναι διαθέσιμες σε αυτό το πρόγραμμα περιήγησης."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Αποφόρτωση όλες οι καρτέλες"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Αποφόρτωση όλες οι μη προστατευμένες καρτέλες"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Αποφόρτωση ανενεργές καρτέλες στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Αποφόρτωση ανενεργές μη προστατευμένες καρτέλες στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Αποφόρτωση καρτέλες με ήχο στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Αποφόρτωση ανενεργές καρτέλες σε άλλα παράθυρα"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Αποφόρτωση ανενεργές μη προστατευμένες καρτέλες σε άλλα παράθυρα"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Φόρτωση όλες οι καρτέλες στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Ακύρωση Φόρτωση καρτελών στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Σίγαση καρτέλες με ήχο στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Άρση σίγασης καρτέλες σε σίγαση στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Εναλλαγή προστασίας από αποφόρτωση για αυτήν την καρτέλα"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Εναλλαγή Προστασία από αποφόρτωση καρτελών στο εστιασμένο παράθυρο"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Εκκαθάριση Προστασία από αποφόρτωση καρτελών"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Ανοίξτε HiberTab Ρυθμίσεις"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Ενέργειες"
+  },
+  "hotkeysChange": {
+    "message": "Αλλαγή"
+  },
+  "hotkeysClear": {
+    "message": "Εκκαθάριση"
+  },
+  "hotkeysCancel": {
+    "message": "Ακύρωση"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Πατήστε νέα συντόμευση…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Η συντόμευση αποθηκεύτηκε."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Η συντόμευση διαγράφηκε."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Η επεξεργασία συντομεύσεων δεν είναι διαθέσιμη σε αυτό το πρόγραμμα περιήγησης."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Δεν ήταν δυνατή η αποθήκευση της συντόμευσης. Δοκιμάστε άλλη."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Πατήστε μια συντόμευση με Ctrl, Alt ή Command και ένα ακόμη πλήκτρο."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Η αλλαγή συντόμευσης ακυρώθηκε."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Εντολές"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Ρυθμίσεις"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Εναλλαγή Αποφόρτωση ανενεργές καρτέλες σε ελαχιστοποιημένα παράθυρα"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Εναλλαγή Φόρτωση καρτέλες στο εστιασμένο παράθυρο"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Εναλλαγή Να μην αποφορτώνονται καρτέλες"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Εναλλαγή Να μην αποφορτώνονται καρτέλες με ήχο"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Εναλλαγή Να μην αποφορτώνονται καρτέλες στο ενεργό παράθυρο"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Εναλλαγή Να μην αποφορτώνονται καρτέλες"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Εναλλαγή στο μενού περιβάλλοντος της καρτέλας"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Εντολές — Συντόμευση"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Ρυθμίσεις — Συντόμευση"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Ανενεργές καρτέλες"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Γιατί το HiberTab δεν το κάνει μόνο του"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "Το HiberTab αποφορτώνει καρτέλες μέσω του ενσωματωμένου μηχανισμού απόρριψης του προγράμματος περιήγησης."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Το Firefox δεν παρέχει στα WebExtensions ένα ασφαλές επίσημο API για τη μορφοποίηση μεμονωμένων καρτελών στη γραμμή καρτελών του προγράμματος περιήγησης."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Γι’ αυτό η εμφάνιση των αποφορτωμένων καρτελών πρέπει να ρυθμίζεται μέσω του προσαρμοσμένου αρχείου θέματος userChrome.css του προγράμματος περιήγησης και όχι μέσω της επέκτασης."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Πώς να ενεργοποιήσετε το userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Ανοίξτε <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Βρείτε το <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> και ορίστε την τιμή σε <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Ανοίξτε <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Βρείτε το <code>Profile Folder</code> / <code>Φάκελος προφίλ</code> και ανοίξτε αυτόν τον φάκελο."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Δημιουργήστε έναν φάκελο με όνομα <code>chrome</code> μέσα στον φάκελο προφίλ, αν δεν υπάρχει."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Δημιουργήστε ένα αρχείο με όνομα <code>userChrome.css</code> μέσα στον φάκελο <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Επικολλήστε το παρακάτω παράδειγμα CSS."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Κάντε πλήρη επανεκκίνηση του Firefox ή του LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Τυπικές διαδρομές macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Τυπικές διαδρομές userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Ο ασφαλέστερος τρόπος παραμένει να ανοίξετε τον πραγματικό φάκελο προφίλ από το about:support, επειδή τα ονόματα προφίλ διαφέρουν σε κάθε εγκατάσταση."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Παράδειγμα CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Το εφέ favicon εφαρμόζεται μόνο στην εικόνα του favicon. Δεν εφαρμόζει φίλτρα σε ολόκληρη την καρτέλα."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Παράδειγμα CSS για αποφορτωμένες καρτέλες"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Πώς να απενεργοποιήσετε εφέ που δεν χρειάζεστε"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Όλα τα μπλοκ CSS είναι ανεξάρτητα. Δεν χρειάζεται να τα χρησιμοποιήσετε όλα."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Για να απενεργοποιήσετε ένα μπλοκ, βάλτε <code>/*</code> πριν από αυτό και <code>*/</code> μετά από αυτό. Για να το ενεργοποιήσετε ξανά, αφαιρέστε αυτούς τους δύο δείκτες σχολίου."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Μην ενεργοποιείτε ταυτόχρονα το κανονικό μπλοκ favicon σε αποχρώσεις του γκρι και το προαιρετικό μπλοκ favicon αποχρώσεις του γκρι + αντιστροφή. Επιλέξτε ένα στυλ favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Απόδοση"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Αυτό το εφέ θα πρέπει να είναι ελαφρύ, επειδή το φίλτρο περιορίζεται στη μικρή εικόνα favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Η λιγότερο δαπανηρή σειρά είναι: μορφοποίηση κειμένου, προσθήκη του προαιρετικού συμβόλου φεγγαριού δίπλα στο favicon και εφαρμογή grayscale μόνο στο favicon. Η πλήρης αντιστροφή είναι καλύτερα να παραμείνει προαιρετική."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Αποφύγετε blur, animations, μεγάλες σκιές και φίλτρα σε ολόκληρη την καρτέλα. Είναι πιο δαπανηρά και δεν χρειάζονται εδώ."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Αν έχετε εκατοντάδες καρτέλες ανοικτές και θέλετε την πιο ελαφριά ρύθμιση, κρατήστε μόνο τα μπλοκ στυλ κειμένου και favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Σημαντικός περιορισμός"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "Το userChrome.css είναι προσαρμογή του προφίλ του προγράμματος περιήγησης, όχι μέρος του HiberTab. Ενημερώσεις του Firefox ή του LibreWolf μπορεί να αλλάξουν τους εσωτερικούς επιλογείς καρτελών, οπότε το CSS μπορεί να χρειαστεί προσαρμογή αργότερα."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Ταχύτητα φόρτωσης καρτελών"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Γρήγορη"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Αργή"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "Το HiberTab μπορεί να φορτώνει αυτόματα τις μη φορτωμένες καρτέλες στο παράθυρο που έχει την εστίαση μετά από μια σύντομη καθυστέρηση. Η ρύθμιση ταχύτητας φόρτωσης καρτελών ισχύει τόσο για την αυτόματη φόρτωση στο εστιασμένο παράθυρο όσο και για τη χειροκίνητη εντολή φόρτωσης: η γρήγορη λειτουργία στέλνει γρήγορα εντολές επαναφόρτωσης σε παρτίδες, ενώ η αργή λειτουργία ξεκινά τις καρτέλες πιο προσεκτικά και μπορεί να ακυρωθεί πριν ξεκινήσουν οι υπόλοιπες καρτέλες."
+  },
+  "infoProtectionParagraph": {
+    "message": "Το HiberTab μπορεί να προστατεύει καρφιτσωμένες καρτέλες, καρτέλες με ήχο, καρτέλες στο ενεργό παράθυρο, πρόσφατα χρησιμοποιημένες καρτέλες, χειροκίνητα προστατευμένες καρτέλες και ιδιωτικές καρτέλες όταν επιτρέπεται η πρόσβαση σε ιδιωτικά παράθυρα. Οι καρτέλες που προστατεύονται από το πρόγραμμα περιήγησης γίνονται πάντα σεβαστές στις αυτόματες και ήπιες λειτουργίες."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Τα χειροκίνητα στοιχεία ελέγχου μπορούν να αποφορτώσουν ή να φορτώσουν καρτέλες στο τρέχον παράθυρο, σε άλλα παράθυρα ή σε όλα τα παράθυρα. Οι εντολές ήχου μπορούν να αποφορτώσουν καρτέλες με ήχο, να θέσουν σε σίγαση καρτέλες με ήχο ή να καταργήσουν τη σίγαση καρτελών στο τρέχον παράθυρο. Οι συντομεύσεις μπορούν να εκτελούν εντολές και να αλλάζουν επιλεγμένες ρυθμίσεις χωρίς να ανοίγουν το αναδυόμενο παράθυρο."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Το αναδυόμενο παράθυρο έχει τις καρτέλες Εντολές και Ρυθμίσεις για γρήγορες ενέργειες και συχνές επιλογές. Η πλήρης σελίδα ρυθμίσεων περιέχει τις καρτέλες Ρυθμίσεις, Συντομεύσεις, Φόρτωση κατά την εκκίνηση, Προβολή μη φορτωμένων καρτελών και Πληροφορίες. Η καταχώριση HiberTab στο μενού περιβάλλοντος καρτέλας του browser μπορεί να εμφανιστεί ή να κρυφτεί, και η σελίδα προβολής μη φορτωμένων καρτελών εξηγεί πώς να τις μορφοποιήσετε μέσω userChrome.css."
+  }
+}

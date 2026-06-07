@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="optionsMainTitle">HiberTab</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup-page">
+    <header class="popup-header">
+      <img src="../icons/icon-32.svg" alt="" width="32" height="32">
+      <div class="popup-header-text">
+        <div class="popup-title-row">
+          <h1 data-i18n="optionsMainTitle">HiberTab</h1>
+          <span id="message" class="popup-message" aria-live="polite"></span>
+        </div>
+        <p id="statusLine" data-i18n="popupStatusLoading">Loading state…</p>
+      </div>
+    </header>
+
+    <section id="commandsPanel" class="popup-tab-panel active" aria-labelledby="commandsTabButton">
+      <section class="section">
+        <h2 class="section-title" data-i18n="tabUnloadingSection">Inactive tab unloading</h2>
+        <button id="discardAllInactive" class="text-button" type="button" data-i18n="popupDiscardAllInactive">Unload all tabs</button>
+        <button id="discardAllUnprotectedInactive" class="text-button" type="button" data-i18n="popupDiscardAllUnprotectedInactive">Unload all unprotected tabs</button>
+        <button id="discardInactiveInWindow" class="text-button" type="button" data-i18n="popupDiscardInactiveInWindow">Unload tabs in this window</button>
+        <button id="discardUnprotectedInactiveInWindow" class="text-button" type="button" data-i18n="popupDiscardUnprotectedInactiveInWindow">Unload unprotected tabs in this window</button>
+        <button id="discardAudibleTabsInWindow" class="text-button" type="button" data-i18n="popupDiscardAudibleTabsInWindow">Unload audible tabs in this window</button>
+        <button id="discardOtherWindows" class="text-button" type="button" data-i18n="popupDiscardOtherWindows">Unload tabs in other windows</button>
+        <button id="discardUnprotectedOtherWindows" class="text-button" type="button" data-i18n="popupDiscardUnprotectedOtherWindows">Unload unprotected tabs in other windows</button>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title" data-i18n="tabLoadingSection">Tab loading</h2>
+        <button id="loadAllTabsInWindow" class="text-button" type="button" data-i18n="contextLoadAllTabsInWindow">Load all tabs in this window</button>
+        <button id="cancelTabLoadingInWindow" class="text-button" type="button" data-i18n="contextCancelTabLoadingInWindow">Cancel tab loading in this window</button>
+        <button id="muteAudibleTabsInWindow" class="text-button" type="button" data-i18n="contextMuteAudibleTabsInWindow">Mute audible tabs in this window</button>
+        <button id="unmuteMutedTabsInWindow" class="text-button" type="button" data-i18n="contextUnmuteMutedTabsInWindow">Unmute muted tabs in this window</button>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title" data-i18n="discardProtectionSection">Tab unload protection</h2>
+        <label id="currentTabProtectionRow" class="check-row">
+          <input id="protectCurrentTab" type="checkbox">
+          <span data-i18n="currentTabProtection">Do not unload this tab</span>
+        </label>
+        <label id="windowTabsProtectionRow" class="check-row">
+          <input id="windowTabsProtection" type="checkbox">
+          <span data-i18n="windowTabsProtection">Do not unload tabs in this window</span>
+        </label>
+        <button id="clearProtections" class="text-button" type="button" data-i18n="contextClearAllProtections">Clear unload protection from all tabs</button>
+      </section>
+
+    </section>
+
+    <section id="settingsPanel" class="popup-tab-panel" aria-labelledby="settingsTabButton" hidden>
+      <section class="section">
+        <h2 class="section-title" data-i18n="tabUnloadingSection">Inactive tab unloading</h2>
+
+        <div class="setting-pair-row">
+          <label class="setting-pair-check" for="autoDiscardEnabled">
+            <input id="autoDiscardEnabled" type="checkbox">
+            <span id="autoDiscardEnabledLabel" data-i18n="autoDiscardByTime">Auto discard by time</span>
+          </label>
+          <select id="discardAfterMinutes" aria-labelledby="autoDiscardEnabledLabel"></select>
+        </div>
+        <div class="setting-pair-row">
+          <label class="setting-pair-check" for="loadedTabsLimiterEnabled">
+            <input id="loadedTabsLimiterEnabled" type="checkbox">
+            <span id="loadedTabsLimiterEnabledLabel" data-i18n="memoryTabsLimitSection">Tabs in memory limit</span>
+          </label>
+          <select id="maxLoadedTabsLimit" aria-labelledby="loadedTabsLimiterEnabledLabel"></select>
+        </div>
+        <div class="setting-pair-row">
+          <label class="setting-pair-check" for="unloadWhenBrowserInactiveEnabled">
+            <input id="unloadWhenBrowserInactiveEnabled" type="checkbox">
+            <span id="unloadWhenBrowserInactiveEnabledLabel" data-i18n="unloadWhenBrowserInactive">Unload when browser is not focused</span>
+          </label>
+          <select id="browserInactiveUnloadAfterMinutes" aria-labelledby="unloadWhenBrowserInactiveEnabledLabel"></select>
+        </div>
+        <label class="check-row">
+          <input id="unloadMinimizedWindowInactiveTabsEnabled" type="checkbox">
+          <span data-i18n="unloadMinimizedWindowInactiveTabs">Unload in minimized windows</span>
+        </label>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title" data-i18n="discardProtectionSection">Tab unload protection</h2>
+
+        <label class="check-row">
+          <input id="skipPinnedTabs" type="checkbox">
+          <span data-i18n="skipPinnedTabs">Do not discard pinned tabs</span>
+        </label>
+        <label class="check-row">
+          <input id="skipAudibleTabs" type="checkbox">
+          <span data-i18n="skipAudibleTabs">Do not discard tabs with audio</span>
+        </label>
+        <label class="check-row">
+          <input id="skipActiveWindowTabs" type="checkbox">
+          <span data-i18n="skipActiveWindowTabs">Do not unload tabs in the active window</span>
+        </label>
+        <div id="recentlyUsedProtectedTabLimitRow" class="setting-pair-row">
+          <label class="setting-pair-check" for="recentlyUsedTabsProtectionEnabled">
+            <input id="recentlyUsedTabsProtectionEnabled" type="checkbox">
+            <span id="recentlyUsedProtectedTabLimitLabel" data-i18n="protectRecentlyUsedTabs">Do not unload recently used tabs</span>
+          </label>
+          <select id="recentlyUsedProtectedTabLimit" aria-labelledby="recentlyUsedProtectedTabLimitLabel"></select>
+        </div>
+        <label id="skipPrivateTabsRow" class="check-row">
+          <input id="skipPrivateTabs" type="checkbox">
+          <span data-i18n="skipPrivateTabs">Do not discard private tabs</span>
+        </label>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title" data-i18n="tabLoadingSection">Tab loading</h2>
+
+        <label class="check-row">
+          <input id="autoLoadFocusedWindowTabsEnabled" type="checkbox">
+          <span data-i18n="autoLoadFocusedWindowTabs">Automatically load tabs in the focused window</span>
+        </label>
+        <label class="setting-pair-row" for="tabLoadingSpeedProfile">
+          <span class="setting-pair-label" data-i18n="tabLoadingSpeedProfile">Tab loading speed</span>
+          <select id="tabLoadingSpeedProfile" data-i18n-aria-label="tabLoadingSpeedProfile" aria-label="Tab loading speed"></select>
+        </label>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title" data-i18n="tabCheckingSection">Tab checking</h2>
+        <label class="field-row">
+          <span data-i18n="checkPeriodMinutes">Tab check frequency</span>
+          <select id="checkPeriodMinutes"></select>
+        </label>
+      </section>
+
+    </section>
+
+    <nav class="popup-tabs" data-i18n-aria-label="popupTabsNavigationLabel" aria-label="Popup sections">
+      <span class="popup-nav-left">
+        <button id="openOptions" class="footer-link-button" type="button" data-i18n="openFullSettings" hidden>Open full settings</button>
+      </span>
+      <span class="popup-tab-buttons">
+        <button id="commandsTabButton" class="popup-tab-button active" type="button" aria-controls="commandsPanel" aria-selected="true" data-i18n="popupCommandsTab">Commands</button>
+        <button id="settingsTabButton" class="popup-tab-button" type="button" aria-controls="settingsPanel" aria-selected="false" data-i18n="settingsTab">Settings</button>
+      </span>
+    </nav>
+  </main>
+
+  <script src="../shared/settings.js"></script>
+  <script src="../shared/setting-options.js"></script>
+  <script src="../shared/i18n-core.js"></script>
+  <script src="../shared/i18n-dom.js"></script>
+  <script src="../shared/i18n-format.js"></script>
+  <script src="../shared/ui-dom-helpers.js"></script>
+  <script src="../shared/ui-bindings.js"></script>
+  <script src="../shared/settings-panel-ui.js"></script>
+  <script src="../shared/private-browsing-access.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "about:config içinde etkinleştirilecekler"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Aç <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Sabitlenmiş sekmelerin de istek üzerine geri yüklenmesini istiyorsanız <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> değerini bulun ve <code>true</code> olarak ayarlayın."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "<code>browser.sessionstore.restore_on_demand</code> değerini bulun ve <code>true</code> olarak ayarlayın."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Yapılamadı Sessize al sesli sekmeler: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Sessize al sesli sekmeler: $changed$, başarısız: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Sessize al sesli sekmeler: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Zamana göre otomatik boşaltma"
+  },
+  "autoDiscardSection": {
+    "message": "Otomatik boşaltma"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Yükle sekmeler odaktaki pencerede"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Boşa almadan önce tarayıcı hareketsizlik süresi"
+  },
+  "checkPeriodMinutes": {
+    "message": "Sekme kontrol sıklığı"
+  },
+  "checkTabsSection": {
+    "message": "Sekme kontrolleri"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "İptal Sekme yükleme bu pencerede"
+  },
+  "contextClearAllProtections": {
+    "message": "Tüm sekmelerden boşaltma korumasını kaldır"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Tüm etkin olmayan sekmeleri boşalt"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Tüm etkin olmayan korumasız sekmeleri boşalt"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Boşa al etkin olmayan sekmeler bu pencerede"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Diğer pencerelerdeki etkin olmayan sekmeleri boşalt"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Boşa al etkin olmayan korumasız sekmeler bu pencerede"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Boşa al sesli sekmeler bu pencerede"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Boşa al etkin olmayan korumasız sekmeler diğer pencerelerde"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Yükle tüm sekmeler bu pencerede"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Sessize al sesli sekmeler bu pencerede"
+  },
+  "contextSettingTurnOff": {
+    "message": "Kapat"
+  },
+  "contextSettingTurnOn": {
+    "message": "Aç"
+  },
+  "contextSettings": {
+    "message": "Ayarlar…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Bu sekmenin korumasını değiştir"
+  },
+  "currentTabProtection": {
+    "message": "Bu sekmeyi boşaltma"
+  },
+  "currentTabUnprotection": {
+    "message": "Bu sekmenin boşaltılmasına izin ver"
+  },
+  "discardAfterMinutes": {
+    "message": "Bir sekmeyi bellekte tutma süresi"
+  },
+  "discardProtectionSection": {
+    "message": "Sekme boşa alma koruması"
+  },
+  "discardedCount": {
+    "message": "Boşaltılan: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Tamam"
+  },
+  "errorDetails": {
+    "message": "Hata. Ayrıntılar uzantı konsolunda."
+  },
+  "extensionDescription": {
+    "message": "Firefox için gizliliği önceliklendiren tasarıma sahip gelişmiş sekme hazırda bekletme."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Genel bilgi"
+  },
+  "generalInfoParagraph1": {
+    "message": "Firefox için gizliliği önceliklendiren tasarıma sahip gelişmiş sekme hazırda bekletme."
+  },
+  "generalInfoParagraph2": {
+    "message": "Uzantı tarayıcının yerleşik sekme boşaltma mekanizmasını kullanır: sekme kapatılmaz, sekme çubuğunda kalır ve geri döndüğünüzde yeniden yüklenir."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Zamana göre otomatik boşaltma, seçilen bellekte tutma süresinden daha uzun süre etkin olmayan sekmeleri boşaltır."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Gerçek boşaltma bir sonraki otomatik sekme kontrolünde gerçekleşir."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Sekme koruması, geçerli tarayıcı oturumu sırasında o sekmenin otomatik ve elle boşaltılmasını engeller."
+  },
+  "howItWorksHeading": {
+    "message": "Ana modlar"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Bellekteki sekme sınırı, şu anda yüklü olan sekmeleri sayar ve yüklü sekme sayısı seçilen sınırı aşarsa eski etkin olmayan sekmeleri boşaltır."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Sekme kontrol sıklığı hem zamana göre otomatik boşaltmayı hem de yüklü sekme sınırını etkiler."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Daha kısa aralık uzantının daha hızlı tepki vermesini sağlar; daha uzun aralık arka plan kontrollerini daha seyrek çalıştırır."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Tarayıcı uzantının gizli pencerelerde çalışmasına izin verirse “Gizli sekmeleri boşaltma” ayarı görünür."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Gizli pencere erişimine izin verilmezse uzantı gizli sekmeleri göremez veya yönetemez ve bu ayarı arayüzden gizler."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Etkin ve korumalı sekmeler sınıra dahil edilir, ancak boşaltılmaz."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Koruma kuralları, yüklü sekme sınırından önceliklidir. Korunan yüklü sekme sayısı seçilen sınırdan yüksekse, sınır değerinden daha fazla sekme yüklü kalabilir."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Bu koruma, uzantı modları etkinleştirilip devre dışı bırakıldığında korunur, ancak tarayıcı yeniden başlatıldığında sıfırlanır."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Pencere ve odak boşa alma, simge durumuna küçültülmüş pencerelerdeki etkin olmayan sekmeleri ve tarayıcı seçilen süre boyunca odakta olmadıktan sonra etkin olmayan sekmeleri boşa alabilir."
+  },
+  "infoMessagePrefix": {
+    "message": "Bilgi:"
+  },
+  "infoTab": {
+    "message": "Bilgi"
+  },
+  "interfaceSection": {
+    "message": "Arayüz"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Uzantı bir penceredeki etkin sekmeyi boşaltamaz. Birden fazla pencere açıksa her pencerenin kendi etkin sekmesi vardır ve bu sekme yüklü kalabilir."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Bir sekme tarayıcı veya başka bir uzantı tarafından otomatik boşaltmaya karşı korumalı olarak işaretlenmişse, HiberTab otomatik ve yumuşak modlarda onu her zaman atlar."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Bunun için ayrı bir ayar yoktur: bu teknik bayrak sekme koruması olarak değerlendirilir. Güçlü manuel komut, kullanıcının açıkça zorladığı bir işlem olarak kalır."
+  },
+  "limitationsHeading": {
+    "message": "Sınırlamalar"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Uzantı sayfa içeriğini okumaz veya form alanlarını incelemez: tarayıcı bir sekmeyi boşaltmayı reddederse, uzantı yalnızca teknik sekme tanımlayıcısını hatırlar ve siz o sekmeye dönene, sekmeyi kapatana veya tarayıcıyı yeniden başlatana kadar tekrar denemez."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Uzantı belleği megabayt cinsinden sınırlamaz. Bunun yerine anlaşılır kurallarla çalışır: bir sekmeyi bellekte tutma süresi ve yüklü sekme sınırı."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Uzantı adresler veya başlıklarla korumalı sekme listesi göstermez, çünkü URL’leri veya sekme başlıklarını okumaz."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Bunun yerine, korunan sekme sayısını gösterir ve bir sekmeyi korumak ya da tüm sekmelerden korumayı kaldırmak için komutlar sağlar."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Bazı sekmeler, tarayıcı bunları güvenli şekilde boşaltılamaz görürse boşaltılmayı reddedebilir; örneğin beforeunload, kaydedilmemiş veriler veya özel sayfa davranışı nedeniyle."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Bu, simge durumuna küçültülmüş veya odakta olmayan pencereler için de geçerlidir: HiberTab oradaki etkin olmayan sekmeleri boşa alabilir, ancak tarayıcı o pencerenin etkin sekmesini boşa almaya izin vermez."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Sekme yükleme iptal edildi — başlatıldı: $started$, başarısız: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Sekme yükleme iptal edildi — başlatıldı: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Yapılamadı Sekme yükleme: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Sekme yükleme — başlatıldı: $started$, başarısız: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Sekme yükleme — başlatıldı: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Komut bir sekme bağlam menüsünden çalıştırılırsa, menüyü açan sekme de yüklü kalır."
+  },
+  "manualDiscardHeading": {
+    "message": "Manuel kontroller"
+  },
+  "manualHardParagraph": {
+    "message": "“Tüm etkin olmayan sekmeleri boşalt” komutu güçlü bir manuel boşaltma komutudur: tarayıcı izin verirse sabitlenmiş sekmeleri, ses çalan sekmeleri ve tarayıcı tarafından otomatik boşaltmaya karşı korumalı olarak işaretlenmiş sekmeleri boşaltabilir."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Buna rağmen etkin sekmelere, zaten boşaltılmış sekmelere, gizli boşaltma devre dışıyken gizli sekmelere, elle korunan sekmelere veya tarayıcının daha önce boşaltmayı reddettiği sekmelere dokunmaz."
+  },
+  "manualSoftParagraph": {
+    "message": "“Tüm etkin olmayan korumasız sekmeleri boşalt” komutu yumuşak bir manuel boşaltma komutudur: ayrıca “Boşaltma koruması” ayarlarına uyar ve tarayıcı veya başka bir uzantı tarafından otomatik boşaltmaya karşı korumalı olarak işaretlenmiş sekmeleri her zaman atlar."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Yüklü sekme sınırı"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Bellekteki sekme sınırı"
+  },
+  "noAudibleTabsFound": {
+    "message": "Sesli sekme bulunamadı"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Bu pencerede sekme yüklemesi yok"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Boşa alınmış sekme bulunamadı"
+  },
+  "offShort": {
+    "message": "Kapalı"
+  },
+  "openFullSettings": {
+    "message": "Tam ayarları aç"
+  },
+  "openOptions": {
+    "message": "Ayarlar"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — ayarlar"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — ayarlar",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Ayarlar kaydedilemedi. Ayrıntılar uzantı konsolunda."
+  },
+  "optionsSubtitle": {
+    "message": "Firefox için gizliliği önceliklendiren tasarıma sahip gelişmiş sekme hazırda bekletme."
+  },
+  "popupCommandsTab": {
+    "message": "Komutlar"
+  },
+  "popupStatusLoading": {
+    "message": "Durum yükleniyor…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Boşa al tüm sekmeler"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Boşa al tüm korumasız sekmeler"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Boşa al sekmeler bu pencerede"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Boşa al sekmeler diğer pencerelerde"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Boşa al tüm korumasız sekmeler bu pencerede"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Boşa al sesli sekmeler bu pencerede"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Boşa al tüm korumasız sekmeler diğer pencerelerde"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Açılır pencere bölümleri"
+  },
+  "privacyHeading": {
+    "message": "Gizlilik"
+  },
+  "privacyNoAllSites": {
+    "message": "Tüm web sitelerine erişim izni yok."
+  },
+  "privacyNoContent": {
+    "message": "Sayfa içeriğine veya web sitesi verilerine erişim yok."
+  },
+  "privacyNoContentScripts": {
+    "message": "İçerik betikleri ve sayfalara enjekte edilen kod yok."
+  },
+  "privacyNoHistory": {
+    "message": "Tarayıcı geçmişine erişim yok."
+  },
+  "privacyNoUrls": {
+    "message": "URL’lere, sekme başlıklarına veya site simgelerine erişim yok."
+  },
+  "privacyParagraph1": {
+    "message": "Uzantı yalnızca zamanlayıcılar, bağlam menüleri ve ayar depolama için gerekli en az izinleri kullanır."
+  },
+  "privacyParagraph2": {
+    "message": "Teknik sekme durumuyla çalışır ve yalnızca ayarları, geçici sekme tanımlayıcılarını ve sekmeleri boşaltmak ve korumak için gereken zaman damgalarını saklar."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Yakın zamanda kullanılan sekmeleri boşaltma"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Yüklü tutulacak son sekme sayısı"
+  },
+  "protectionCleared": {
+    "message": "Koruma temizlendi"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Önerilen about:config ayarları"
+  },
+  "resetDefaults": {
+    "message": "Varsayılanlara sıfırla"
+  },
+  "settingsTab": {
+    "message": "Ayarlar"
+  },
+  "showInContextMenu": {
+    "message": "Sekme bağlam menüsünde göster"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Etkin penceredeki sekmeleri bellekten boşaltma"
+  },
+  "skipAudibleTabs": {
+    "message": "Ses çalan sekmeleri boşaltma"
+  },
+  "skipPinnedTabs": {
+    "message": "Sabitlenmiş sekmeleri boşaltma"
+  },
+  "skipPrivateTabs": {
+    "message": "Gizli sekmeleri boşaltma"
+  },
+  "startupHeading": {
+    "message": "Tarayıcı başlangıcında etkin olmayan sekmelerin yüklenmesini devre dışı bırak"
+  },
+  "startupIntroParagraph1": {
+    "message": "Tarayıcı başlangıçta çok sayıda pencere ve sekmeyi geri yüklüyorsa, tarayıcının kendi ayarlarını kullanarak başlangıçta etkin olmayan sekmelerin yüklenmesini devre dışı bırakabilirsiniz."
+  },
+  "startupIntroParagraph2": {
+    "message": "Böylece arka plandaki etkin olmayan sekmeler sekme çubuğunda kalır, ancak siz seçene kadar içeriklerini yüklemez."
+  },
+  "startupLoadingTab": {
+    "message": "Başlangıç yükleme"
+  },
+  "startupRulesHeading": {
+    "message": "Bu, uzantı kurallarıyla nasıl çalışır"
+  },
+  "startupRulesParagraph1": {
+    "message": "“Boşaltma koruması” ayarları, tarayıcı başladıktan sonra otomatik ve yumuşak manuel boşaltma için çalışmaya devam eder."
+  },
+  "startupRulesParagraph2": {
+    "message": "Bunlar istek üzerine sekme geri yüklemenin yerini almaz; normal tarayıcı kullanımı sırasında onu tamamlar."
+  },
+  "startupRulesParagraph3": {
+    "message": "Tarayıcı başlangıçta etkin olmayan sekmeleri yine de yüklemeye başlarsa, bu iki <code>about:config</code> tercihini ve tarayıcının önceki oturum geri yükleme ayarlarını kontrol edin."
+  },
+  "statsDisabled": {
+    "message": "Otomatik boşaltma: Kapalı, Sınır: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Yüklü $loaded$, Boşaltılmış $unloaded$, Korumalı $protected$, Sınır: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Sekme kontrolü"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Sekme yükleme zaten çalışıyor"
+  },
+  "tabLoadingCanceled": {
+    "message": "Sekme yükleme iptal edildi"
+  },
+  "tabLoadingSection": {
+    "message": "Sekme yükleme"
+  },
+  "tabUnloadingSection": {
+    "message": "Etkin olmayan sekmeleri boşa alma"
+  },
+  "tabs100Label": {
+    "message": "100 sekme"
+  },
+  "tabs10Label": {
+    "message": "10 sekme"
+  },
+  "tabs150Label": {
+    "message": "150 sekme"
+  },
+  "tabs15Label": {
+    "message": "15 sekme"
+  },
+  "tabs200Label": {
+    "message": "200 sekme"
+  },
+  "tabs20Label": {
+    "message": "20 sekme"
+  },
+  "tabs300Label": {
+    "message": "300 sekme"
+  },
+  "tabs30Label": {
+    "message": "30 sekme"
+  },
+  "tabs400Label": {
+    "message": "400 sekme"
+  },
+  "tabs40Label": {
+    "message": "40 sekme"
+  },
+  "tabs500Label": {
+    "message": "500 sekme"
+  },
+  "tabs50Label": {
+    "message": "50 sekme"
+  },
+  "tabs600Label": {
+    "message": "600 sekme"
+  },
+  "tabs60Label": {
+    "message": "60 sekme"
+  },
+  "tabs700Label": {
+    "message": "700 sekme"
+  },
+  "tabs70Label": {
+    "message": "70 sekme"
+  },
+  "tabs80Label": {
+    "message": "80 sekme"
+  },
+  "tabs90Label": {
+    "message": "90 sekme"
+  },
+  "tabsCount": {
+    "message": "$count$ sekme",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Ayar bölümleri"
+  },
+  "time10Label": {
+    "message": "10 dakika"
+  },
+  "time10Menu": {
+    "message": "10 dk"
+  },
+  "time15Label": {
+    "message": "15 dakika"
+  },
+  "time15Menu": {
+    "message": "15 dk"
+  },
+  "time1Label": {
+    "message": "1 dakika"
+  },
+  "time1Menu": {
+    "message": "1 dk"
+  },
+  "time20Label": {
+    "message": "20 dakika"
+  },
+  "time20Menu": {
+    "message": "20 dk"
+  },
+  "time2Label": {
+    "message": "2 dakika"
+  },
+  "time2Menu": {
+    "message": "2 dk"
+  },
+  "time30Label": {
+    "message": "30 dakika"
+  },
+  "time30Menu": {
+    "message": "30 dk"
+  },
+  "time5Label": {
+    "message": "5 dakika"
+  },
+  "time5Menu": {
+    "message": "5 dk"
+  },
+  "time60Label": {
+    "message": "60 dakika"
+  },
+  "time60Menu": {
+    "message": "60 dk"
+  },
+  "timeHalfLabel": {
+    "message": "0,5 dakika"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 dk"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Boşa al etkin olmayan sekmeler simge durumuna küçültülmüş pencerelerde"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Boşa al etkin olmayan sekmeler tarayıcı odakta değilken"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Uzantı bunu neden kendi başına değiştiremiyor"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Bu tercihler tarayıcının dahili oturum geri yükleme ayarlarına aittir."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Normal bir WebExtension, <code>about:config</code> değerlerini serbestçe değiştiremez ve tarayıcının oturum geri yükleme mekanizması başlamadan önce müdahale edemez."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Bu nedenle HiberTab, bu ayarı değiştiremeyecek bir anahtar göstermez."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Yükleme öncesi gerçek koruma tarayıcı ayarlarında elle etkinleştirilmelidir. Tarayıcı başladıktan sonra uzantı, sekme boşaltmayı kendi kurallarına göre yönetmeye devam eder."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Pencere ve odak boşa alma"
+  },
+  "windowTabsProtection": {
+    "message": "Boşa alma sekmeler bu pencerede"
+  },
+  "windowTabsUnprotection": {
+    "message": "Boşa almaya izin ver sekmeler bu pencerede"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Sesi aç sessize alınmış sekmeler bu pencerede"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Yapılamadı Sesi aç sessize alınmış sekmeler: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Sesi aç sessize alınmış sekmeler: $changed$, başarısız: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Sesi aç sessize alınmış sekmeler: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Bu pencerede sessize alınmış sekme bulunamadı"
+  },
+  "hotkeysTab": {
+    "message": "Kısayollar"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Ad"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Kısayol"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Ayarlanmadı"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Kısayol ayarları bu tarayıcıda kullanılamıyor."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Boşa al tüm sekmeler"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Boşa al tüm korumasız sekmeler"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Boşa al etkin olmayan sekmeler odaktaki pencerede"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Boşa al etkin olmayan korumasız sekmeler odaktaki pencerede"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Boşa al sesli sekmeler odaktaki pencerede"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Boşa al etkin olmayan sekmeler diğer pencerelerde"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Boşa al etkin olmayan korumasız sekmeler diğer pencerelerde"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Yükle tüm sekmeler odaktaki pencerede"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "İptal Sekme yükleme odaktaki pencerede"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Sessize al sesli sekmeler odaktaki pencerede"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Sesi aç sessize alınmış sekmeler odaktaki pencerede"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Bu sekme için boşaltma korumasını aç/kapat"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Değiştir Sekme boşa alma koruması odaktaki pencerede"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Temizle Sekme boşa alma koruması"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Aç HiberTab Ayarlar"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Eylemler"
+  },
+  "hotkeysChange": {
+    "message": "Değiştir"
+  },
+  "hotkeysClear": {
+    "message": "Temizle"
+  },
+  "hotkeysCancel": {
+    "message": "İptal"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Yeni kısayola basın…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Kısayol kaydedildi."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Kısayol temizlendi."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Kısayol düzenleme bu tarayıcıda kullanılamıyor."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Kısayol kaydedilemedi. Başka bir kısayol deneyin."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Ctrl, Alt veya Command ile başka bir tuş içeren bir kısayola basın."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Kısayol değişikliği iptal edildi."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Komutlar"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Ayarlar"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Değiştir Boşa al etkin olmayan sekmeler simge durumuna küçültülmüş pencerelerde"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Değiştir Yükle sekmeler odaktaki pencerede"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Değiştir Boşa alma sekmeler"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Değiştir Boşa alma sesli sekmeler"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Değiştir Boşa alma sekmeler etkin pencerede"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Değiştir Boşa alma sekmeler"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Değiştir sekme bağlam menüsünde"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Komutlar — Kısayol"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Ayarlar — Kısayol"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Boşaltılan sekmeler"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "HiberTab bunu neden kendi yapmıyor"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab, tarayıcının yerleşik discard mekanizması üzerinden sekmeleri boşaltır."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox, WebExtensions’a tarayıcı sekme çubuğundaki tek tek sekmeleri biçimlendirmek için güvenli resmi bir API vermez."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Bu nedenle boşaltılmış sekmelerin görünümü, eklenti üzerinden değil tarayıcının özel userChrome.css tema dosyası üzerinden yapılandırılmalıdır."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "userChrome.css nasıl etkinleştirilir"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Aç <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "<code>toolkit.legacyUserProfileCustomizations.stylesheets</code> ayarını bulun ve değerini <code>true</code> yapın."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Aç <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "<code>Profile Folder</code> / <code>Profil Klasörü</code> alanını bulun ve o klasörü açın."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Profil klasörünün içinde yoksa <code>chrome</code> adlı bir klasör oluşturun."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "<code>chrome</code> klasörünün içinde <code>userChrome.css</code> adlı bir dosya oluşturun."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Aşağıdaki CSS örneğini yapıştırın."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Firefox veya LibreWolf’u tamamen yeniden başlatın."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Tipik macOS yolları"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Tipik userChrome.css yolları"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "En güvenli yol yine gerçek profil klasörünü about:support üzerinden açmaktır, çünkü profil adları her kurulumda farklıdır."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS örneği"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Favicon efekti yalnızca favicon görüntüsüne uygulanır. Tüm sekmeye filtre efekti uygulamaz."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Boşaltılmış sekmeler için CSS örneği"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "İhtiyacınız olmayan efektleri nasıl kapatırsınız"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Tüm CSS blokları bağımsızdır. Hepsini kullanmanız gerekmez."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Bir bloğu kapatmak için önüne <code>/*</code>, arkasına <code>*/</code> koyun. Tekrar açmak için bu iki yorum işaretini kaldırın."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Normal grayscale favicon bloğunu ve isteğe bağlı grayscale + invert favicon bloğunu aynı anda etkinleştirmeyin. Tek bir favicon stili seçin."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Performans"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Bu efekt düşük maliyetli olmalıdır, çünkü filtre küçük favicon görüntüsüyle sınırlıdır."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Daha düşük maliyetli sıra şöyledir: metni biçimlendirmek, favicon yanına isteğe bağlı ay işaretini eklemek ve grayscale’i yalnızca favicon’a uygulamak. Tam invert’i isteğe bağlı bırakmak daha iyidir."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Blur, animasyonlar, büyük gölgeler ve tüm sekmeye uygulanan filtrelerden kaçının. Bunlar daha maliyetlidir ve burada gerekli değildir."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Yüzlerce sekmeyi açık tutuyorsanız ve en hafif kurulumu istiyorsanız, yalnızca metin stili ve favicon stili bloklarını bırakın."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Önemli sınırlama"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css bir tarayıcı profili özelleştirmesidir, HiberTab’ın parçası değildir. Firefox veya LibreWolf güncellemeleri dahili sekme seçicilerini değiştirebilir, bu nedenle CSS daha sonra ayar gerektirebilir."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Sekme yükleme hızı"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Hızlı"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Yavaş"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab, kısa bir gecikmeden sonra odaktaki pencerede boşaltılmış sekmeleri otomatik olarak yükleyebilir. Sekme yükleme hızı ayarı hem odaktaki pencerenin otomatik yüklenmesi hem de manuel yükleme komutu için geçerlidir: hızlı mod yenileme komutlarını toplu olarak hızla gönderir, yavaş mod ise sekmeleri daha dikkatli başlatır ve kalan sekmeler başlatılmadan önce iptal edilebilir."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab sabitlenmiş sekmeleri, sesli sekmeleri, etkin penceredeki sekmeleri, son kullanılan sekmeleri, manuel olarak korunan sekmeleri ve özel pencere erişimi izinliyse özel sekmeleri koruyabilir. Tarayıcı tarafından korunan sekmelere otomatik ve yumuşak modlarda her zaman saygı gösterilir."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Manuel kontroller geçerli pencerede, diğer pencerelerde veya tüm pencerelerde sekmeleri boşaltabilir ya da yükleyebilir. Ses komutları sesli sekmeleri boşaltabilir, sesli sekmeleri sessize alabilir veya geçerli pencerede sessize alınmış sekmelerin sesini açabilir. Kısayollar, açılır pencereyi açmadan komutları çalıştırabilir ve seçili ayarları değiştirebilir."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Açılır pencerede hızlı işlemler ve sık kullanılan seçenekler için Komutlar ve Ayarlar sekmeleri bulunur. Tam ayarlar sayfasında Ayarlar, Kısayollar, Başlangıçta yükleme, Boşaltılmış sekme görünümü ve Bilgi sekmeleri vardır. Tarayıcı sekmesi bağlam menüsündeki HiberTab girişi gösterilebilir veya gizlenebilir; boşaltılmış sekme görünümü sayfası sekmelerin userChrome.css ile nasıl biçimlendirileceğini açıklar."
+  }
+}

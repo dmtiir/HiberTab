@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Що ввімкнути в about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Відкрийте <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Знайдіть <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> і встановіть значення <code>true</code>, якщо хочете, щоб закріплені вкладки також відновлювалися на вимогу."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Знайдіть <code>browser.sessionstore.restore_on_demand</code> і встановіть значення <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Не вдалося Приглушити вкладки зі звуком: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Приглушити вкладки зі звуком: $changed$, помилок: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Приглушити вкладки зі звуком: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Автовивантаження за часом"
+  },
+  "autoDiscardSection": {
+    "message": "Автовивантаження"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Завантажити вкладки у вікні у фокусі"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Час неактивності браузера до вивантаження"
+  },
+  "checkPeriodMinutes": {
+    "message": "Частота перевірки вкладок"
+  },
+  "checkTabsSection": {
+    "message": "Перевірка вкладок"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Скасувати Завантаження вкладок у цьому вікні"
+  },
+  "contextClearAllProtections": {
+    "message": "Зняти захист від вивантаження з усіх вкладок"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Вивантажити всі неактивні вкладки"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Вивантажити всі неактивні незахищені вкладки"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Вивантажити неактивні вкладки у цьому вікні"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Вивантажити неактивні вкладки в інших вікнах"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Вивантажити неактивні незахищені вкладки у цьому вікні"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Вивантажити вкладки зі звуком у цьому вікні"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Вивантажити неактивні незахищені вкладки в інших вікнах"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Завантажити усі вкладки у цьому вікні"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Приглушити вкладки зі звуком у цьому вікні"
+  },
+  "contextSettingTurnOff": {
+    "message": "Вимкнути"
+  },
+  "contextSettingTurnOn": {
+    "message": "Увімкнути"
+  },
+  "contextSettings": {
+    "message": "Налаштування…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Перемкнути захист цієї вкладки"
+  },
+  "currentTabProtection": {
+    "message": "Не вивантажувати цю вкладку"
+  },
+  "currentTabUnprotection": {
+    "message": "Дозволити вивантаження цієї вкладки"
+  },
+  "discardAfterMinutes": {
+    "message": "Час утримання вкладки в пам’яті"
+  },
+  "discardProtectionSection": {
+    "message": "Захист від вивантаження вкладок"
+  },
+  "discardedCount": {
+    "message": "Вивантажено: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "errorDetails": {
+    "message": "Помилка. Подробиці в консолі розширення."
+  },
+  "extensionDescription": {
+    "message": "Розширена гібернація вкладок для Firefox із пріоритетом приватності."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Загальна інформація"
+  },
+  "generalInfoParagraph1": {
+    "message": "Розширена гібернація вкладок для Firefox із пріоритетом приватності."
+  },
+  "generalInfoParagraph2": {
+    "message": "Розширення використовує штатний механізм вивантаження вкладок браузера: вкладка не закривається, залишається на панелі вкладок і знову завантажується, коли ви до неї повертаєтеся."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Автовивантаження за часом вивантажує вкладки, які були неактивні довше за вибраний час утримання вкладки в пам’яті."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Фактичне вивантаження відбувається під час найближчої автоматичної перевірки вкладок."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Захист вкладки запобігає автоматичному та ручному вивантаженню цієї вкладки протягом поточної сесії браузера."
+  },
+  "howItWorksHeading": {
+    "message": "Основні режими"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Ліміт вкладок у пам’яті рахує поточні завантажені вкладки та вивантажує старі неактивні вкладки, якщо кількість завантажених вкладок перевищила вибраний ліміт."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Частота перевірки вкладок впливає і на автовивантаження за часом, і на ліміт завантажених вкладок."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Менший інтервал дає швидшу реакцію розширення; більший інтервал рідше запускає фонові перевірки."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Якщо браузер дозволив розширенню працювати в приватних вікнах, з’являється налаштування «Не вивантажувати приватні вкладки»."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Якщо доступ до приватних вікон не дозволено, розширення не бачить і не керує приватними вкладками та приховує це налаштування з інтерфейсу."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Активні та захищені вкладки враховуються в ліміті, але не вивантажуються."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Правила захисту мають пріоритет над лімітом завантажених вкладок. Якщо захищених завантажених вкладок більше, ніж вибраний ліміт, завантаженими можуть залишитися більше вкладок, ніж значення ліміту."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Цей захист зберігається під час увімкнення й вимкнення режимів розширення, але скидається після перезапуску браузера."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Вивантаження за вікном і фокусом може вивантажувати неактивні вкладки зі згорнутих вікон і після того, як браузер не був у фокусі вибраний час."
+  },
+  "infoMessagePrefix": {
+    "message": "Інформація:"
+  },
+  "infoTab": {
+    "message": "Інформація"
+  },
+  "interfaceSection": {
+    "message": "Інтерфейс"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Розширення не може вивантажити активну вкладку вікна. Якщо відкрито кілька вікон, у кожному є своя активна вкладка, і вона може залишитися завантаженою."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Якщо вкладка позначена браузером або іншим розширенням як захищена від автоматичного вивантаження, HiberTab завжди пропускає її в автоматичних і м’яких режимах."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Окремого налаштування для цього немає: така технічна ознака вважається захистом вкладки. Жорстка ручна команда залишається явною примусовою дією користувача."
+  },
+  "limitationsHeading": {
+    "message": "Обмеження"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Розширення не читає вміст сторінок і не перевіряє поля форм: якщо браузер відмовився вивантажити вкладку, розширення запам’ятовує тільки технічний ідентифікатор вкладки й більше не повторює спробу до повернення до цієї вкладки, закриття вкладки або перезапуску браузера."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Розширення не обмежує пам’ять у мегабайтах. Натомість воно працює через зрозумілі правила: час утримання вкладки в пам’яті та ліміт кількості завантажених вкладок."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Розширення не показує список захищених вкладок з адресами або назвами, бо не читає URL і назви вкладок."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Натомість розширення показує кількість захищених вкладок і надає команди, щоб захистити вкладку або зняти захист з усіх вкладок."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Деякі вкладки можуть відмовитися вивантажуватися, якщо браузер вважає, що їх не можна безпечно вивантажити, наприклад через beforeunload, незбережені дані або особливу поведінку сторінки."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Це також стосується згорнутих або нефокусованих вікон: HiberTab може вивантажувати там неактивні вкладки, але браузер не дозволяє вивантажити активну вкладку цього вікна."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Завантаження вкладок скасовано — запущено: $started$, помилок: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Завантаження вкладок скасовано — запущено: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Не вдалося Завантаження вкладок: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Завантаження вкладок — запущено: $started$, помилок: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Завантаження вкладок — запущено: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Якщо команда запускається з контекстного меню вкладки, вкладка, через яку відкрито меню, також залишається завантаженою."
+  },
+  "manualDiscardHeading": {
+    "message": "Ручне керування"
+  },
+  "manualHardParagraph": {
+    "message": "Команда «Вивантажити всі неактивні вкладки» — це жорстка ручна команда: вона може вивантажити закріплені вкладки, вкладки зі звуком і вкладки, позначені браузером як захищені від автоматичного вивантаження, якщо браузер це дозволить."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Водночас вона не чіпає активні вкладки, уже вивантажені вкладки, приватні вкладки, коли приватне вивантаження вимкнено, вкладки з ручним захистом і вкладки, які браузер уже відмовився вивантажувати."
+  },
+  "manualSoftParagraph": {
+    "message": "Команда «Вивантажити всі неактивні незахищені вкладки» — це м’яка ручна команда: вона додатково враховує налаштування «Захист від вивантаження» і завжди пропускає вкладки, позначені браузером або іншим розширенням як захищені від автоматичного вивантаження."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Ліміт завантажених вкладок"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Ліміт вкладок у пам’яті"
+  },
+  "noAudibleTabsFound": {
+    "message": "Вкладки зі звуком не знайдено"
+  },
+  "noTabLoadingInWindow": {
+    "message": "У цьому вікні немає завантаження вкладок"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Вивантажені вкладки не знайдено"
+  },
+  "offShort": {
+    "message": "Вимк."
+  },
+  "openFullSettings": {
+    "message": "Відкрити повні налаштування"
+  },
+  "openOptions": {
+    "message": "Налаштування"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — налаштування"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — налаштування",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Не вдалося зберегти налаштування. Подробиці в консолі розширення."
+  },
+  "optionsSubtitle": {
+    "message": "Розширена гібернація вкладок для Firefox із пріоритетом приватності."
+  },
+  "popupCommandsTab": {
+    "message": "Команди"
+  },
+  "popupStatusLoading": {
+    "message": "Завантаження стану…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Вивантажити усі вкладки"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Вивантажити усі незахищені вкладки"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Вивантажити вкладки у цьому вікні"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Вивантажити вкладки в інших вікнах"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Вивантажити усі незахищені вкладки у цьому вікні"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Вивантажити вкладки зі звуком у цьому вікні"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Вивантажити усі незахищені вкладки в інших вікнах"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Розділи popup"
+  },
+  "privacyHeading": {
+    "message": "Приватність"
+  },
+  "privacyNoAllSites": {
+    "message": "Немає дозволу на доступ до всіх сайтів."
+  },
+  "privacyNoContent": {
+    "message": "Немає доступу до вмісту сторінок або даних сайтів."
+  },
+  "privacyNoContentScripts": {
+    "message": "Немає content scripts і коду, який вбудовується у сторінки."
+  },
+  "privacyNoHistory": {
+    "message": "Немає доступу до історії браузера."
+  },
+  "privacyNoUrls": {
+    "message": "Немає доступу до URL, назв вкладок або значків сайтів."
+  },
+  "privacyParagraph1": {
+    "message": "Розширення використовує лише мінімальні дозволи для таймерів, контекстного меню та зберігання налаштувань."
+  },
+  "privacyParagraph2": {
+    "message": "Воно працює з технічним станом вкладок і зберігає тільки налаштування, тимчасові ідентифікатори вкладок і часові позначки, потрібні для вивантаження та захисту вкладок."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Не вивантажувати нещодавно використані вкладки"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Кількість нещодавніх вкладок, які залишати завантаженими"
+  },
+  "protectionCleared": {
+    "message": "Захист знято"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Рекомендовані налаштування about:config"
+  },
+  "resetDefaults": {
+    "message": "Скинути до типових значень"
+  },
+  "settingsTab": {
+    "message": "Налаштування"
+  },
+  "showInContextMenu": {
+    "message": "Показувати в контекстному меню вкладки"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Не вивантажувати з пам’яті вкладки активного вікна"
+  },
+  "skipAudibleTabs": {
+    "message": "Не вивантажувати вкладки зі звуком"
+  },
+  "skipPinnedTabs": {
+    "message": "Не вивантажувати закріплені вкладки"
+  },
+  "skipPrivateTabs": {
+    "message": "Не вивантажувати приватні вкладки"
+  },
+  "startupHeading": {
+    "message": "Вимкнення завантаження неактивних вкладок під час запуску браузера"
+  },
+  "startupIntroParagraph1": {
+    "message": "Якщо під час запуску браузер відновлює багато вікон і вкладок, ви можете вимкнути завантаження неактивних вкладок під час запуску засобами самого браузера."
+  },
+  "startupIntroParagraph2": {
+    "message": "Тоді фонові неактивні вкладки залишаються на панелі вкладок, але не завантажують вміст, доки ви їх не виберете."
+  },
+  "startupLoadingTab": {
+    "message": "Стартове завантаження"
+  },
+  "startupRulesHeading": {
+    "message": "Як це поєднується з правилами розширення"
+  },
+  "startupRulesParagraph1": {
+    "message": "Налаштування «Захист від вивантаження» і надалі працюють для автоматичного та м’якого ручного вивантаження після запуску браузера."
+  },
+  "startupRulesParagraph2": {
+    "message": "Вони не замінюють відновлення вкладок на вимогу, а доповнюють його під час звичайної роботи."
+  },
+  "startupRulesParagraph3": {
+    "message": "Якщо браузер усе одно починає завантажувати неактивні вкладки під час запуску, перевірте ці два параметри в <code>about:config</code> і налаштування відновлення попередньої сесії в самому браузері."
+  },
+  "statsDisabled": {
+    "message": "Автовивантаження: вимк., Ліміт: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Завантажено $loaded$, Вивантажено $unloaded$, Захищено $protected$, Ліміт: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Перевірка вкладок"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Завантаження вкладок уже виконується"
+  },
+  "tabLoadingCanceled": {
+    "message": "Завантаження вкладок скасовано"
+  },
+  "tabLoadingSection": {
+    "message": "Завантаження вкладок"
+  },
+  "tabUnloadingSection": {
+    "message": "Вивантаження неактивних вкладок"
+  },
+  "tabs100Label": {
+    "message": "100 вкладок"
+  },
+  "tabs10Label": {
+    "message": "10 вкладок"
+  },
+  "tabs150Label": {
+    "message": "150 вкладок"
+  },
+  "tabs15Label": {
+    "message": "15 вкладок"
+  },
+  "tabs200Label": {
+    "message": "200 вкладок"
+  },
+  "tabs20Label": {
+    "message": "20 вкладок"
+  },
+  "tabs300Label": {
+    "message": "300 вкладок"
+  },
+  "tabs30Label": {
+    "message": "30 вкладок"
+  },
+  "tabs400Label": {
+    "message": "400 вкладок"
+  },
+  "tabs40Label": {
+    "message": "40 вкладок"
+  },
+  "tabs500Label": {
+    "message": "500 вкладок"
+  },
+  "tabs50Label": {
+    "message": "50 вкладок"
+  },
+  "tabs600Label": {
+    "message": "600 вкладок"
+  },
+  "tabs60Label": {
+    "message": "60 вкладок"
+  },
+  "tabs700Label": {
+    "message": "700 вкладок"
+  },
+  "tabs70Label": {
+    "message": "70 вкладок"
+  },
+  "tabs80Label": {
+    "message": "80 вкладок"
+  },
+  "tabs90Label": {
+    "message": "90 вкладок"
+  },
+  "tabsCount": {
+    "message": "$count$ вкладок",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Розділи налаштувань"
+  },
+  "time10Label": {
+    "message": "10 хвилин"
+  },
+  "time10Menu": {
+    "message": "10 хв"
+  },
+  "time15Label": {
+    "message": "15 хвилин"
+  },
+  "time15Menu": {
+    "message": "15 хв"
+  },
+  "time1Label": {
+    "message": "1 хвилина"
+  },
+  "time1Menu": {
+    "message": "1 хв"
+  },
+  "time20Label": {
+    "message": "20 хвилин"
+  },
+  "time20Menu": {
+    "message": "20 хв"
+  },
+  "time2Label": {
+    "message": "2 хвилин"
+  },
+  "time2Menu": {
+    "message": "2 хв"
+  },
+  "time30Label": {
+    "message": "30 хвилин"
+  },
+  "time30Menu": {
+    "message": "30 хв"
+  },
+  "time5Label": {
+    "message": "5 хвилин"
+  },
+  "time5Menu": {
+    "message": "5 хв"
+  },
+  "time60Label": {
+    "message": "60 хвилин"
+  },
+  "time60Menu": {
+    "message": "60 хв"
+  },
+  "timeHalfLabel": {
+    "message": "0,5 хвилини"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 хв"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Вивантажити неактивні вкладки у згорнутих вікнах"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Вивантажити неактивні вкладки коли браузер не у фокусі"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Чому розширення не може перемкнути це самостійно"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Ці параметри належать до внутрішніх налаштувань відновлення сесії браузера."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Звичайне WebExtension-розширення не може довільно змінювати значення <code>about:config</code> і не може втрутитися до запуску механізму відновлення сесії браузера."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Тому HiberTab не показує перемикач, який не зміг би змінити це налаштування."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Справжній захист до завантаження потрібно ввімкнути вручну в налаштуваннях браузера. Після запуску браузера розширення продовжить керувати вивантаженням вкладок за власними правилами."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Вивантаження за вікном і фокусом"
+  },
+  "windowTabsProtection": {
+    "message": "Не вивантажувати вкладки у цьому вікні"
+  },
+  "windowTabsUnprotection": {
+    "message": "Дозволити вивантаження вкладки у цьому вікні"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Увімкнути звук для приглушені вкладки у цьому вікні"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Не вдалося Увімкнути звук для приглушені вкладки: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Увімкнути звук для приглушені вкладки: $changed$, помилок: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Увімкнути звук для приглушені вкладки: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "У цьому вікні немає приглушених вкладок"
+  },
+  "hotkeysTab": {
+    "message": "Гарячі клавіші"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Назва"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Скорочення"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Не задано"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Налаштування скорочень недоступні в цьому браузері."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Вивантажити усі вкладки"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Вивантажити усі незахищені вкладки"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Вивантажити неактивні вкладки у вікні у фокусі"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Вивантажити неактивні незахищені вкладки у вікні у фокусі"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Вивантажити вкладки зі звуком у вікні у фокусі"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Вивантажити неактивні вкладки в інших вікнах"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Вивантажити неактивні незахищені вкладки в інших вікнах"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Завантажити усі вкладки у вікні у фокусі"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Скасувати Завантаження вкладок у вікні у фокусі"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Приглушити вкладки зі звуком у вікні у фокусі"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Увімкнути звук для приглушені вкладки у вікні у фокусі"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Перемкнути захист від вивантаження для цієї вкладки"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Перемкнути Захист від вивантаження вкладок у вікні у фокусі"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Очистити Захист від вивантаження вкладок"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Відкрийте HiberTab Налаштування"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Дії"
+  },
+  "hotkeysChange": {
+    "message": "Змінити"
+  },
+  "hotkeysClear": {
+    "message": "Очистити"
+  },
+  "hotkeysCancel": {
+    "message": "Скасувати"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Натисніть нове скорочення…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Скорочення збережено."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Скорочення очищено."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Редагування скорочень недоступне в цьому браузері."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Не вдалося зберегти скорочення. Спробуйте інше."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Натисніть скорочення з Ctrl, Alt або Command і ще однією клавішею."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Зміну скорочення скасовано."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Команди"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Налаштування"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Перемкнути Вивантажити неактивні вкладки у згорнутих вікнах"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Перемкнути Завантажити вкладки у вікні у фокусі"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Перемкнути Не вивантажувати вкладки"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Перемкнути Не вивантажувати вкладки зі звуком"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Перемкнути Не вивантажувати вкладки в активному вікні"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Перемкнути Не вивантажувати вкладки"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Перемкнути у контекстному меню вкладки"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Команди — Скорочення"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Налаштування — Скорочення"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Вивантажені вкладки"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Чому HiberTab не робить це сам"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab вивантажує вкладки через вбудований механізм discard у браузері."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox не надає WebExtensions безпечного офіційного API для стилізації окремих вкладок на панелі вкладок браузера."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Тому вигляд вивантажених вкладок потрібно налаштовувати через користувацький файл теми браузера userChrome.css, а не через розширення."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Як увімкнути userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Відкрийте <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Знайдіть <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> і встановіть значення <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Відкрийте <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Знайдіть <code>Profile Folder</code> / <code>Папка профілю</code> і відкрийте цю папку."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Створіть у папці профілю папку з назвою <code>chrome</code>, якщо її ще немає."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Створіть у папці <code>chrome</code> файл з назвою <code>userChrome.css</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Вставте CSS із прикладу нижче."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Повністю перезапустіть Firefox або LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Типові шляхи macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Типові шляхи до userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Найбезпечніше все одно відкривати справжню папку профілю через about:support, бо назви профілів різні в кожній інсталяції."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Приклад CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Ефект favicon застосовується лише до маленької іконки сайту. Він не накладає фільтри на всю вкладку."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-приклад для вивантажених вкладок"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Як вимкнути непотрібні ефекти"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Усі CSS-блоки незалежні. Не обов’язково використовувати їх усі."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Щоб вимкнути блок, поставте <code>/*</code> перед ним і <code>*/</code> після нього. Щоб увімкнути блок знову, видаліть ці два маркери коментаря."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Не вмикайте одночасно звичайний grayscale-блок favicon і опціональний grayscale + invert-блок favicon. Виберіть один стиль favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Продуктивність"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Цей ефект має бути недорогим, бо фільтр обмежений маленькою іконкою favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Менш затратний порядок такий: стиль тексту, опціональний знак місяця поруч із favicon і grayscale лише на favicon. Повну інверсію краще залишити опціональною."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Не використовуйте blur, анімації, великі тіні й фільтри на всю вкладку. Вони дорожчі й тут не потрібні."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Якщо у вас відкриті сотні вкладок і потрібен найлегший варіант, залиште лише блок стилю тексту та блок favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Важливе обмеження"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css — це користувацьке налаштування профілю браузера, а не частина HiberTab. Оновлення Firefox або LibreWolf можуть змінити внутрішні селектори вкладок, тому CSS згодом може потребувати коригування."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Швидкість завантаження"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Швидка"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Повільна"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab може автоматично завантажувати вивантажені вкладки у вікні у фокусі після короткої затримки. Налаштування швидкості завантаження вкладок застосовується і до автоматичного завантаження активного вікна, і до ручної команди завантаження: швидкий режим швидко надсилає команди перезавантаження пакетами, а повільний режим запускає вкладки обережніше й може бути скасований до запуску решти вкладок."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab може захищати закріплені вкладки, вкладки зі звуком, вкладки в активному вікні, нещодавно використані вкладки, вкладки із ручним захистом і приватні вкладки, якщо доступ до приватних вікон дозволено. Вкладки, захищені браузером, завжди враховуються в автоматичних і м’яких режимах."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Ручні команди можуть вивантажувати або завантажувати вкладки в поточному вікні, інших вікнах або всіх вікнах. Аудіокоманди можуть вивантажувати вкладки зі звуком, вимикати звук у таких вкладках або вмикати звук у приглушених вкладках у поточному вікні. Гарячі клавіші можуть запускати команди й перемикати вибрані налаштування без відкриття popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popup має вкладки Команди та Налаштування для швидких дій і часто використовуваних параметрів. Повна сторінка налаштувань містить вкладки Налаштування, Гарячі клавіші, Завантаження під час запуску, Вигляд вивантажених вкладок та Інформація. Пункт HiberTab у контекстному меню вкладки браузера можна показати або приховати, а сторінка вигляду вивантажених вкладок пояснює, як стилізувати їх через userChrome.css."
+  }
+}

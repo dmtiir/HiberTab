@@ -1,0 +1,10 @@
+<svg width="48" height="48" viewBox="0 0 580 580" version="1.1" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+  <style>
+    :root { color: #1f2328; }
+    @media (prefers-color-scheme: dark) { :root { color: #f2f2f2; } }
+    path { fill: currentColor; }
+  </style>
+  <g transform="matrix(1,0,0,1,-1215,-708)">
+    <path d="M1792,866L1792,1130C1792,1191.81 1761.81,1222 1700,1222L1308,1222C1246.19,1222 1216,1191.81 1216,1130L1216,866C1216,804.186 1246.19,774 1308,774L1700,774C1761.81,774 1792,804.186 1792,866ZM1601.68,1004.5L1528.4,1145L1695,1145L1621.72,1004.5L1695,864L1528.39,864L1601.68,1004.5Z"/>
+  </g>
+</svg>

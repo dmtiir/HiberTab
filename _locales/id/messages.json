@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Yang perlu diaktifkan di about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Buka <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Cari <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> dan setel nilainya ke <code>true</code> jika Anda ingin tab yang disematkan juga dipulihkan sesuai permintaan."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Cari <code>browser.sessionstore.restore_on_demand</code> dan setel nilainya ke <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Tidak dapat Bisukan tab bersuara: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Bisukan tab bersuara: $changed$, gagal: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Bisukan tab bersuara: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Pelepasan otomatis dari memori berdasarkan waktu"
+  },
+  "autoDiscardSection": {
+    "message": "Pelepasan otomatis dari memori"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Muat tab di jendela fokus"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Waktu tidak aktif browser sebelum pembongkaran"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frekuensi pemeriksaan tab"
+  },
+  "checkTabsSection": {
+    "message": "Pemeriksaan tab"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Batal Pemuatan tab di jendela ini"
+  },
+  "contextClearAllProtections": {
+    "message": "Hapus perlindungan dari pelepasan memori untuk semua tab"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Lepaskan semua tab tidak aktif dari memori"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Lepaskan semua tab tidak aktif yang tidak terlindungi dari memori"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Bongkar tab tidak aktif di jendela ini"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Lepaskan tab tidak aktif di jendela lain dari memori"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Bongkar tab tidak aktif tanpa perlindungan di jendela ini"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Bongkar tab bersuara di jendela ini"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Bongkar tab tidak aktif tanpa perlindungan di jendela lain"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Muat semua tab di jendela ini"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Bisukan tab bersuara di jendela ini"
+  },
+  "contextSettingTurnOff": {
+    "message": "Nonaktifkan"
+  },
+  "contextSettingTurnOn": {
+    "message": "Aktifkan"
+  },
+  "contextSettings": {
+    "message": "Setelan…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Alihkan perlindungan tab ini"
+  },
+  "currentTabProtection": {
+    "message": "Jangan lepaskan tab ini dari memori"
+  },
+  "currentTabUnprotection": {
+    "message": "Izinkan tab ini dilepaskan dari memori"
+  },
+  "discardAfterMinutes": {
+    "message": "Waktu mempertahankan tab di memori"
+  },
+  "discardProtectionSection": {
+    "message": "Perlindungan dari pembongkaran tab"
+  },
+  "discardedCount": {
+    "message": "Dilepaskan dari memori: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "errorDetails": {
+    "message": "Kesalahan. Detail ada di konsol ekstensi."
+  },
+  "extensionDescription": {
+    "message": "Hibernasi tab lanjutan untuk Firefox dengan desain yang mengutamakan privasi."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Informasi umum"
+  },
+  "generalInfoParagraph1": {
+    "message": "Hibernasi tab lanjutan untuk Firefox dengan desain yang mengutamakan privasi."
+  },
+  "generalInfoParagraph2": {
+    "message": "Ekstensi menggunakan mekanisme bawaan browser untuk melepaskan tab dari memori: tab tidak ditutup, tetap berada di bilah tab, dan dimuat lagi saat Anda kembali ke tab tersebut."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Pelepasan otomatis dari memori berdasarkan waktu melepaskan tab dari memori jika tab tidak aktif lebih lama daripada periode yang dipilih."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Pelepasan memori yang sebenarnya terjadi pada pemeriksaan tab otomatis berikutnya."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Perlindungan tab mencegah unload otomatis dan manual untuk tab tersebut selama sesi browser saat ini."
+  },
+  "howItWorksHeading": {
+    "message": "Mode utama"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Batas tab di memori menghitung tab yang sedang dimuat dan melepaskan tab tidak aktif lama dari memori jika jumlah tab yang dimuat melebihi batas yang dipilih."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Frekuensi pemeriksaan tab memengaruhi pelepasan otomatis dari memori berdasarkan waktu dan batas tab yang dimuat."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Interval yang lebih pendek membuat ekstensi bereaksi lebih cepat; interval yang lebih panjang menjalankan pemeriksaan latar belakang lebih jarang."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Jika browser mengizinkan ekstensi berjalan di jendela privat, setelan “Jangan lepaskan tab privat dari memori” akan muncul."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Jika akses ke jendela privat tidak diizinkan, ekstensi tidak dapat melihat atau mengelola tab privat dan menyembunyikan setelan ini dari antarmuka."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Tab aktif dan terlindungi dihitung dalam batas, tetapi tidak dilepaskan dari memori."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Aturan perlindungan memiliki prioritas di atas batas tab yang dimuat. Jika jumlah tab dimuat yang dilindungi lebih tinggi daripada batas yang dipilih, lebih banyak tab dapat tetap dimuat daripada nilai batas tersebut."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Perlindungan ini dipertahankan saat mode ekstensi diaktifkan atau dinonaktifkan, tetapi direset saat browser dimulai ulang."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Pembongkaran jendela dan fokus dapat membongkar tab tidak aktif dari jendela yang diminimalkan dan setelah browser tidak fokus selama waktu tidak aktif yang dipilih."
+  },
+  "infoMessagePrefix": {
+    "message": "Informasi:"
+  },
+  "infoTab": {
+    "message": "Informasi"
+  },
+  "interfaceSection": {
+    "message": "Antarmuka"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Ekstensi tidak dapat melepaskan tab aktif dalam sebuah jendela dari memori. Jika beberapa jendela terbuka, setiap jendela memiliki tab aktifnya sendiri, dan tab itu dapat tetap dimuat."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Jika sebuah tab ditandai browser atau ekstensi lain sebagai terlindungi dari pelepasan otomatis dari memori, HiberTab selalu melewatinya dalam mode otomatis dan lunak."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Tidak ada setelan terpisah untuk hal ini: tanda teknis ini diperlakukan sebagai perlindungan tab. Perintah manual keras tetap menjadi tindakan paksa eksplisit dari pengguna."
+  },
+  "limitationsHeading": {
+    "message": "Batasan"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Ekstensi tidak membaca konten halaman atau memeriksa bidang formulir: jika browser menolak melepaskan sebuah tab dari memori, ekstensi hanya mengingat pengenal teknis tab tersebut dan tidak mencoba lagi sampai Anda kembali ke tab itu, menutupnya, atau memulai ulang browser."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Ekstensi tidak membatasi memori dalam megabyte. Sebagai gantinya, ekstensi bekerja melalui aturan yang mudah dipahami: waktu mempertahankan tab di memori dan batas tab yang dimuat."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Ekstensi tidak menampilkan daftar tab terlindungi dengan alamat atau judul karena tidak membaca URL atau judul tab."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Sebagai gantinya, ekstensi menampilkan jumlah tab yang dilindungi dan menyediakan perintah untuk melindungi tab atau menghapus perlindungan dari semua tab."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Beberapa tab dapat menolak untuk dilepaskan dari memori jika browser menganggap tidak aman untuk melakukannya, misalnya karena beforeunload, data yang belum disimpan, atau perilaku khusus halaman."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Ini juga berlaku untuk jendela yang diminimalkan atau tidak fokus: HiberTab dapat membongkar tab tidak aktif di sana, tetapi browser tidak mengizinkan pembongkaran tab aktif dari jendela tersebut."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Pemuatan tab dibatalkan — dimulai: $started$, gagal: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Pemuatan tab dibatalkan — dimulai: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Tidak dapat Pemuatan tab: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Pemuatan tab — dimulai: $started$, gagal: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Pemuatan tab — dimulai: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Jika perintah dijalankan dari menu konteks tab, tab yang membuka menu tersebut juga tetap dimuat."
+  },
+  "manualDiscardHeading": {
+    "message": "Kontrol manual"
+  },
+  "manualHardParagraph": {
+    "message": "Perintah “Lepaskan semua tab tidak aktif dari memori” adalah perintah manual keras: perintah ini dapat melepaskan tab yang disematkan, tab dengan audio, dan tab yang ditandai browser sebagai terlindungi dari pelepasan otomatis dari memori jika browser mengizinkannya."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Namun, perintah ini tetap tidak menyentuh tab aktif, tab yang sudah dilepaskan dari memori, tab privat saat pelepasan privat dinonaktifkan, tab yang dilindungi manual, atau tab yang sudah ditolak browser untuk dilepaskan dari memori."
+  },
+  "manualSoftParagraph": {
+    "message": "Perintah “Lepaskan semua tab tidak aktif yang tidak terlindungi dari memori” adalah perintah manual lunak: perintah ini juga menghormati setelan “Perlindungan dari pelepasan memori” dan selalu melewati tab yang ditandai browser atau ekstensi lain sebagai terlindungi dari pelepasan otomatis dari memori."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Batas tab yang dimuat"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Batas tab di memori"
+  },
+  "noAudibleTabsFound": {
+    "message": "Tidak ada tab bersuara"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Tidak ada pemuatan tab di jendela ini"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Tidak ada tab yang dibongkar"
+  },
+  "offShort": {
+    "message": "Mati"
+  },
+  "openFullSettings": {
+    "message": "Buka setelan lengkap"
+  },
+  "openOptions": {
+    "message": "Setelan"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — setelan"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — setelan",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Tidak dapat menyimpan setelan. Detail ada di konsol ekstensi."
+  },
+  "optionsSubtitle": {
+    "message": "Hibernasi tab lanjutan untuk Firefox dengan desain yang mengutamakan privasi."
+  },
+  "popupCommandsTab": {
+    "message": "Perintah"
+  },
+  "popupStatusLoading": {
+    "message": "Memuat status…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Bongkar semua tab"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Bongkar semua tab tanpa perlindungan"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Bongkar tab di jendela ini"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Bongkar tab di jendela lain"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Bongkar semua tab tanpa perlindungan di jendela ini"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Bongkar tab bersuara di jendela ini"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Bongkar semua tab tanpa perlindungan di jendela lain"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Bagian popup"
+  },
+  "privacyHeading": {
+    "message": "Privasi"
+  },
+  "privacyNoAllSites": {
+    "message": "Tidak ada izin untuk mengakses semua situs web."
+  },
+  "privacyNoContent": {
+    "message": "Tidak ada akses ke konten halaman atau data situs web."
+  },
+  "privacyNoContentScripts": {
+    "message": "Tidak ada skrip konten dan tidak ada kode yang disuntikkan ke halaman."
+  },
+  "privacyNoHistory": {
+    "message": "Tidak ada akses ke riwayat browser."
+  },
+  "privacyNoUrls": {
+    "message": "Tidak ada akses ke URL, judul tab, atau ikon situs."
+  },
+  "privacyParagraph1": {
+    "message": "Ekstensi hanya menggunakan izin minimum untuk timer, menu konteks, dan penyimpanan setelan."
+  },
+  "privacyParagraph2": {
+    "message": "Ekstensi bekerja dengan status teknis tab dan hanya menyimpan setelan, pengenal tab sementara, serta stempel waktu yang diperlukan untuk melepaskan tab dari memori dan melindunginya."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Jangan bongkar tab yang baru digunakan"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Jumlah tab terbaru yang tetap dimuat"
+  },
+  "protectionCleared": {
+    "message": "Perlindungan dihapus"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Setelan about:config yang direkomendasikan"
+  },
+  "resetDefaults": {
+    "message": "Setel ulang ke bawaan"
+  },
+  "settingsTab": {
+    "message": "Setelan"
+  },
+  "showInContextMenu": {
+    "message": "Tampilkan di menu konteks tab"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Jangan lepaskan tab di jendela aktif dari memori"
+  },
+  "skipAudibleTabs": {
+    "message": "Jangan lepaskan tab dengan audio dari memori"
+  },
+  "skipPinnedTabs": {
+    "message": "Jangan lepaskan tab yang disematkan dari memori"
+  },
+  "skipPrivateTabs": {
+    "message": "Jangan lepaskan tab privat dari memori"
+  },
+  "startupHeading": {
+    "message": "Nonaktifkan pemuatan tab tidak aktif saat browser mulai"
+  },
+  "startupIntroParagraph1": {
+    "message": "Jika browser memulihkan banyak jendela dan tab saat mulai, Anda dapat menonaktifkan pemuatan tab tidak aktif saat mulai melalui setelan browser itu sendiri."
+  },
+  "startupIntroParagraph2": {
+    "message": "Dengan begitu, tab tidak aktif di latar belakang tetap berada di bilah tab, tetapi tidak memuat kontennya sampai Anda memilihnya."
+  },
+  "startupLoadingTab": {
+    "message": "Pemuatan awal"
+  },
+  "startupRulesHeading": {
+    "message": "Bagaimana ini bekerja dengan aturan ekstensi"
+  },
+  "startupRulesParagraph1": {
+    "message": "Setelan “Perlindungan dari pelepasan memori” tetap bekerja untuk pelepasan otomatis dan pelepasan manual lunak setelah browser dimulai."
+  },
+  "startupRulesParagraph2": {
+    "message": "Setelan tersebut tidak menggantikan pemulihan tab sesuai permintaan; setelan tersebut melengkapinya selama penggunaan browser normal."
+  },
+  "startupRulesParagraph3": {
+    "message": "Jika browser tetap mulai memuat tab tidak aktif saat mulai, periksa dua preferensi <code>about:config</code> ini dan setelan browser untuk memulihkan sesi sebelumnya."
+  },
+  "statsDisabled": {
+    "message": "Pelepasan otomatis dari memori: mati, Batas: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Dimuat $loaded$, Dilepaskan dari memori $unloaded$, Terlindungi $protected$, Batas: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Pemeriksaan tab"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Pemuatan tab sudah berjalan"
+  },
+  "tabLoadingCanceled": {
+    "message": "Pemuatan tab dibatalkan"
+  },
+  "tabLoadingSection": {
+    "message": "Pemuatan tab"
+  },
+  "tabUnloadingSection": {
+    "message": "Pembongkaran tab tidak aktif"
+  },
+  "tabs100Label": {
+    "message": "100 tab"
+  },
+  "tabs10Label": {
+    "message": "10 tab"
+  },
+  "tabs150Label": {
+    "message": "150 tab"
+  },
+  "tabs15Label": {
+    "message": "15 tab"
+  },
+  "tabs200Label": {
+    "message": "200 tab"
+  },
+  "tabs20Label": {
+    "message": "20 tab"
+  },
+  "tabs300Label": {
+    "message": "300 tab"
+  },
+  "tabs30Label": {
+    "message": "30 tab"
+  },
+  "tabs400Label": {
+    "message": "400 tab"
+  },
+  "tabs40Label": {
+    "message": "40 tab"
+  },
+  "tabs500Label": {
+    "message": "500 tab"
+  },
+  "tabs50Label": {
+    "message": "50 tab"
+  },
+  "tabs600Label": {
+    "message": "600 tab"
+  },
+  "tabs60Label": {
+    "message": "60 tab"
+  },
+  "tabs700Label": {
+    "message": "700 tab"
+  },
+  "tabs70Label": {
+    "message": "70 tab"
+  },
+  "tabs80Label": {
+    "message": "80 tab"
+  },
+  "tabs90Label": {
+    "message": "90 tab"
+  },
+  "tabsCount": {
+    "message": "$count$ tab",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Bagian setelan"
+  },
+  "time10Label": {
+    "message": "10 menit"
+  },
+  "time10Menu": {
+    "message": "10 mnt"
+  },
+  "time15Label": {
+    "message": "15 menit"
+  },
+  "time15Menu": {
+    "message": "15 mnt"
+  },
+  "time1Label": {
+    "message": "1 menit"
+  },
+  "time1Menu": {
+    "message": "1 mnt"
+  },
+  "time20Label": {
+    "message": "20 menit"
+  },
+  "time20Menu": {
+    "message": "20 mnt"
+  },
+  "time2Label": {
+    "message": "2 menit"
+  },
+  "time2Menu": {
+    "message": "2 mnt"
+  },
+  "time30Label": {
+    "message": "30 menit"
+  },
+  "time30Menu": {
+    "message": "30 mnt"
+  },
+  "time5Label": {
+    "message": "5 menit"
+  },
+  "time5Menu": {
+    "message": "5 mnt"
+  },
+  "time60Label": {
+    "message": "60 menit"
+  },
+  "time60Menu": {
+    "message": "60 mnt"
+  },
+  "timeHalfLabel": {
+    "message": "0,5 menit"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 mnt"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Bongkar tab tidak aktif di jendela yang diminimalkan"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Bongkar tab tidak aktif saat browser tidak fokus"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Mengapa ekstensi tidak dapat mengubah ini sendiri"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Preferensi ini adalah bagian dari setelan internal pemulihan sesi browser."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "WebExtension biasa tidak dapat mengubah nilai <code>about:config</code> secara bebas dan tidak dapat ikut campur sebelum mekanisme pemulihan sesi browser dimulai."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Karena itu HiberTab tidak menampilkan sakelar yang tidak akan dapat mengubah setelan ini."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Perlindungan sebelum pemuatan yang sebenarnya harus diaktifkan secara manual di setelan browser. Setelah browser mulai, ekstensi akan terus mengelola pelepasan tab dari memori berdasarkan aturannya sendiri."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Pembongkaran jendela dan fokus"
+  },
+  "windowTabsProtection": {
+    "message": "Jangan bongkar tab di jendela ini"
+  },
+  "windowTabsUnprotection": {
+    "message": "Izinkan pembongkaran tab di jendela ini"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Bunyikan kembali tab dibisukan di jendela ini"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Tidak dapat Bunyikan kembali tab dibisukan: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Bunyikan kembali tab dibisukan: $changed$, gagal: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Bunyikan kembali tab dibisukan: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Tidak ada tab dibisukan di jendela ini"
+  },
+  "hotkeysTab": {
+    "message": "Tombol pintas"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nama"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Pintasan"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Belum diatur"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Setelan pintasan tidak tersedia di browser ini."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Bongkar semua tab"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Bongkar semua tab tanpa perlindungan"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Bongkar tab tidak aktif di jendela fokus"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Bongkar tab tidak aktif tanpa perlindungan di jendela fokus"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Bongkar tab bersuara di jendela fokus"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Bongkar tab tidak aktif di jendela lain"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Bongkar tab tidak aktif tanpa perlindungan di jendela lain"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Muat semua tab di jendela fokus"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Batal Pemuatan tab di jendela fokus"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Bisukan tab bersuara di jendela fokus"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Bunyikan kembali tab dibisukan di jendela fokus"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Alihkan perlindungan unload untuk tab ini"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Alihkan Perlindungan dari pembongkaran tab di jendela fokus"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Hapus Perlindungan dari pembongkaran tab"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Buka HiberTab Setelan"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Tindakan"
+  },
+  "hotkeysChange": {
+    "message": "Ubah"
+  },
+  "hotkeysClear": {
+    "message": "Hapus"
+  },
+  "hotkeysCancel": {
+    "message": "Batal"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Tekan pintasan baru…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Pintasan disimpan."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Pintasan dihapus."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Pengeditan pintasan tidak tersedia di browser ini."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Tidak dapat menyimpan pintasan. Coba pintasan lain."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Tekan pintasan dengan Ctrl, Alt, atau Command plus tombol lain."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Perubahan pintasan dibatalkan."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Perintah"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Setelan"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Alihkan Bongkar tab tidak aktif di jendela yang diminimalkan"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Alihkan Muat tab di jendela fokus"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Alihkan Jangan bongkar tab"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Alihkan Jangan bongkar tab bersuara"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Alihkan Jangan bongkar tab di jendela aktif"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Alihkan Jangan bongkar tab"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Alihkan di menu konteks tab"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Perintah — Pintasan"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Setelan — Pintasan"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Tab dibuang"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Mengapa HiberTab tidak melakukannya sendiri"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab membongkar tab melalui mekanisme discard bawaan browser."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox tidak memberi WebExtensions API resmi yang aman untuk memberi gaya pada tab individual di bilah tab browser."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Karena itu, tampilan tab yang dibongkar harus dikonfigurasi melalui file tema khusus userChrome.css milik browser, bukan melalui ekstensi."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Cara mengaktifkan userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Buka <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Cari <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> dan ubah nilainya menjadi <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Buka <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Temukan <code>Profile Folder</code> / <code>Folder Profil</code> dan buka folder tersebut."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Buat folder bernama <code>chrome</code> di dalam folder profil jika belum ada."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Buat file bernama <code>userChrome.css</code> di dalam folder <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Tempel contoh CSS di bawah ini."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Mulai ulang Firefox atau LibreWolf sepenuhnya."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Path macOS umum"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Path umum userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Cara paling aman tetap membuka folder profil asli dari about:support, karena nama profil berbeda pada setiap instalasi."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Contoh CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Efek favicon hanya diterapkan ke gambar favicon. Efek filter tidak diterapkan ke seluruh tab."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Contoh CSS untuk tab yang dibongkar"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Cara menonaktifkan efek yang tidak diperlukan"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Semua blok CSS bersifat independen. Anda tidak harus memakai semuanya."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Untuk menonaktifkan sebuah blok, letakkan <code>/*</code> sebelum blok dan <code>*/</code> setelahnya. Untuk mengaktifkannya lagi, hapus dua penanda komentar tersebut."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Jangan aktifkan blok favicon grayscale normal dan blok favicon grayscale + invert opsional secara bersamaan. Pilih satu gaya favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Kinerja"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Efek ini seharusnya ringan karena filter hanya dibatasi pada gambar favicon kecil."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Urutan yang lebih murah adalah: memberi gaya pada teks, menambahkan tanda bulan opsional di samping favicon, dan menerapkan grayscale hanya ke favicon. Invert penuh sebaiknya tetap opsional."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Hindari blur, animasi, bayangan besar, dan filter pada seluruh tab. Itu lebih mahal dan tidak diperlukan di sini."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Jika Anda membuka ratusan tab dan menginginkan pengaturan paling ringan, pertahankan hanya blok gaya teks dan gaya favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Batasan penting"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css adalah kustomisasi profil browser, bukan bagian dari HiberTab. Pembaruan Firefox atau LibreWolf dapat mengubah selector tab internal, sehingga CSS mungkin perlu disesuaikan nanti."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Kecepatan pemuatan tab"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Cepat"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lambat"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab dapat memuat tab yang telah dibongkar secara otomatis di jendela yang sedang fokus setelah jeda singkat. Pengaturan kecepatan pemuatan tab berlaku untuk pemuatan otomatis di jendela fokus dan perintah muat manual: mode cepat mengirim perintah muat ulang secara berkelompok dengan cepat, sedangkan mode lambat memulai tab lebih hati-hati dan dapat dibatalkan sebelum tab yang tersisa dimulai."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab dapat melindungi tab yang disematkan, tab dengan audio, tab di jendela aktif, tab yang baru digunakan, tab yang dilindungi secara manual, dan tab pribadi saat akses jendela pribadi diizinkan. Tab yang dilindungi oleh browser selalu dihormati dalam mode otomatis dan lunak."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Kontrol manual dapat membongkar atau memuat tab di jendela saat ini, jendela lain, atau semua jendela. Perintah audio dapat membongkar tab yang bersuara, membisukan tab yang bersuara, atau mengaktifkan kembali suara tab yang dibisukan di jendela saat ini. Pintasan dapat menjalankan perintah dan mengubah pengaturan tertentu tanpa membuka popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popup memiliki tab Perintah dan Pengaturan untuk tindakan cepat dan opsi yang sering digunakan. Halaman pengaturan lengkap berisi tab Pengaturan, Pintasan, Pemuatan saat startup, Tampilan tab yang dibongkar, dan Informasi. Entri HiberTab di menu konteks tab browser dapat ditampilkan atau disembunyikan, dan halaman tampilan tab yang dibongkar menjelaskan cara memberi gaya pada tab yang dibongkar melalui userChrome.css."
+  }
+}

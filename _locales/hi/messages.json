@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "about:config में क्या चालू करें"
+  },
+  "aboutConfigStepOpen": {
+    "message": "खोलें <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "यदि आप चाहते हैं कि पिन किए गए टैब भी माँग पर पुनर्स्थापित हों, तो <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> खोजें और इसका मान <code>true</code> करें।"
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "<code>browser.sessionstore.restore_on_demand</code> खोजें और इसका मान <code>true</code> करें।"
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "नहीं हो सका म्यूट करें ध्वनि वाले टैब: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "म्यूट करें ध्वनि वाले टैब: $changed$, विफल: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "म्यूट करें ध्वनि वाले टैब: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "समय के आधार पर स्वचालित अनलोडिंग"
+  },
+  "autoDiscardSection": {
+    "message": "स्वचालित अनलोडिंग"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "लोड करें टैब फ़ोकस वाली विंडो में"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "अनलोड से पहले ब्राउज़र निष्क्रिय समय"
+  },
+  "checkPeriodMinutes": {
+    "message": "टैब जाँच की आवृत्ति"
+  },
+  "checkTabsSection": {
+    "message": "टैब जाँच"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "रद्द करें टैब लोडिंग इस विंडो में"
+  },
+  "contextClearAllProtections": {
+    "message": "सभी टैब से अनलोडिंग सुरक्षा हटाएँ"
+  },
+  "contextDiscardAllInactive": {
+    "message": "सभी निष्क्रिय टैब अनलोड करें"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "सभी निष्क्रिय असुरक्षित टैब अनलोड करें"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "अनलोड करें निष्क्रिय टैब इस विंडो में"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "अन्य विंडो में निष्क्रिय टैब अनलोड करें"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "अनलोड करें निष्क्रिय असुरक्षित टैब इस विंडो में"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "अनलोड करें ध्वनि वाले टैब इस विंडो में"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "अनलोड करें निष्क्रिय असुरक्षित टैब दूसरी विंडो में"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "लोड करें सभी टैब इस विंडो में"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "म्यूट करें ध्वनि वाले टैब इस विंडो में"
+  },
+  "contextSettingTurnOff": {
+    "message": "बंद करें"
+  },
+  "contextSettingTurnOn": {
+    "message": "चालू करें"
+  },
+  "contextSettings": {
+    "message": "सेटिंग्स…"
+  },
+  "contextToggleTabProtection": {
+    "message": "इस टैब की सुरक्षा बदलें"
+  },
+  "currentTabProtection": {
+    "message": "इस टैब को अनलोड न करें"
+  },
+  "currentTabUnprotection": {
+    "message": "इस टैब को अनलोड करने दें"
+  },
+  "discardAfterMinutes": {
+    "message": "टैब को मेमोरी में रखने का समय"
+  },
+  "discardProtectionSection": {
+    "message": "टैब अनलोड सुरक्षा"
+  },
+  "discardedCount": {
+    "message": "अनलोड किए गए: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "हो गया"
+  },
+  "errorDetails": {
+    "message": "त्रुटि। विवरण एक्सटेंशन कंसोल में हैं।"
+  },
+  "extensionDescription": {
+    "message": "Firefox के लिए उन्नत टैब हाइबरनेशन, गोपनीयता-प्रथम डिज़ाइन के साथ."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "सामान्य जानकारी"
+  },
+  "generalInfoParagraph1": {
+    "message": "Firefox के लिए उन्नत टैब हाइबरनेशन, गोपनीयता-प्रथम डिज़ाइन के साथ."
+  },
+  "generalInfoParagraph2": {
+    "message": "एक्सटेंशन ब्राउज़र की अंतर्निहित टैब अनलोडिंग प्रणाली का उपयोग करता है: टैब बंद नहीं होता, टैब बार में बना रहता है और जब आप उस पर लौटते हैं तो फिर से लोड होता है।"
+  },
+  "howItWorksAutoParagraph": {
+    "message": "समय-आधारित स्वचालित अनलोडिंग उन टैब को अनलोड करती है जो चुने गए मेमोरी-रखरखाव समय से अधिक समय तक निष्क्रिय रहे हैं।"
+  },
+  "howItWorksCheckParagraph": {
+    "message": "वास्तविक अनलोडिंग अगली स्वचालित टैब जाँच पर होती है।"
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "टैब सुरक्षा वर्तमान ब्राउज़र सत्र के दौरान उस टैब के स्वचालित और मैनुअल अनलोड को रोकती है।"
+  },
+  "howItWorksHeading": {
+    "message": "मुख्य मोड"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "मेमोरी में टैब की सीमा वर्तमान में लोडेड टैब गिनती है और यदि लोडेड टैब की संख्या चुनी गई सीमा से अधिक हो जाए तो पुराने निष्क्रिय टैब अनलोड करती है।"
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "टैब जाँच की आवृत्ति समय-आधारित स्वचालित अनलोडिंग और लोडेड टैब सीमा दोनों को प्रभावित करती है।"
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "छोटा अंतराल एक्सटेंशन को तेज़ प्रतिक्रिया देता है; लंबा अंतराल पृष्ठभूमि जाँच कम बार चलाता है।"
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "यदि ब्राउज़र एक्सटेंशन को निजी विंडो में चलने की अनुमति देता है, तो “निजी टैब अनलोड न करें” सेटिंग दिखाई देती है।"
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "यदि निजी विंडो तक पहुँच की अनुमति नहीं है, तो एक्सटेंशन निजी टैब नहीं देख या प्रबंधित कर सकता और इस सेटिंग को इंटरफ़ेस से छिपा देता है।"
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "सक्रिय और सुरक्षित टैब सीमा में गिने जाते हैं, लेकिन अनलोड नहीं किए जाते।"
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "सुरक्षा नियम लोड किए गए टैब की सीमा से अधिक प्राथमिकता रखते हैं। यदि सुरक्षित लोड किए गए टैब की संख्या चुनी गई सीमा से अधिक है, तो सीमा मान से अधिक टैब लोड रह सकते हैं।"
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "यह सुरक्षा एक्सटेंशन मोड चालू या बंद करने पर बनी रहती है, लेकिन ब्राउज़र रीस्टार्ट होने पर रीसेट हो जाती है।"
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "विंडो और फ़ोकस अनलोडिंग मिनिमाइज़ की गई विंडो से निष्क्रिय टैब अनलोड कर सकती है और तब भी जब ब्राउज़र चुने गए निष्क्रिय समय तक फ़ोकस में न रहा हो।"
+  },
+  "infoMessagePrefix": {
+    "message": "जानकारी:"
+  },
+  "infoTab": {
+    "message": "जानकारी"
+  },
+  "interfaceSection": {
+    "message": "इंटरफ़ेस"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "एक्सटेंशन किसी विंडो के सक्रिय टैब को अनलोड नहीं कर सकता। यदि कई विंडो खुली हैं, तो हर विंडो का अपना सक्रिय टैब होता है और वह लोडेड रह सकता है।"
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "यदि किसी टैब को ब्राउज़र या किसी अन्य एक्सटेंशन ने स्वचालित अनलोडिंग से सुरक्षित चिह्नित किया है, तो HiberTab उसे स्वचालित और नरम मोड में हमेशा छोड़ देता है।"
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "इसके लिए अलग सेटिंग नहीं है: यह तकनीकी संकेत टैब सुरक्षा माना जाता है। कठोर मैन्युअल कमांड उपयोगकर्ता की स्पष्ट बलपूर्वक कार्रवाई बनी रहती है।"
+  },
+  "limitationsHeading": {
+    "message": "सीमाएँ"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "एक्सटेंशन पेज सामग्री नहीं पढ़ता और फ़ॉर्म फ़ील्ड नहीं जाँचता: यदि ब्राउज़र किसी टैब को अनलोड करने से मना कर देता है, तो एक्सटेंशन केवल उस टैब का तकनीकी पहचानकर्ता याद रखता है और तब तक दोबारा प्रयास नहीं करता जब तक आप उस टैब पर वापस नहीं आते, उसे बंद नहीं करते या ब्राउज़र रीस्टार्ट नहीं करते।"
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "एक्सटेंशन मेमोरी को मेगाबाइट में सीमित नहीं करता। इसके बजाय यह समझने योग्य नियमों से काम करता है: टैब को मेमोरी में रखने का समय और लोडेड टैब सीमा।"
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "एक्सटेंशन पते या शीर्षकों वाली सुरक्षित टैब सूची नहीं दिखाता, क्योंकि यह URL या टैब शीर्षक नहीं पढ़ता।"
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "इसके बजाय, यह सुरक्षित टैबों की संख्या दिखाता है और किसी टैब को सुरक्षित करने या सभी टैबों से सुरक्षा हटाने के आदेश देता है।"
+  },
+  "limitationsRejectedParagraph": {
+    "message": "कुछ टैब अनलोड होने से मना कर सकते हैं यदि ब्राउज़र उन्हें सुरक्षित रूप से अनलोड करने योग्य नहीं मानता, जैसे beforeunload, असहेजे डेटा या विशेष पेज व्यवहार के कारण।"
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "यह मिनिमाइज़ या बिना फ़ोकस वाली विंडो पर भी लागू होता है: HiberTab वहाँ निष्क्रिय टैब अनलोड कर सकता है, लेकिन ब्राउज़र उस विंडो के सक्रिय टैब को अनलोड करने की अनुमति नहीं देता।"
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "टैब लोडिंग रद्द की गई — शुरू: $started$, विफल: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "टैब लोडिंग रद्द की गई — शुरू: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "नहीं हो सका टैब लोडिंग: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "टैब लोडिंग — शुरू: $started$, विफल: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "टैब लोडिंग — शुरू: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "यदि कमांड टैब संदर्भ मेनू से चलाई जाती है, तो जिस टैब से मेनू खुला था वह भी लोडेड रहता है।"
+  },
+  "manualDiscardHeading": {
+    "message": "मैन्युअल नियंत्रण"
+  },
+  "manualHardParagraph": {
+    "message": "“सभी निष्क्रिय टैब अनलोड करें” कमांड एक कठोर मैन्युअल अनलोडिंग कमांड है: यदि ब्राउज़र अनुमति दे, तो यह पिन किए गए टैब, ऑडियो वाले टैब और ब्राउज़र द्वारा स्वचालित अनलोडिंग से सुरक्षित चिह्नित टैब भी अनलोड कर सकता है।"
+  },
+  "manualHardSkipsParagraph": {
+    "message": "फिर भी यह सक्रिय टैब, पहले से अनलोड किए गए टैब, निजी अनलोडिंग बंद होने पर निजी टैब, मैन्युअल रूप से सुरक्षित टैब या वे टैब जिन्हें ब्राउज़र पहले ही अनलोड करने से मना कर चुका है, नहीं छूता।"
+  },
+  "manualSoftParagraph": {
+    "message": "“सभी निष्क्रिय असुरक्षित टैब अनलोड करें” कमांड नरम मैन्युअल अनलोडिंग कमांड है: यह “अनलोडिंग से सुरक्षा” सेटिंग्स का भी सम्मान करता है और ब्राउज़र या किसी अन्य एक्सटेंशन द्वारा स्वचालित अनलोडिंग से सुरक्षित चिह्नित टैब हमेशा छोड़ देता है।"
+  },
+  "maxLoadedTabsLimit": {
+    "message": "लोडेड टैब की सीमा"
+  },
+  "memoryTabsLimitSection": {
+    "message": "मेमोरी में टैब की सीमा"
+  },
+  "noAudibleTabsFound": {
+    "message": "कोई ध्वनि वाला टैब नहीं मिला"
+  },
+  "noTabLoadingInWindow": {
+    "message": "इस विंडो में कोई टैब लोडिंग नहीं है"
+  },
+  "noUnloadedTabsFound": {
+    "message": "कोई अनलोडेड टैब नहीं मिला"
+  },
+  "offShort": {
+    "message": "बंद"
+  },
+  "openFullSettings": {
+    "message": "पूरी सेटिंग खोलें"
+  },
+  "openOptions": {
+    "message": "सेटिंग्स"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — सेटिंग्स"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — सेटिंग्स",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "सेटिंग्स सहेजी नहीं जा सकीं। विवरण एक्सटेंशन कंसोल में हैं।"
+  },
+  "optionsSubtitle": {
+    "message": "Firefox के लिए उन्नत टैब हाइबरनेशन, गोपनीयता-प्रथम डिज़ाइन के साथ."
+  },
+  "popupCommandsTab": {
+    "message": "कमांड"
+  },
+  "popupStatusLoading": {
+    "message": "स्थिति लोड हो रही है…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "अनलोड करें सभी टैब"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "अनलोड करें सभी असुरक्षित टैब"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "अनलोड करें टैब इस विंडो में"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "अनलोड करें टैब दूसरी विंडो में"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "अनलोड करें सभी असुरक्षित टैब इस विंडो में"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "अनलोड करें ध्वनि वाले टैब इस विंडो में"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "अनलोड करें सभी असुरक्षित टैब दूसरी विंडो में"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "पॉपअप अनुभाग"
+  },
+  "privacyHeading": {
+    "message": "गोपनीयता"
+  },
+  "privacyNoAllSites": {
+    "message": "सभी वेबसाइटों तक पहुँच की अनुमति नहीं।"
+  },
+  "privacyNoContent": {
+    "message": "पेज सामग्री या वेबसाइट डेटा तक कोई पहुँच नहीं।"
+  },
+  "privacyNoContentScripts": {
+    "message": "कोई content scripts नहीं और पेजों में डाला गया कोई कोड नहीं।"
+  },
+  "privacyNoHistory": {
+    "message": "ब्राउज़र इतिहास तक कोई पहुँच नहीं।"
+  },
+  "privacyNoUrls": {
+    "message": "URL, टैब शीर्षक या साइट आइकन तक कोई पहुँच नहीं।"
+  },
+  "privacyParagraph1": {
+    "message": "एक्सटेंशन केवल टाइमर, संदर्भ मेनू और सेटिंग्स संग्रह के लिए न्यूनतम अनुमतियाँ उपयोग करता है।"
+  },
+  "privacyParagraph2": {
+    "message": "यह टैब की तकनीकी स्थिति के साथ काम करता है और केवल सेटिंग्स, अस्थायी टैब पहचानकर्ता और टैब अनलोडिंग व सुरक्षा के लिए आवश्यक टाइमस्टैम्प संग्रहीत करता है।"
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "हाल ही में उपयोग किए गए टैब अनलोड न करें"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "लोड रखे जाने वाले हालिया टैब की संख्या"
+  },
+  "protectionCleared": {
+    "message": "सुरक्षा हटाई गई"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "अनुशंसित about:config सेटिंग्स"
+  },
+  "resetDefaults": {
+    "message": "डिफ़ॉल्ट पर रीसेट करें"
+  },
+  "settingsTab": {
+    "message": "सेटिंग्स"
+  },
+  "showInContextMenu": {
+    "message": "टैब संदर्भ मेनू में दिखाएँ"
+  },
+  "skipActiveWindowTabs": {
+    "message": "सक्रिय विंडो के टैब को मेमोरी से अनलोड न करें"
+  },
+  "skipAudibleTabs": {
+    "message": "ऑडियो वाले टैब अनलोड न करें"
+  },
+  "skipPinnedTabs": {
+    "message": "पिन किए गए टैब अनलोड न करें"
+  },
+  "skipPrivateTabs": {
+    "message": "निजी टैब अनलोड न करें"
+  },
+  "startupHeading": {
+    "message": "ब्राउज़र स्टार्टअप पर निष्क्रिय टैब लोडिंग बंद करें"
+  },
+  "startupIntroParagraph1": {
+    "message": "यदि ब्राउज़र स्टार्टअप पर बहुत सारी विंडो और टैब पुनर्स्थापित करता है, तो आप ब्राउज़र की अपनी सेटिंग्स से स्टार्टअप पर निष्क्रिय टैब लोडिंग बंद कर सकते हैं।"
+  },
+  "startupIntroParagraph2": {
+    "message": "तब पृष्ठभूमि के निष्क्रिय टैब टैब बार में बने रहते हैं, लेकिन जब तक आप उन्हें चुनते नहीं हैं तब तक उनकी सामग्री लोड नहीं होती।"
+  },
+  "startupLoadingTab": {
+    "message": "स्टार्टअप लोडिंग"
+  },
+  "startupRulesHeading": {
+    "message": "यह एक्सटेंशन नियमों के साथ कैसे काम करता है"
+  },
+  "startupRulesParagraph1": {
+    "message": "“अनलोडिंग से सुरक्षा” सेटिंग्स ब्राउज़र शुरू होने के बाद स्वचालित और नरम मैन्युअल अनलोडिंग के लिए काम करती रहती हैं।"
+  },
+  "startupRulesParagraph2": {
+    "message": "वे माँग पर टैब पुनर्स्थापना को प्रतिस्थापित नहीं करतीं; वे सामान्य ब्राउज़र उपयोग के दौरान उसे पूरक करती हैं।"
+  },
+  "startupRulesParagraph3": {
+    "message": "यदि ब्राउज़र फिर भी स्टार्टअप पर निष्क्रिय टैब लोड करना शुरू करता है, तो इन दो <code>about:config</code> प्राथमिकताओं और ब्राउज़र की पिछला सत्र पुनर्स्थापना सेटिंग्स की जाँच करें।"
+  },
+  "statsDisabled": {
+    "message": "स्वचालित अनलोडिंग: बंद, सीमा: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "लोडेड $loaded$, अनलोडेड $unloaded$, सुरक्षित $protected$, सीमा: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "टैब जाँच"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "टैब लोडिंग पहले से चल रही है"
+  },
+  "tabLoadingCanceled": {
+    "message": "टैब लोडिंग रद्द की गई"
+  },
+  "tabLoadingSection": {
+    "message": "टैब लोडिंग"
+  },
+  "tabUnloadingSection": {
+    "message": "निष्क्रिय टैब अनलोडिंग"
+  },
+  "tabs100Label": {
+    "message": "100 टैब"
+  },
+  "tabs10Label": {
+    "message": "10 टैब"
+  },
+  "tabs150Label": {
+    "message": "150 टैब"
+  },
+  "tabs15Label": {
+    "message": "15 टैब"
+  },
+  "tabs200Label": {
+    "message": "200 टैब"
+  },
+  "tabs20Label": {
+    "message": "20 टैब"
+  },
+  "tabs300Label": {
+    "message": "300 टैब"
+  },
+  "tabs30Label": {
+    "message": "30 टैब"
+  },
+  "tabs400Label": {
+    "message": "400 टैब"
+  },
+  "tabs40Label": {
+    "message": "40 टैब"
+  },
+  "tabs500Label": {
+    "message": "500 टैब"
+  },
+  "tabs50Label": {
+    "message": "50 टैब"
+  },
+  "tabs600Label": {
+    "message": "600 टैब"
+  },
+  "tabs60Label": {
+    "message": "60 टैब"
+  },
+  "tabs700Label": {
+    "message": "700 टैब"
+  },
+  "tabs70Label": {
+    "message": "70 टैब"
+  },
+  "tabs80Label": {
+    "message": "80 टैब"
+  },
+  "tabs90Label": {
+    "message": "90 टैब"
+  },
+  "tabsCount": {
+    "message": "$count$ टैब",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "सेटिंग्स अनुभाग"
+  },
+  "time10Label": {
+    "message": "10 मिनट"
+  },
+  "time10Menu": {
+    "message": "10 मि."
+  },
+  "time15Label": {
+    "message": "15 मिनट"
+  },
+  "time15Menu": {
+    "message": "15 मि."
+  },
+  "time1Label": {
+    "message": "1 मिनट"
+  },
+  "time1Menu": {
+    "message": "1 मि."
+  },
+  "time20Label": {
+    "message": "20 मिनट"
+  },
+  "time20Menu": {
+    "message": "20 मि."
+  },
+  "time2Label": {
+    "message": "2 मिनट"
+  },
+  "time2Menu": {
+    "message": "2 मि."
+  },
+  "time30Label": {
+    "message": "30 मिनट"
+  },
+  "time30Menu": {
+    "message": "30 मि."
+  },
+  "time5Label": {
+    "message": "5 मिनट"
+  },
+  "time5Menu": {
+    "message": "5 मि."
+  },
+  "time60Label": {
+    "message": "60 मिनट"
+  },
+  "time60Menu": {
+    "message": "60 मि."
+  },
+  "timeHalfLabel": {
+    "message": "0.5 मिनट"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 मिनट"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "अनलोड करें निष्क्रिय टैब मिनिमाइज़ की गई विंडो में"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "अनलोड करें निष्क्रिय टैब जब ब्राउज़र फ़ोकस में न हो"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "एक्सटेंशन इसे खुद क्यों नहीं बदल सकता"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "ये प्राथमिकताएँ ब्राउज़र की आंतरिक सत्र पुनर्स्थापना सेटिंग्स से संबंधित हैं।"
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "एक सामान्य WebExtension <code>about:config</code> मानों को स्वतंत्र रूप से नहीं बदल सकता और ब्राउज़र की सत्र पुनर्स्थापना प्रणाली शुरू होने से पहले हस्तक्षेप नहीं कर सकता।"
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "इसलिए HiberTab ऐसा स्विच नहीं दिखाता जो इस सेटिंग को बदल ही नहीं सकता।"
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "लोड होने से पहले की वास्तविक सुरक्षा ब्राउज़र सेटिंग्स में मैन्युअल रूप से चालू करनी होगी। ब्राउज़र शुरू होने के बाद एक्सटेंशन अपने नियमों के अनुसार टैब अनलोडिंग प्रबंधित करता रहेगा।"
+  },
+  "windowFocusUnloadSection": {
+    "message": "विंडो और फ़ोकस अनलोडिंग"
+  },
+  "windowTabsProtection": {
+    "message": "अनलोड न करें टैब इस विंडो में"
+  },
+  "windowTabsUnprotection": {
+    "message": "अनलोड करने दें टैब इस विंडो में"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "अनम्यूट करें म्यूट किए गए टैब इस विंडो में"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "नहीं हो सका अनम्यूट करें म्यूट किए गए टैब: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "अनम्यूट करें म्यूट किए गए टैब: $changed$, विफल: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "अनम्यूट करें म्यूट किए गए टैब: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "इस विंडो में कोई म्यूट टैब नहीं मिला"
+  },
+  "hotkeysTab": {
+    "message": "हॉटकी"
+  },
+  "hotkeysCommandColumn": {
+    "message": "नाम"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "शॉर्टकट"
+  },
+  "hotkeysNoShortcut": {
+    "message": "सेट नहीं"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "इस ब्राउज़र में शॉर्टकट सेटिंग उपलब्ध नहीं हैं।"
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "अनलोड करें सभी टैब"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "अनलोड करें सभी असुरक्षित टैब"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "अनलोड करें निष्क्रिय टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "अनलोड करें निष्क्रिय असुरक्षित टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "अनलोड करें ध्वनि वाले टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "अनलोड करें निष्क्रिय टैब दूसरी विंडो में"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "अनलोड करें निष्क्रिय असुरक्षित टैब दूसरी विंडो में"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "लोड करें सभी टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "रद्द करें टैब लोडिंग फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "म्यूट करें ध्वनि वाले टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "अनम्यूट करें म्यूट किए गए टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "इस टैब के लिए अनलोड सुरक्षा टॉगल करें"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "टॉगल करें टैब अनलोड सुरक्षा फ़ोकस वाली विंडो में"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "साफ़ करें टैब अनलोड सुरक्षा"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "खोलें HiberTab सेटिंग्स"
+  },
+  "hotkeysActionsColumn": {
+    "message": "क्रियाएँ"
+  },
+  "hotkeysChange": {
+    "message": "बदलें"
+  },
+  "hotkeysClear": {
+    "message": "साफ़ करें"
+  },
+  "hotkeysCancel": {
+    "message": "रद्द करें"
+  },
+  "hotkeysPressShortcut": {
+    "message": "नया शॉर्टकट दबाएँ…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "शॉर्टकट सहेजा गया।"
+  },
+  "hotkeysShortcutCleared": {
+    "message": "शॉर्टकट साफ़ किया गया।"
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "इस ब्राउज़र में शॉर्टकट संपादन उपलब्ध नहीं है।"
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "शॉर्टकट सहेजा नहीं जा सका। कोई दूसरा आज़माएँ।"
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Ctrl, Alt या Command के साथ किसी अन्य कुंजी वाला शॉर्टकट दबाएँ।"
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "शॉर्टकट बदलाव रद्द किया गया।"
+  },
+  "hotkeysCommandsGroup": {
+    "message": "कमांड"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "सेटिंग्स"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "टॉगल करें अनलोड करें निष्क्रिय टैब मिनिमाइज़ की गई विंडो में"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "टॉगल करें लोड करें टैब फ़ोकस वाली विंडो में"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "टॉगल करें अनलोड न करें टैब"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "टॉगल करें अनलोड न करें ध्वनि वाले टैब"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "टॉगल करें अनलोड न करें टैब सक्रिय विंडो में"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "टॉगल करें अनलोड न करें टैब"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "टॉगल करें टैब संदर्भ मेनू में"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "कमांड — शॉर्टकट"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "सेटिंग्स — शॉर्टकट"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "अनलोड टैब दृश्य"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "HiberTab यह काम खुद क्यों नहीं करता"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab ब्राउज़र के बिल्ट-इन discard तंत्र के माध्यम से टैब unload करता है।"
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox WebExtensions को ब्राउज़र की tab strip में अलग-अलग टैब को style करने के लिए कोई सुरक्षित आधिकारिक API नहीं देता।"
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "इसलिए unloaded tab का रूप extension के बजाय ब्राउज़र की custom userChrome.css theme file से configure करना पड़ता है।"
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "userChrome.css कैसे enable करें"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "खोलें <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "<code>toolkit.legacyUserProfileCustomizations.stylesheets</code> ढूँढें और इसका value <code>true</code> करें।"
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "खोलें <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "<code>Profile Folder</code> / <code>प्रोफ़ाइल फ़ोल्डर</code> ढूँढें और वह फ़ोल्डर खोलें।"
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "प्रोफ़ाइल फ़ोल्डर के अंदर <code>chrome</code> नाम का फ़ोल्डर बनाएँ, अगर वह मौजूद नहीं है।"
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "<code>chrome</code> फ़ोल्डर के अंदर <code>userChrome.css</code> नाम की फ़ाइल बनाएँ।"
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "नीचे दिया गया CSS उदाहरण paste करें।"
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Firefox या LibreWolf को पूरी तरह restart करें।"
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "सामान्य macOS paths"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "userChrome.css के सामान्य paths"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "सबसे सुरक्षित तरीका अभी भी about:support से वास्तविक profile folder खोलना है, क्योंकि हर installation में profile names अलग होते हैं।"
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS उदाहरण"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "favicon effect केवल favicon image पर लागू होता है। यह पूरे tab पर filter effects लागू नहीं करता।"
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "unloaded tabs के लिए CSS उदाहरण"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "ज़रूरत न होने वाले effects कैसे disable करें"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "सभी CSS blocks independent हैं। आपको सभी का उपयोग करना ज़रूरी नहीं है।"
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "किसी block को disable करने के लिए उसके पहले <code>/*</code> और उसके बाद <code>*/</code> रखें। फिर enable करने के लिए ये दोनों comment markers हटाएँ।"
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "normal grayscale favicon block और optional grayscale + invert favicon block को एक साथ enable न करें। एक favicon style चुनें।"
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "प्रदर्शन"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "यह effect हल्का होना चाहिए क्योंकि filter छोटे favicon image तक सीमित है।"
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "कम लागत वाला क्रम है: text style करें, favicon के पास optional moon mark जोड़ें, और grayscale केवल favicon पर लागू करें। Full invert को optional रखना बेहतर है।"
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "blur, animations, बड़े shadows और पूरे tab पर filters से बचें। वे अधिक महंगे हैं और यहाँ आवश्यक नहीं हैं।"
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "अगर आपके पास सैकड़ों tabs खुले हैं और सबसे हल्का setup चाहिए, तो केवल text style और favicon style blocks रखें।"
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "महत्वपूर्ण सीमा"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css ब्राउज़र profile customization है, HiberTab का हिस्सा नहीं। Firefox या LibreWolf updates internal tab selectors बदल सकते हैं, इसलिए CSS को बाद में adjust करना पड़ सकता है।"
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "टैब लोड करने की गति"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "तेज़"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "धीमी"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab थोड़ी देरी के बाद फ़ोकस वाली विंडो में अनलोड किए गए टैब अपने-आप लोड कर सकता है। टैब लोडिंग गति सेटिंग फ़ोकस वाली विंडो की स्वचालित लोडिंग और मैन्युअल लोड कमांड दोनों पर लागू होती है: तेज़ मोड रीलोड कमांडों को जल्दी-जल्दी बैच में भेजता है, जबकि धीमा मोड टैब को अधिक सावधानी से शुरू करता है और बाकी टैब शुरू होने से पहले रद्द किया जा सकता है।"
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab पिन किए गए टैब, ऑडियो वाले टैब, सक्रिय विंडो के टैब, हाल ही में उपयोग किए गए टैब, मैन्युअल रूप से सुरक्षित टैब और निजी टैब की सुरक्षा कर सकता है, जब निजी विंडो की पहुँच की अनुमति हो। ब्राउज़र द्वारा सुरक्षित टैब का स्वचालित और सौम्य मोड में हमेशा सम्मान किया जाता है।"
+  },
+  "infoManualControlsParagraph": {
+    "message": "मैन्युअल नियंत्रण मौजूदा विंडो, दूसरी विंडो या सभी विंडो में टैब अनलोड या लोड कर सकते हैं। ऑडियो कमांड ऑडियो वाले टैब अनलोड कर सकते हैं, उन्हें म्यूट कर सकते हैं या मौजूदा विंडो में म्यूट टैब की ध्वनि वापस चालू कर सकते हैं। हॉटकी पॉपअप खोले बिना कमांड चला सकती हैं और चुनी हुई सेटिंग बदल सकती हैं।"
+  },
+  "infoInterfaceParagraph": {
+    "message": "पॉपअप में तेज़ कार्रवाइयों और अक्सर उपयोग होने वाले विकल्पों के लिए कमांड और सेटिंग्स टैब हैं। पूर्ण सेटिंग्स पेज में सेटिंग्स, हॉटकी, स्टार्टअप लोडिंग, अनलोड किए गए टैब का दृश्य और जानकारी टैब हैं। ब्राउज़र टैब संदर्भ मेनू में HiberTab प्रविष्टि दिखाई या छिपाई जा सकती है, और अनलोड टैब दृश्य पेज userChrome.css के ज़रिए अनलोड टैब को स्टाइल करना समझाता है।"
+  }
+}

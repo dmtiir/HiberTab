@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Co włączyć w about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Otwórz <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Znajdź <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> i ustaw wartość <code>true</code>, jeśli chcesz, aby przypięte karty też były przywracane na żądanie."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Znajdź <code>browser.sessionstore.restore_on_demand</code> i ustaw wartość <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Nie można Wycisz karty z dźwiękiem: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Wycisz karty z dźwiękiem: $changed$, nieudane: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Wycisz karty z dźwiękiem: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatyczne zwalnianie z pamięci według czasu"
+  },
+  "autoDiscardSection": {
+    "message": "Automatyczne zwalnianie z pamięci"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Załaduj karty w aktywnym oknie"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Czas bezczynności przeglądarki przed wyładowaniem"
+  },
+  "checkPeriodMinutes": {
+    "message": "Częstotliwość sprawdzania kart"
+  },
+  "checkTabsSection": {
+    "message": "Sprawdzanie kart"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Anuluj Ładowanie kart w tym oknie"
+  },
+  "contextClearAllProtections": {
+    "message": "Usuń ochronę przed zwolnieniem z pamięci ze wszystkich kart"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Zwolnij z pamięci wszystkie nieaktywne karty"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Zwolnij z pamięci wszystkie nieaktywne niechronione karty"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Wyładuj nieaktywne karty w tym oknie"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Zwolnij z pamięci nieaktywne karty w innych oknach"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Wyładuj nieaktywne niechronione karty w tym oknie"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Wyładuj karty z dźwiękiem w tym oknie"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Wyładuj nieaktywne niechronione karty w innych oknach"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Załaduj wszystkie karty w tym oknie"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Wycisz karty z dźwiękiem w tym oknie"
+  },
+  "contextSettingTurnOff": {
+    "message": "Wyłącz"
+  },
+  "contextSettingTurnOn": {
+    "message": "Włącz"
+  },
+  "contextSettings": {
+    "message": "Ustawienia…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Przełącz ochronę tej karty"
+  },
+  "currentTabProtection": {
+    "message": "Nie zwalniaj z pamięci tej karty"
+  },
+  "currentTabUnprotection": {
+    "message": "Zezwól na zwolnienie tej karty z pamięci"
+  },
+  "discardAfterMinutes": {
+    "message": "Czas przechowywania karty w pamięci"
+  },
+  "discardProtectionSection": {
+    "message": "Ochrona przed wyładowaniem kart"
+  },
+  "discardedCount": {
+    "message": "Zwolniono z pamięci: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Gotowe"
+  },
+  "errorDetails": {
+    "message": "Błąd. Szczegóły znajdują się w konsoli rozszerzenia."
+  },
+  "extensionDescription": {
+    "message": "Zaawansowana hibernacja kart dla Firefoksa z projektem stawiającym prywatność na pierwszym miejscu."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Informacje ogólne"
+  },
+  "generalInfoParagraph1": {
+    "message": "Zaawansowana hibernacja kart dla Firefoksa z projektem stawiającym prywatność na pierwszym miejscu."
+  },
+  "generalInfoParagraph2": {
+    "message": "Rozszerzenie używa wbudowanego mechanizmu przeglądarki do zwalniania kart z pamięci: karta nie jest zamykana, pozostaje na pasku kart i ładuje się ponownie po powrocie do niej."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Automatyczne zwalnianie z pamięci według czasu zwalnia z pamięci karty, które były nieaktywne dłużej niż wybrany czas przechowywania karty w pamięci."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Rzeczywiste zwolnienie z pamięci następuje przy następnym automatycznym sprawdzeniu kart."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Ochrona karty zapobiega automatycznemu i ręcznemu zwolnieniu tej karty z pamięci podczas bieżącej sesji przeglądarki."
+  },
+  "howItWorksHeading": {
+    "message": "Główne tryby"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Limit kart w pamięci liczy obecnie załadowane karty i zwalnia z pamięci stare nieaktywne karty, jeśli liczba załadowanych kart przekroczy wybrany limit."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Częstotliwość sprawdzania kart wpływa zarówno na automatyczne zwalnianie z pamięci według czasu, jak i na limit załadowanych kart."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Krótszy interwał sprawia, że rozszerzenie reaguje szybciej; dłuższy interwał rzadziej uruchamia sprawdzanie w tle."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Jeśli przeglądarka pozwala rozszerzeniu działać w oknach prywatnych, pojawia się ustawienie „Nie zwalniaj z pamięci kart prywatnych”."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Jeśli dostęp do okien prywatnych nie jest dozwolony, rozszerzenie nie widzi ani nie zarządza kartami prywatnymi i ukrywa to ustawienie w interfejsie."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Aktywne i chronione karty są wliczane do limitu, ale nie są zwalniane z pamięci."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Reguły ochrony mają pierwszeństwo przed limitem załadowanych kart. Jeśli liczba chronionych załadowanych kart jest większa niż wybrany limit, załadowanych może pozostać więcej kart niż wartość limitu."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Ta ochrona jest zachowywana przy włączaniu i wyłączaniu trybów rozszerzenia, ale resetuje się po ponownym uruchomieniu przeglądarki."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Wyładowywanie według okna i fokusu może wyładowywać nieaktywne karty ze zminimalizowanych okien oraz po tym, jak przeglądarka nie była aktywna przez wybrany czas bezczynności."
+  },
+  "infoMessagePrefix": {
+    "message": "Informacja:"
+  },
+  "infoTab": {
+    "message": "Informacje"
+  },
+  "interfaceSection": {
+    "message": "Interfejs"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Rozszerzenie nie może zwolnić z pamięci aktywnej karty w oknie. Jeśli otwartych jest kilka okien, każde ma własną aktywną kartę i może ona pozostać załadowana."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Jeśli karta jest oznaczona przez przeglądarkę lub inne rozszerzenie jako chroniona przed automatycznym zwolnieniem z pamięci, HiberTab zawsze pomija ją w trybach automatycznych i łagodnych."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Nie ma osobnego ustawienia dla tego przypadku: taki techniczny znacznik jest traktowany jako ochrona karty. Twarde polecenie ręczne pozostaje wyraźną wymuszoną akcją użytkownika."
+  },
+  "limitationsHeading": {
+    "message": "Ograniczenia"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Rozszerzenie nie czyta treści stron ani nie sprawdza pól formularzy: jeśli przeglądarka odmówi zwolnienia karty z pamięci, rozszerzenie zapamiętuje tylko techniczny identyfikator karty i nie ponawia próby, dopóki nie wrócisz do tej karty, nie zamkniesz jej lub nie uruchomisz ponownie przeglądarki."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Rozszerzenie nie ogranicza pamięci w megabajtach. Zamiast tego działa przez zrozumiałe reguły: czas przechowywania karty w pamięci i limit załadowanych kart."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Rozszerzenie nie pokazuje listy chronionych kart z adresami lub tytułami, ponieważ nie czyta adresów URL ani tytułów kart."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Zamiast tego rozszerzenie pokazuje liczbę chronionych kart i udostępnia polecenia ochrony karty lub usunięcia ochrony ze wszystkich kart."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Niektóre karty mogą odmówić zwolnienia z pamięci, jeśli przeglądarka uzna, że nie można ich bezpiecznie zwolnić z pamięci, na przykład z powodu beforeunload, niezapisanych danych lub specjalnego zachowania strony."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Dotyczy to także zminimalizowanych lub nieaktywnych okien: HiberTab może wyładowywać tam nieaktywne karty, ale przeglądarka nie pozwala wyładować aktywnej karty tego okna."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Ładowanie kart anulowane — rozpoczęto: $started$, nieudane: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Ładowanie kart anulowane — rozpoczęto: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Nie można Ładowanie kart: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Ładowanie kart — rozpoczęto: $started$, nieudane: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Ładowanie kart — rozpoczęto: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Jeśli polecenie jest uruchomione z menu kontekstowego karty, karta, z której otwarto menu, również pozostaje załadowana."
+  },
+  "manualDiscardHeading": {
+    "message": "Sterowanie ręczne"
+  },
+  "manualHardParagraph": {
+    "message": "Polecenie „Zwolnij z pamięci wszystkie nieaktywne karty” jest twardym ręcznym poleceniem: może zwolnić z pamięci przypięte karty, karty z dźwiękiem i karty oznaczone przez przeglądarkę jako chronione przed automatycznym zwolnieniem z pamięci, jeśli przeglądarka na to pozwoli."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Nadal nie dotyka aktywnych kart, kart już zwolnionych z pamięci, kart prywatnych przy wyłączonym zwalnianiu prywatnym, kart chronionych ręcznie ani kart, których przeglądarka już odmówiła zwolnić z pamięci."
+  },
+  "manualSoftParagraph": {
+    "message": "Polecenie „Zwolnij z pamięci wszystkie nieaktywne niechronione karty” jest łagodnym ręcznym poleceniem: dodatkowo uwzględnia ustawienia „Ochrony przed zwolnieniem z pamięci” i zawsze pomija karty oznaczone przez przeglądarkę lub inne rozszerzenie jako chronione przed automatycznym zwolnieniem z pamięci."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limit załadowanych kart"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limit kart w pamięci"
+  },
+  "noAudibleTabsFound": {
+    "message": "Nie znaleziono kart z dźwiękiem"
+  },
+  "noTabLoadingInWindow": {
+    "message": "W tym oknie nie trwa ładowanie kart"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Nie znaleziono wyładowanych kart"
+  },
+  "offShort": {
+    "message": "Wył."
+  },
+  "openFullSettings": {
+    "message": "Otwórz pełne ustawienia"
+  },
+  "openOptions": {
+    "message": "Ustawienia"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — ustawienia"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — ustawienia",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Nie udało się zapisać ustawień. Szczegóły znajdują się w konsoli rozszerzenia."
+  },
+  "optionsSubtitle": {
+    "message": "Zaawansowana hibernacja kart dla Firefoksa z projektem stawiającym prywatność na pierwszym miejscu."
+  },
+  "popupCommandsTab": {
+    "message": "Polecenia"
+  },
+  "popupStatusLoading": {
+    "message": "Ładowanie stanu…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Wyładuj wszystkie karty"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Wyładuj wszystkie niechronione karty"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Wyładuj karty w tym oknie"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Wyładuj karty w innych oknach"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Wyładuj wszystkie niechronione karty w tym oknie"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Wyładuj karty z dźwiękiem w tym oknie"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Wyładuj wszystkie niechronione karty w innych oknach"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Sekcje popupu"
+  },
+  "privacyHeading": {
+    "message": "Prywatność"
+  },
+  "privacyNoAllSites": {
+    "message": "Brak uprawnień dostępu do wszystkich stron internetowych."
+  },
+  "privacyNoContent": {
+    "message": "Brak dostępu do treści stron i danych witryn."
+  },
+  "privacyNoContentScripts": {
+    "message": "Brak skryptów treści i kodu wstrzykiwanego na strony."
+  },
+  "privacyNoHistory": {
+    "message": "Brak dostępu do historii przeglądarki."
+  },
+  "privacyNoUrls": {
+    "message": "Brak dostępu do adresów URL, tytułów kart i ikon stron."
+  },
+  "privacyParagraph1": {
+    "message": "Rozszerzenie używa tylko minimalnych uprawnień do timerów, menu kontekstowych i przechowywania ustawień."
+  },
+  "privacyParagraph2": {
+    "message": "Działa na technicznym stanie kart i przechowuje tylko ustawienia, tymczasowe identyfikatory kart oraz znaczniki czasu potrzebne do zwalniania kart z pamięci i ich ochrony."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Nie odładowuj ostatnio używanych kart"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Liczba ostatnich kart utrzymywanych wczytanych"
+  },
+  "protectionCleared": {
+    "message": "Ochrona usunięta"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Zalecane ustawienia about:config"
+  },
+  "resetDefaults": {
+    "message": "Przywróć domyślne"
+  },
+  "settingsTab": {
+    "message": "Ustawienia"
+  },
+  "showInContextMenu": {
+    "message": "Pokaż w menu kontekstowym karty"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Nie zwalniaj z pamięci kart w aktywnym oknie"
+  },
+  "skipAudibleTabs": {
+    "message": "Nie zwalniaj z pamięci kart z dźwiękiem"
+  },
+  "skipPinnedTabs": {
+    "message": "Nie zwalniaj z pamięci przypiętych kart"
+  },
+  "skipPrivateTabs": {
+    "message": "Nie zwalniaj z pamięci kart prywatnych"
+  },
+  "startupHeading": {
+    "message": "Wyłącz ładowanie nieaktywnych kart przy starcie przeglądarki"
+  },
+  "startupIntroParagraph1": {
+    "message": "Jeśli przeglądarka przy starcie przywraca wiele okien i kart, można wyłączyć ładowanie nieaktywnych kart przy starcie w ustawieniach samej przeglądarki."
+  },
+  "startupIntroParagraph2": {
+    "message": "Wtedy nieaktywne karty w tle pozostają na pasku kart, ale nie ładują swojej zawartości, dopóki ich nie wybierzesz."
+  },
+  "startupLoadingTab": {
+    "message": "Ładowanie startowe"
+  },
+  "startupRulesHeading": {
+    "message": "Jak to działa z regułami rozszerzenia"
+  },
+  "startupRulesParagraph1": {
+    "message": "Ustawienia „Ochrony przed zwolnieniem z pamięci” nadal działają dla automatycznego i łagodnego ręcznego zwalniania kart z pamięci po uruchomieniu przeglądarki."
+  },
+  "startupRulesParagraph2": {
+    "message": "Nie zastępują przywracania kart na żądanie, lecz uzupełniają je podczas zwykłego korzystania z przeglądarki."
+  },
+  "startupRulesParagraph3": {
+    "message": "Jeśli przeglądarka nadal zaczyna ładować nieaktywne karty przy starcie, sprawdź te dwie preferencje w <code>about:config</code> oraz ustawienia przywracania poprzedniej sesji w samej przeglądarce."
+  },
+  "statsDisabled": {
+    "message": "Automatyczne zwalnianie z pamięci: wył., Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Załadowane $loaded$, Zwolnione z pamięci $unloaded$, Chronione $protected$, Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Sprawdzanie kart"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Ładowanie kart już działa"
+  },
+  "tabLoadingCanceled": {
+    "message": "Ładowanie kart anulowane"
+  },
+  "tabLoadingSection": {
+    "message": "Ładowanie kart"
+  },
+  "tabUnloadingSection": {
+    "message": "Wyładowywanie nieaktywnych kart"
+  },
+  "tabs100Label": {
+    "message": "100 kart"
+  },
+  "tabs10Label": {
+    "message": "10 kart"
+  },
+  "tabs150Label": {
+    "message": "150 kart"
+  },
+  "tabs15Label": {
+    "message": "15 kart"
+  },
+  "tabs200Label": {
+    "message": "200 kart"
+  },
+  "tabs20Label": {
+    "message": "20 kart"
+  },
+  "tabs300Label": {
+    "message": "300 kart"
+  },
+  "tabs30Label": {
+    "message": "30 kart"
+  },
+  "tabs400Label": {
+    "message": "400 kart"
+  },
+  "tabs40Label": {
+    "message": "40 kart"
+  },
+  "tabs500Label": {
+    "message": "500 kart"
+  },
+  "tabs50Label": {
+    "message": "50 kart"
+  },
+  "tabs600Label": {
+    "message": "600 kart"
+  },
+  "tabs60Label": {
+    "message": "60 kart"
+  },
+  "tabs700Label": {
+    "message": "700 kart"
+  },
+  "tabs70Label": {
+    "message": "70 kart"
+  },
+  "tabs80Label": {
+    "message": "80 kart"
+  },
+  "tabs90Label": {
+    "message": "90 kart"
+  },
+  "tabsCount": {
+    "message": "$count$ kart",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Sekcje ustawień"
+  },
+  "time10Label": {
+    "message": "10 minut"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minut"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minuta"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minut"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minut"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minut"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minut"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minut"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minuty"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Wyładuj nieaktywne karty w zminimalizowanych oknach"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Wyładuj nieaktywne karty gdy przeglądarka nie jest aktywna"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Dlaczego rozszerzenie nie może samo tego przełączyć"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Te preferencje należą do wewnętrznych ustawień przywracania sesji przeglądarki."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Zwykłe rozszerzenie WebExtension nie może swobodnie zmieniać wartości <code>about:config</code> ani ingerować przed uruchomieniem mechanizmu przywracania sesji przeglądarki."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Dlatego HiberTab nie pokazuje przełącznika, który nie mógłby zmienić tego ustawienia."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Rzeczywistą ochronę przed ładowaniem trzeba włączyć ręcznie w ustawieniach przeglądarki. Po uruchomieniu przeglądarki rozszerzenie nadal będzie zarządzać zwalnianiem kart z pamięci według własnych reguł."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Wyładowywanie według okna i fokusu"
+  },
+  "windowTabsProtection": {
+    "message": "Nie wyładowuj karty w tym oknie"
+  },
+  "windowTabsUnprotection": {
+    "message": "Zezwól na wyładowanie karty w tym oknie"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Wyłącz wyciszenie wyciszone karty w tym oknie"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Nie można Wyłącz wyciszenie wyciszone karty: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Wyłącz wyciszenie wyciszone karty: $changed$, nieudane: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Wyłącz wyciszenie wyciszone karty: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "W tym oknie nie znaleziono wyciszonych kart"
+  },
+  "hotkeysTab": {
+    "message": "Skróty klawiszowe"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nazwa"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Skrót"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Nie ustawiono"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Ustawienia skrótów nie są dostępne w tej przeglądarce."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Wyładuj wszystkie karty"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Wyładuj wszystkie niechronione karty"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Wyładuj nieaktywne karty w aktywnym oknie"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Wyładuj nieaktywne niechronione karty w aktywnym oknie"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Wyładuj karty z dźwiękiem w aktywnym oknie"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Wyładuj nieaktywne karty w innych oknach"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Wyładuj nieaktywne niechronione karty w innych oknach"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Załaduj wszystkie karty w aktywnym oknie"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Anuluj Ładowanie kart w aktywnym oknie"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Wycisz karty z dźwiękiem w aktywnym oknie"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Wyłącz wyciszenie wyciszone karty w aktywnym oknie"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Przełącz ochronę przed zwolnieniem z pamięci dla tej karty"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Przełącz Ochrona przed wyładowaniem kart w aktywnym oknie"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Wyczyść Ochrona przed wyładowaniem kart"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Otwórz HiberTab Ustawienia"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Akcje"
+  },
+  "hotkeysChange": {
+    "message": "Zmień"
+  },
+  "hotkeysClear": {
+    "message": "Wyczyść"
+  },
+  "hotkeysCancel": {
+    "message": "Anuluj"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Naciśnij nowy skrót…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Skrót zapisany."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Skrót wyczyszczony."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Edycja skrótów nie jest dostępna w tej przeglądarce."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Nie można zapisać skrótu. Spróbuj innego."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Naciśnij skrót z Ctrl, Alt lub Command oraz innym klawiszem."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Zmiana skrótu anulowana."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Polecenia"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Ustawienia"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Przełącz Wyładuj nieaktywne karty w zminimalizowanych oknach"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Przełącz Załaduj karty w aktywnym oknie"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Przełącz Nie wyładowuj karty"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Przełącz Nie wyładowuj karty z dźwiękiem"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Przełącz Nie wyładowuj karty w aktywnym oknie"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Przełącz Nie wyładowuj karty"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Przełącz w menu kontekstowym karty"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Polecenia — Skrót"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Ustawienia — Skrót"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Uśpione karty"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Dlaczego HiberTab nie robi tego samodzielnie"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab odładowuje karty przez wbudowany mechanizm odrzucania w przeglądarce."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox nie udostępnia WebExtensions bezpiecznego oficjalnego API do stylizowania pojedynczych kart na pasku kart przeglądarki."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Dlatego wygląd odładowanych kart trzeba skonfigurować przez niestandardowy plik motywu przeglądarki userChrome.css, a nie przez rozszerzenie."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Jak włączyć userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Otwórz <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Znajdź <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> i ustaw wartość na <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Otwórz <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Znajdź <code>Profile Folder</code> / <code>Folder profilu</code> i otwórz ten folder."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Utwórz w folderze profilu folder o nazwie <code>chrome</code>, jeśli jeszcze nie istnieje."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Utwórz w folderze <code>chrome</code> plik o nazwie <code>userChrome.css</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Wklej poniższy przykład CSS."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Całkowicie uruchom ponownie Firefox lub LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typowe ścieżki macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typowe ścieżki do userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Najbezpieczniej nadal otworzyć rzeczywisty folder profilu z about:support, ponieważ nazwy profili różnią się w każdej instalacji."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Przykład CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Efekt favicony jest stosowany tylko do obrazu favicony. Nie nakłada filtrów na całą kartę."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Przykład CSS dla odładowanych kart"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Jak wyłączyć niepotrzebne efekty"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Wszystkie bloki CSS są niezależne. Nie musisz używać ich wszystkich."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Aby wyłączyć blok, wstaw przed nim <code>/*</code> i po nim <code>*/</code>. Aby włączyć go ponownie, usuń te dwa znaczniki komentarza."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Nie włączaj jednocześnie zwykłego bloku favicony w skali szarości i opcjonalnego bloku favicony skala szarości + inwersja. Wybierz jeden styl favicony."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Wydajność"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Ten efekt powinien być niedrogi, ponieważ filtr jest ograniczony do małego obrazu favicony."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Mniej kosztowna kolejność to: styl tekstu, opcjonalny znak księżyca obok favicony i skala szarości tylko na faviconie. Pełną inwersję lepiej zostawić jako opcjonalną."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Unikaj rozmycia, animacji, dużych cieni i filtrów na całej karcie. Są bardziej kosztowne i nie są tutaj potrzebne."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Jeśli masz otwarte setki kart i chcesz najlżejszą konfigurację, zostaw tylko bloki stylu tekstu i favicony."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Ważne ograniczenie"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css to personalizacja profilu przeglądarki, a nie część HiberTab. Aktualizacje Firefox lub LibreWolf mogą zmienić wewnętrzne selektory kart, więc CSS może później wymagać korekty."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Szybkość ładowania kart"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Szybka"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Wolna"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab może automatycznie ładować odciążone karty w aktywnym oknie po krótkim opóźnieniu. Ustawienie szybkości ładowania kart dotyczy zarówno automatycznego ładowania aktywnego okna, jak i ręcznego polecenia ładowania: tryb szybki szybko wysyła polecenia przeładowania partiami, a tryb wolny uruchamia karty ostrożniej i można go anulować przed uruchomieniem pozostałych kart."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab może chronić przypięte karty, karty z dźwiękiem, karty w aktywnym oknie, ostatnio używane karty, ręcznie chronione karty oraz karty prywatne, gdy dostęp do okien prywatnych jest dozwolony. Karty chronione przez przeglądarkę są zawsze respektowane w trybach automatycznych i miękkich."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Sterowanie ręczne może odciążać lub ładować karty w bieżącym oknie, innych oknach lub we wszystkich oknach. Polecenia audio mogą odciążać słyszalne karty, wyciszać je lub przywracać dźwięk wyciszonym kartom w bieżącym oknie. Skróty klawiszowe mogą uruchamiać polecenia i przełączać wybrane ustawienia bez otwierania popupu."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popup zawiera karty Polecenia i Ustawienia do szybkich działań oraz często używanych opcji. Pełna strona ustawień zawiera karty Ustawienia, Skróty klawiszowe, Ładowanie przy starcie, Widok odciążonych kart i Informacje. Wpis HiberTab w menu kontekstowym karty przeglądarki można pokazać lub ukryć, a strona widoku odciążonych kart wyjaśnia, jak stylizować je przez userChrome.css."
+  }
+}

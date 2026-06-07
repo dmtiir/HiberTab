@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Wat in about:config moet worden ingeschakeld"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Open de pagina <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Zoek <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> en stel de waarde in op <code>true</code> als u wilt dat vastgemaakte tabbladen ook op aanvraag worden hersteld."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Zoek <code>browser.sessionstore.restore_on_demand</code> en stel de waarde in op <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Kon niet Dempen tabbladen met geluid: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Dempen tabbladen met geluid: $changed$, mislukt: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Dempen tabbladen met geluid: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatisch ontladen op tijd"
+  },
+  "autoDiscardSection": {
+    "message": "Automatisch ontladen"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Laden tabbladen in het gefocuste venster"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Inactiviteitstijd van browser vóór ontladen"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frequentie van tabbladcontrole"
+  },
+  "checkTabsSection": {
+    "message": "Tabbladcontroles"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Annuleren Tabbladen laden in dit venster"
+  },
+  "contextClearAllProtections": {
+    "message": "Bescherming tegen ontladen van alle tabbladen verwijderen"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Alle inactieve tabbladen ontladen"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Alle inactieve onbeschermde tabbladen ontladen"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Ontladen inactieve tabbladen in dit venster"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Inactieve tabbladen in andere vensters ontladen"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Ontladen inactieve onbeschermde tabbladen in dit venster"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Ontladen tabbladen met geluid in dit venster"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Ontladen inactieve onbeschermde tabbladen in andere vensters"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Laden alle tabbladen in dit venster"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Dempen tabbladen met geluid in dit venster"
+  },
+  "contextSettingTurnOff": {
+    "message": "Uitschakelen"
+  },
+  "contextSettingTurnOn": {
+    "message": "Inschakelen"
+  },
+  "contextSettings": {
+    "message": "Instellingen…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Bescherming voor dit tabblad omschakelen"
+  },
+  "currentTabProtection": {
+    "message": "Dit tabblad niet ontladen"
+  },
+  "currentTabUnprotection": {
+    "message": "Ontladen van dit tabblad toestaan"
+  },
+  "discardAfterMinutes": {
+    "message": "Tijd om een tabblad in het geheugen te houden"
+  },
+  "discardProtectionSection": {
+    "message": "Bescherming tegen ontladen van tabbladen"
+  },
+  "discardedCount": {
+    "message": "Ontladen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Gereed"
+  },
+  "errorDetails": {
+    "message": "Fout. Details staan in de console van de extensie."
+  },
+  "extensionDescription": {
+    "message": "Geavanceerde tabbladhibernatie voor Firefox met een privacygericht ontwerp."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Algemene informatie"
+  },
+  "generalInfoParagraph1": {
+    "message": "Geavanceerde tabbladhibernatie voor Firefox met een privacygericht ontwerp."
+  },
+  "generalInfoParagraph2": {
+    "message": "De extensie gebruikt het ingebouwde mechanisme van de browser om tabbladen te ontladen: een tabblad wordt niet gesloten, blijft op de tabbladbalk staan en wordt opnieuw geladen wanneer u ernaar terugkeert."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Automatisch ontladen op tijd gooit tabbladen weg die langer inactief zijn geweest dan de gekozen tijd om een tabblad in het geheugen te houden."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Het daadwerkelijke ontladen gebeurt bij de volgende automatische tabbladcontrole."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Tabbladbeveiliging voorkomt automatisch en handmatig ontladen van dat tabblad tijdens de huidige browsersessie."
+  },
+  "howItWorksHeading": {
+    "message": "Hoofdmodi"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "De limiet voor tabbladen in geheugen telt de momenteel geladen tabbladen en gooit oude inactieve tabbladen weg als het aantal geladen tabbladen boven de gekozen limiet komt."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "De frequentie van tabbladcontrole beïnvloedt zowel automatisch ontladen op tijd als de limiet voor geladen tabbladen."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Een korter interval laat de extensie sneller reageren; een langer interval voert achtergrondcontroles minder vaak uit."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Als de browser toestaat dat de extensie in privévensters draait, verschijnt de instelling “Privétabbladen niet ontladen”."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Als toegang tot privévensters niet is toegestaan, kan de extensie privétabbladen niet zien of beheren en verbergt ze deze instelling in de interface."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Actieve en beschermde tabbladen tellen mee voor de limiet, maar worden niet ontladen."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Beschermingsregels hebben voorrang op de limiet voor geladen tabbladen. Als het aantal beschermde geladen tabbladen hoger is dan de gekozen limiet, kunnen er meer tabbladen geladen blijven dan de limietwaarde."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Deze bescherming blijft behouden wanneer extensiemodi worden in- of uitgeschakeld, maar wordt gereset wanneer de browser opnieuw wordt gestart."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Ontladen per venster en focus kan inactieve tabbladen uit geminimaliseerde vensters ontladen en nadat de browser de gekozen inactiviteitstijd niet gefocust was."
+  },
+  "infoMessagePrefix": {
+    "message": "Informatie:"
+  },
+  "infoTab": {
+    "message": "Informatie"
+  },
+  "interfaceSection": {
+    "message": "Gebruikersinterface"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "De extensie kan het actieve tabblad van een venster niet ontladen. Als er meerdere vensters open zijn, heeft elk venster zijn eigen actieve tabblad en kan dat geladen blijven."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Als een tabblad door de browser of een andere extensie is gemarkeerd als beschermd tegen automatisch ontladen, slaat HiberTab het altijd over in automatische en zachte modi."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Hiervoor is geen aparte instelling: deze technische markering wordt behandeld als tabbladbescherming. De harde handmatige opdracht blijft een expliciete geforceerde actie van de gebruiker."
+  },
+  "limitationsHeading": {
+    "message": "Beperkingen"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "De extensie leest geen pagina-inhoud en inspecteert geen formuliervelden: als de browser weigert een tabblad te ontladen, onthoudt de extensie alleen de technische tabblad-ID en probeert ze het niet opnieuw totdat u naar dat tabblad terugkeert, het sluit of de browser opnieuw start."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "De extensie beperkt geheugen niet in megabytes. In plaats daarvan werkt ze met begrijpelijke regels: tijd om een tabblad in het geheugen te houden en een limiet voor geladen tabbladen."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "De extensie toont geen lijst met beschermde tabbladen met adressen of titels, omdat ze geen URL’s of tabbladtitels leest."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "In plaats daarvan toont de extensie het aantal beveiligde tabbladen en biedt zij opdrachten om een tabblad te beveiligen of de beveiliging van alle tabbladen te verwijderen."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Sommige tabbladen kunnen weigeren te worden ontladen als de browser vindt dat dit niet veilig kan, bijvoorbeeld door beforeunload, niet-opgeslagen gegevens of speciaal paginagedrag."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Dit geldt ook voor geminimaliseerde of niet-gefocuste vensters: HiberTab kan daar inactieve tabbladen ontladen, maar de browser staat niet toe dat het actieve tabblad van dat venster wordt ontladen."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Tabbladen laden geannuleerd — gestart: $started$, mislukt: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Tabbladen laden geannuleerd — gestart: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Kon niet Tabbladen laden: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Tabbladen laden — gestart: $started$, mislukt: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Tabbladen laden — gestart: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Als de opdracht wordt uitgevoerd vanuit het contextmenu van een tabblad, blijft het tabblad waarmee het menu is geopend ook geladen."
+  },
+  "manualDiscardHeading": {
+    "message": "Handmatige bediening"
+  },
+  "manualHardParagraph": {
+    "message": "De opdracht “Alle inactieve tabbladen ontladen” is een harde handmatige opdracht: ze kan vastgemaakte tabbladen, tabbladen met audio en tabbladen die door de browser als beschermd tegen automatisch ontladen zijn gemarkeerd ontladen als de browser dit toestaat."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Toch raakt ze geen actieve tabbladen, al ontladen tabbladen, privétabbladen wanneer privé ontladen is uitgeschakeld, handmatig beschermde tabbladen of tabbladen die de browser al heeft geweigerd te ontladen."
+  },
+  "manualSoftParagraph": {
+    "message": "De opdracht “Alle inactieve onbeschermde tabbladen ontladen” is een zachte handmatige opdracht: ze houdt bovendien rekening met de instellingen voor “Bescherming tegen ontladen” en slaat altijd tabbladen over die door de browser of een andere extensie zijn gemarkeerd als beschermd tegen automatisch ontladen."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limiet voor geladen tabbladen"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limiet voor tabbladen in geheugen"
+  },
+  "noAudibleTabsFound": {
+    "message": "Geen tabbladen met geluid gevonden"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Geen tabbladlading in dit venster"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Geen ontladen tabbladen gevonden"
+  },
+  "offShort": {
+    "message": "Uit"
+  },
+  "openFullSettings": {
+    "message": "Volledige instellingen openen"
+  },
+  "openOptions": {
+    "message": "Instellingen"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — instellingen"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — instellingen",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Instellingen konden niet worden opgeslagen. Details staan in de console van de extensie."
+  },
+  "optionsSubtitle": {
+    "message": "Geavanceerde tabbladhibernatie voor Firefox met een privacygericht ontwerp."
+  },
+  "popupCommandsTab": {
+    "message": "Opdrachten"
+  },
+  "popupStatusLoading": {
+    "message": "Status laden…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Ontladen alle tabbladen"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Ontladen alle onbeschermde tabbladen"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Ontladen tabbladen in dit venster"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Ontladen tabbladen in andere vensters"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Ontladen alle onbeschermde tabbladen in dit venster"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Ontladen tabbladen met geluid in dit venster"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Ontladen alle onbeschermde tabbladen in andere vensters"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Popup-secties"
+  },
+  "privacyHeading": {
+    "message": "Privégegevens"
+  },
+  "privacyNoAllSites": {
+    "message": "Geen toestemming om alle websites te openen."
+  },
+  "privacyNoContent": {
+    "message": "Geen toegang tot pagina-inhoud of websitegegevens."
+  },
+  "privacyNoContentScripts": {
+    "message": "Geen contentscripts en geen code die in pagina’s wordt geïnjecteerd."
+  },
+  "privacyNoHistory": {
+    "message": "Geen toegang tot browsergeschiedenis."
+  },
+  "privacyNoUrls": {
+    "message": "Geen toegang tot URL’s, tabbladtitels of sitepictogrammen."
+  },
+  "privacyParagraph1": {
+    "message": "De extensie gebruikt alleen minimale machtigingen voor timers, contextmenu’s en opslag van instellingen."
+  },
+  "privacyParagraph2": {
+    "message": "Ze werkt met de technische status van tabbladen en slaat alleen instellingen, tijdelijke tabblad-ID’s en tijdstempels op die nodig zijn om tabbladen te ontladen en te beschermen."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Onlangs gebruikte tabbladen niet ontladen"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Aantal recente tabbladen dat geladen blijft"
+  },
+  "protectionCleared": {
+    "message": "Bescherming verwijderd"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Aanbevolen about:config-instellingen"
+  },
+  "resetDefaults": {
+    "message": "Standaardwaarden herstellen"
+  },
+  "settingsTab": {
+    "message": "Instellingen"
+  },
+  "showInContextMenu": {
+    "message": "Weergeven in het contextmenu van tabbladen"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Tabbladen in het actieve venster niet uit het geheugen vrijgeven"
+  },
+  "skipAudibleTabs": {
+    "message": "Tabbladen met audio niet ontladen"
+  },
+  "skipPinnedTabs": {
+    "message": "Vastgemaakte tabbladen niet ontladen"
+  },
+  "skipPrivateTabs": {
+    "message": "Privétabbladen niet ontladen"
+  },
+  "startupHeading": {
+    "message": "Laden van inactieve tabbladen bij browserstart uitschakelen"
+  },
+  "startupIntroParagraph1": {
+    "message": "Als de browser bij het opstarten veel vensters en tabbladen herstelt, kunt u het laden van inactieve tabbladen bij het opstarten uitschakelen via de eigen browserinstellingen."
+  },
+  "startupIntroParagraph2": {
+    "message": "Dan blijven inactieve achtergrondtabbladen op de tabbladbalk staan, maar laden ze hun inhoud pas wanneer u ze selecteert."
+  },
+  "startupLoadingTab": {
+    "message": "Opstart laden"
+  },
+  "startupRulesHeading": {
+    "message": "Hoe dit samenwerkt met extensieregels"
+  },
+  "startupRulesParagraph1": {
+    "message": "De instellingen voor “Bescherming tegen ontladen” blijven werken voor automatisch en zacht handmatig ontladen nadat de browser is gestart."
+  },
+  "startupRulesParagraph2": {
+    "message": "Ze vervangen tabbladherstel op aanvraag niet, maar vullen dit aan tijdens normaal browsergebruik."
+  },
+  "startupRulesParagraph3": {
+    "message": "Als de browser bij het opstarten toch inactieve tabbladen begint te laden, controleer dan deze twee <code>about:config</code>-voorkeuren en de instellingen van de browser voor het herstellen van de vorige sessie."
+  },
+  "statsDisabled": {
+    "message": "Automatisch ontladen: uit, Limiet: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Geladen $loaded$, Ontladen $unloaded$, Beschermd $protected$, Limiet: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Tabbladcontrole"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Tabbladen laden wordt al uitgevoerd"
+  },
+  "tabLoadingCanceled": {
+    "message": "Tabbladen laden geannuleerd"
+  },
+  "tabLoadingSection": {
+    "message": "Tabbladen laden"
+  },
+  "tabUnloadingSection": {
+    "message": "Inactieve tabbladen ontladen"
+  },
+  "tabs100Label": {
+    "message": "100 tabbladen"
+  },
+  "tabs10Label": {
+    "message": "10 tabbladen"
+  },
+  "tabs150Label": {
+    "message": "150 tabbladen"
+  },
+  "tabs15Label": {
+    "message": "15 tabbladen"
+  },
+  "tabs200Label": {
+    "message": "200 tabbladen"
+  },
+  "tabs20Label": {
+    "message": "20 tabbladen"
+  },
+  "tabs300Label": {
+    "message": "300 tabbladen"
+  },
+  "tabs30Label": {
+    "message": "30 tabbladen"
+  },
+  "tabs400Label": {
+    "message": "400 tabbladen"
+  },
+  "tabs40Label": {
+    "message": "40 tabbladen"
+  },
+  "tabs500Label": {
+    "message": "500 tabbladen"
+  },
+  "tabs50Label": {
+    "message": "50 tabbladen"
+  },
+  "tabs600Label": {
+    "message": "600 tabbladen"
+  },
+  "tabs60Label": {
+    "message": "60 tabbladen"
+  },
+  "tabs700Label": {
+    "message": "700 tabbladen"
+  },
+  "tabs70Label": {
+    "message": "70 tabbladen"
+  },
+  "tabs80Label": {
+    "message": "80 tabbladen"
+  },
+  "tabs90Label": {
+    "message": "90 tabbladen"
+  },
+  "tabsCount": {
+    "message": "$count$ tabbladen",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Instellingssecties"
+  },
+  "time10Label": {
+    "message": "10 minuten"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minuten"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minuut"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minuten"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minuten"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minuten"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minuten"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minuten"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minuut"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Ontladen inactieve tabbladen in geminimaliseerde vensters"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Ontladen inactieve tabbladen wanneer de browser niet gefocust is"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Waarom de extensie dit niet zelf kan omschakelen"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Deze voorkeuren horen bij de interne instellingen voor sessieherstel van de browser."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Een gewone WebExtension kan waarden in <code>about:config</code> niet vrij wijzigen en kan niet ingrijpen voordat het sessieherstelmechanisme van de browser start."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Daarom toont HiberTab geen schakelaar die deze instelling niet zou kunnen wijzigen."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Echte bescherming vóór het laden moet handmatig worden ingeschakeld in de browserinstellingen. Nadat de browser is gestart, blijft de extensie tabblad ontladen beheren volgens haar eigen regels."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Ontladen per venster en focus"
+  },
+  "windowTabsProtection": {
+    "message": "Niet ontladen tabbladen in dit venster"
+  },
+  "windowTabsUnprotection": {
+    "message": "Ontladen toestaan voor tabbladen in dit venster"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Dempen opheffen voor gedempte tabbladen in dit venster"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Kon niet Dempen opheffen voor gedempte tabbladen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Dempen opheffen voor gedempte tabbladen: $changed$, mislukt: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Dempen opheffen voor gedempte tabbladen: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Geen gedempte tabbladen gevonden in dit venster"
+  },
+  "hotkeysTab": {
+    "message": "Sneltoetsen"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Naam"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Sneltoets"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Niet ingesteld"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Sneltoetsinstellingen zijn niet beschikbaar in deze browser."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Ontladen alle tabbladen"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Ontladen alle onbeschermde tabbladen"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Ontladen inactieve tabbladen in het gefocuste venster"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Ontladen inactieve onbeschermde tabbladen in het gefocuste venster"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Ontladen tabbladen met geluid in het gefocuste venster"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Ontladen inactieve tabbladen in andere vensters"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Ontladen inactieve onbeschermde tabbladen in andere vensters"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Laden alle tabbladen in het gefocuste venster"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Annuleren Tabbladen laden in het gefocuste venster"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Dempen tabbladen met geluid in het gefocuste venster"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Dempen opheffen voor gedempte tabbladen in het gefocuste venster"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Ontlaadbeveiliging voor dit tabblad in-/uitschakelen"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Omschakelen Bescherming tegen ontladen van tabbladen in het gefocuste venster"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Wissen Bescherming tegen ontladen van tabbladen"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Open HiberTab Instellingen"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Acties"
+  },
+  "hotkeysChange": {
+    "message": "Wijzigen"
+  },
+  "hotkeysClear": {
+    "message": "Wissen"
+  },
+  "hotkeysCancel": {
+    "message": "Annuleren"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Druk op een nieuwe sneltoets…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Sneltoets opgeslagen."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Sneltoets gewist."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Sneltoetsen bewerken is niet beschikbaar in deze browser."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Sneltoets kon niet worden opgeslagen. Probeer een andere."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Druk op een sneltoets met Ctrl, Alt of Command plus een andere toets."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Sneltoetswijziging geannuleerd."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Opdrachten"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Instellingen"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Omschakelen Ontladen inactieve tabbladen in geminimaliseerde vensters"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Omschakelen Laden tabbladen in het gefocuste venster"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Omschakelen Niet ontladen tabbladen"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Omschakelen Niet ontladen tabbladen met geluid"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Omschakelen Niet ontladen tabbladen in het actieve venster"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Omschakelen Niet ontladen tabbladen"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Omschakelen in het contextmenu van het tabblad"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Opdrachten — Sneltoets"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Instellingen — Sneltoets"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Ontladen tabs"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Waarom HiberTab dit niet zelf doet"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab ontlaadt tabbladen via het ingebouwde discard-mechanisme van de browser."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox geeft WebExtensions geen veilige officiële API om afzonderlijke tabbladen in de tabbladbalk van de browser te stylen."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Daarom moet het uiterlijk van ontladen tabbladen worden ingesteld via het aangepaste themabestand userChrome.css van de browser, niet via de extensie."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "userChrome.css inschakelen"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Open de pagina <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Zoek <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> en zet de waarde op <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Open de pagina <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Zoek <code>Profile Folder</code> / <code>Profielmap</code> en open die map."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Maak in de profielmap een map met de naam <code>chrome</code> als die nog niet bestaat."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Maak in de map <code>chrome</code> een bestand met de naam <code>userChrome.css</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Plak het CSS-voorbeeld hieronder."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Herstart Firefox of LibreWolf volledig."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typische macOS-paden"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typische paden naar userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "De veiligste manier blijft om de echte profielmap via about:support te openen, omdat profielnamen per installatie verschillen."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS-voorbeeld"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Het favicon-effect wordt alleen op de favicon-afbeelding toegepast. Het past geen filtereffecten toe op het hele tabblad."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-voorbeeld voor ontladen tabbladen"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Effecten uitschakelen die je niet nodig hebt"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Alle CSS-blokken zijn onafhankelijk. Je hoeft ze niet allemaal te gebruiken."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Om een blok uit te schakelen, zet je <code>/*</code> ervoor en <code>*/</code> erachter. Om het weer in te schakelen, verwijder je deze twee commentaarmarkeringen."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Schakel niet tegelijk het normale grijswaarden-faviconblok en het optionele grijswaarden + inverteren-faviconblok in. Kies één faviconstijl."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Prestaties"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Dit effect zou weinig kosten omdat het filter beperkt is tot de kleine favicon-afbeelding."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "De volgorde met lagere kosten is: tekst stylen, de optionele maanmarkering naast de favicon toevoegen en grijswaarden alleen op de favicon toepassen. Volledig inverteren kun je beter optioneel houden."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Vermijd blur, animaties, grote schaduwen en filters op het hele tabblad. Die zijn zwaarder en hier niet nodig."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Als je honderden tabbladen openhoudt en de lichtste setup wilt, laat dan alleen de tekststijl- en faviconstijlblokken staan."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Belangrijke beperking"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css is een aanpassing van het browserprofiel, geen onderdeel van HiberTab. Updates van Firefox of LibreWolf kunnen interne tabbladselectoren wijzigen, waardoor de CSS later mogelijk moet worden aangepast."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Laadsnelheid van tabbladen"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Snel"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Langzaam"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab kan na een korte vertraging automatisch ontladen tabbladen laden in het venster met focus. De instelling voor tabbladlaadsnelheid geldt zowel voor automatisch laden in het gefocuste venster als voor de handmatige laadopdracht: de snelle modus verstuurt snel herlaadopdrachten in batches, terwijl de langzame modus tabbladen voorzichtiger start en kan worden geannuleerd voordat de resterende tabbladen worden gestart."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab kan vastgemaakte tabbladen, tabbladen met audio, tabbladen in het actieve venster, recent gebruikte tabbladen, handmatig beschermde tabbladen en privétabbladen beschermen wanneer toegang tot privévensters is toegestaan. Door de browser beschermde tabbladen worden altijd gerespecteerd in automatische en zachte modi."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Handmatige bediening kan tabbladen ontladen of laden in het huidige venster, andere vensters of alle vensters. Audiocommando’s kunnen hoorbare tabbladen ontladen, hoorbare tabbladen dempen of gedempte tabbladen in het huidige venster weer inschakelen. Sneltoetsen kunnen opdrachten uitvoeren en geselecteerde instellingen schakelen zonder de popup te openen."
+  },
+  "infoInterfaceParagraph": {
+    "message": "De popup heeft de tabbladen Opdrachten en Instellingen voor snelle acties en veelgebruikte opties. De volledige instellingenpagina bevat de tabbladen Instellingen, Sneltoetsen, Opstartladen, Weergave van ontladen tabbladen en Informatie. De HiberTab-vermelding in het contextmenu van browsertabbladen kan worden getoond of verborgen, en de pagina voor de weergave van ontladen tabbladen legt uit hoe je ze met userChrome.css kunt vormgeven."
+  }
+}

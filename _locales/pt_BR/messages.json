@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "O que ativar em about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Abra <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Procure <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> e defina o valor como <code>true</code> se quiser que abas fixadas também sejam restauradas sob demanda."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Procure <code>browser.sessionstore.restore_on_demand</code> e defina o valor como <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Não foi possível Silenciar abas com áudio: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Silenciar abas com áudio: $changed$, falhas: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Silenciar abas com áudio: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Liberação automática da memória por tempo"
+  },
+  "autoDiscardSection": {
+    "message": "Liberação automática da memória"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Carregar abas na janela em foco"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Tempo de inatividade do navegador antes de descarregar"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frequência de verificação de abas"
+  },
+  "checkTabsSection": {
+    "message": "Verificação de abas"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Cancelar Carregamento de abas nesta janela"
+  },
+  "contextClearAllProtections": {
+    "message": "Remover a proteção contra liberação da memória de todas as abas"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Liberar da memória todas as abas inativas"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Liberar da memória todas as abas inativas desprotegidas"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Descarregar abas inativas nesta janela"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Liberar da memória abas inativas em outras janelas"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarregar abas inativas desprotegidas nesta janela"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Descarregar abas com áudio nesta janela"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Descarregar abas inativas desprotegidas em outras janelas"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Carregar todas as abas nesta janela"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Silenciar abas com áudio nesta janela"
+  },
+  "contextSettingTurnOff": {
+    "message": "Desativar"
+  },
+  "contextSettingTurnOn": {
+    "message": "Ativar"
+  },
+  "contextSettings": {
+    "message": "Configurações…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Alternar proteção desta aba"
+  },
+  "currentTabProtection": {
+    "message": "Não liberar esta aba da memória"
+  },
+  "currentTabUnprotection": {
+    "message": "Permitir liberar esta aba da memória"
+  },
+  "discardAfterMinutes": {
+    "message": "Tempo para manter uma aba na memória"
+  },
+  "discardProtectionSection": {
+    "message": "Proteção contra descarregamento de abas"
+  },
+  "discardedCount": {
+    "message": "Liberadas da memória: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Concluído"
+  },
+  "errorDetails": {
+    "message": "Erro. Os detalhes estão no console da extensão."
+  },
+  "extensionDescription": {
+    "message": "Hibernação avançada de abas para Firefox com um design que prioriza a privacidade."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Informações gerais"
+  },
+  "generalInfoParagraph1": {
+    "message": "Hibernação avançada de abas para Firefox com um design que prioriza a privacidade."
+  },
+  "generalInfoParagraph2": {
+    "message": "A extensão usa o mecanismo integrado do navegador para liberar abas da memória: a aba não é fechada, permanece na barra de abas e é carregada novamente quando você volta a ela."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "A liberação automática da memória por tempo libera da memória abas que ficaram inativas por mais tempo do que o período selecionado."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "A liberação real da memória ocorre na próxima verificação automática de abas."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "A proteção de uma aba impede a liberação automática e manual dessa aba da memória durante a sessão atual do navegador."
+  },
+  "howItWorksHeading": {
+    "message": "Modos principais"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "O limite de abas na memória conta as abas atualmente carregadas e libera da memória abas inativas antigas se o número de abas carregadas exceder o limite selecionado."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "A frequência de verificação de abas afeta tanto a liberação automática da memória por tempo quanto o limite de abas carregadas."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Um intervalo mais curto faz a extensão reagir mais rápido; um intervalo mais longo executa verificações em segundo plano com menos frequência."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Se o navegador permitir que a extensão seja executada em janelas privadas, a configuração “Não liberar da memória abas privadas” aparecerá."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Se o acesso a janelas privadas não for permitido, a extensão não poderá ver nem gerenciar abas privadas e ocultará essa configuração da interface."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Abas ativas e protegidas contam para o limite, mas não são liberadas da memória."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "As regras de proteção têm prioridade sobre o limite de abas carregadas. Se o número de abas carregadas protegidas for maior que o limite selecionado, mais abas podem permanecer carregadas do que o valor do limite."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Essa proteção é preservada quando os modos da extensão são ativados ou desativados, mas é redefinida quando o navegador é reiniciado."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "O descarregamento por janela e foco pode descarregar abas inativas de janelas minimizadas e depois que o navegador ficar sem foco pelo tempo de inatividade selecionado."
+  },
+  "infoMessagePrefix": {
+    "message": "Informação:"
+  },
+  "infoTab": {
+    "message": "Informações"
+  },
+  "interfaceSection": {
+    "message": "Interface do usuário"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "A extensão não pode liberar da memória a aba ativa de uma janela. Se houver várias janelas abertas, cada janela terá sua própria aba ativa, e ela poderá permanecer carregada."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Se uma aba estiver marcada pelo navegador ou por outra extensão como protegida contra liberação automática da memória, o HiberTab sempre a ignora nos modos automático e suave."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Não há uma configuração separada para isso: esse sinal técnico é tratado como proteção da aba. O comando manual rigoroso continua sendo uma ação forçada explícita do usuário."
+  },
+  "limitationsHeading": {
+    "message": "Limitações"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "A extensão não lê o conteúdo da página nem inspeciona campos de formulário: se o navegador se recusar a liberar uma aba da memória, a extensão lembra apenas o identificador técnico da aba e não tenta novamente até você voltar a essa aba, fechá-la ou reiniciar o navegador."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "A extensão não limita memória em megabytes. Em vez disso, ela funciona por regras compreensíveis: tempo para manter uma aba na memória e limite de abas carregadas."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "A extensão não mostra uma lista de abas protegidas com endereços ou títulos porque não lê URLs nem títulos de abas."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Em vez disso, a extensão mostra o número de abas protegidas e oferece comandos para proteger uma aba ou remover a proteção de todas as abas."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Algumas abas podem se recusar a ser liberadas da memória se o navegador considerar que não é seguro liberá-las, por exemplo por beforeunload, dados não salvos ou comportamento especial da página."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Isso também se aplica a janelas minimizadas ou sem foco: o HiberTab pode descarregar abas inativas nelas, mas o navegador não permite descarregar a aba ativa dessa janela."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Carregamento de abas cancelado — iniciadas: $started$, falhas: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Carregamento de abas cancelado — iniciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Não foi possível Carregamento de abas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Carregamento de abas — iniciadas: $started$, falhas: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Carregamento de abas — iniciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Se o comando for executado a partir do menu de contexto de uma aba, a aba que abriu o menu também permanece carregada."
+  },
+  "manualDiscardHeading": {
+    "message": "Controles manuais"
+  },
+  "manualHardParagraph": {
+    "message": "O comando “Liberar da memória todas as abas inativas” é um comando manual forte: ele pode liberar da memória abas fixadas, abas com áudio e abas marcadas pelo navegador como protegidas contra liberação automática da memória, se o navegador permitir."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Ainda assim, ele não toca em abas ativas, abas já liberadas da memória, abas privadas quando a liberação privada está desativada, abas protegidas manualmente ou abas que o navegador já recusou liberar da memória."
+  },
+  "manualSoftParagraph": {
+    "message": "O comando “Liberar da memória todas as abas inativas desprotegidas” é um comando manual suave: ele também respeita as configurações de “Proteção contra liberação da memória” e sempre ignora abas marcadas pelo navegador ou por outra extensão como protegidas contra liberação automática da memória."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limite de abas carregadas"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limite de abas na memória"
+  },
+  "noAudibleTabsFound": {
+    "message": "Nenhuma aba com áudio encontrada"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Nenhum carregamento de abas nesta janela"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Nenhuma aba descarregada encontrada"
+  },
+  "offShort": {
+    "message": "Desativado"
+  },
+  "openFullSettings": {
+    "message": "Abrir configurações completas"
+  },
+  "openOptions": {
+    "message": "Configurações"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — configurações"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — configurações",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Não foi possível salvar as configurações. Os detalhes estão no console da extensão."
+  },
+  "optionsSubtitle": {
+    "message": "Hibernação avançada de abas para Firefox com um design que prioriza a privacidade."
+  },
+  "popupCommandsTab": {
+    "message": "Comandos"
+  },
+  "popupStatusLoading": {
+    "message": "Carregando estado…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Descarregar todas as abas"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Descarregar todas as abas desprotegidas"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Descarregar abas nesta janela"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Descarregar abas em outras janelas"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarregar todas as abas desprotegidas nesta janela"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Descarregar abas com áudio nesta janela"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Descarregar todas as abas desprotegidas em outras janelas"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Seções do popup"
+  },
+  "privacyHeading": {
+    "message": "Privacidade"
+  },
+  "privacyNoAllSites": {
+    "message": "Sem permissão para acessar todos os sites."
+  },
+  "privacyNoContent": {
+    "message": "Sem acesso ao conteúdo das páginas ou aos dados dos sites."
+  },
+  "privacyNoContentScripts": {
+    "message": "Sem scripts de conteúdo e sem código injetado nas páginas."
+  },
+  "privacyNoHistory": {
+    "message": "Sem acesso ao histórico do navegador."
+  },
+  "privacyNoUrls": {
+    "message": "Sem acesso a URLs, títulos de abas ou ícones de sites."
+  },
+  "privacyParagraph1": {
+    "message": "A extensão usa apenas as permissões mínimas para temporizadores, menus de contexto e armazenamento de configurações."
+  },
+  "privacyParagraph2": {
+    "message": "Ela trabalha com o estado técnico das abas e armazena apenas configurações, identificadores temporários de abas e carimbos de data/hora necessários para liberar abas da memória e protegê-las."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Não descarregar abas usadas recentemente"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Número de abas recentes a manter carregadas"
+  },
+  "protectionCleared": {
+    "message": "Proteção removida"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Configurações recomendadas de about:config"
+  },
+  "resetDefaults": {
+    "message": "Restaurar padrões"
+  },
+  "settingsTab": {
+    "message": "Configurações"
+  },
+  "showInContextMenu": {
+    "message": "Mostrar no menu de contexto da aba"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Não liberar da memória as abas da janela ativa"
+  },
+  "skipAudibleTabs": {
+    "message": "Não liberar da memória abas com áudio"
+  },
+  "skipPinnedTabs": {
+    "message": "Não liberar da memória abas fixadas"
+  },
+  "skipPrivateTabs": {
+    "message": "Não liberar da memória abas privadas"
+  },
+  "startupHeading": {
+    "message": "Desativar o carregamento de abas inativas ao iniciar o navegador"
+  },
+  "startupIntroParagraph1": {
+    "message": "Se o navegador restaura muitas janelas e abas ao iniciar, você pode desativar o carregamento de abas inativas na inicialização usando as próprias configurações do navegador."
+  },
+  "startupIntroParagraph2": {
+    "message": "Assim, as abas inativas em segundo plano permanecem na barra de abas, mas não carregam seu conteúdo até que você as selecione."
+  },
+  "startupLoadingTab": {
+    "message": "Carga inicial"
+  },
+  "startupRulesHeading": {
+    "message": "Como isso funciona com as regras da extensão"
+  },
+  "startupRulesParagraph1": {
+    "message": "As configurações de “Proteção contra liberação da memória” continuam funcionando para a liberação automática e a liberação manual suave depois que o navegador inicia."
+  },
+  "startupRulesParagraph2": {
+    "message": "Elas não substituem a restauração de abas sob demanda; elas a complementam durante o uso normal do navegador."
+  },
+  "startupRulesParagraph3": {
+    "message": "Se o navegador ainda começar a carregar abas inativas na inicialização, verifique essas duas preferências em <code>about:config</code> e as configurações do navegador para restaurar a sessão anterior."
+  },
+  "statsDisabled": {
+    "message": "Liberação automática da memória: desativada, Limite: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Carregadas $loaded$, Liberadas da memória $unloaded$, Protegidas $protected$, Limite: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Verificação de abas"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "O carregamento de abas já está em execução"
+  },
+  "tabLoadingCanceled": {
+    "message": "Carregamento de abas cancelado"
+  },
+  "tabLoadingSection": {
+    "message": "Carregamento de abas"
+  },
+  "tabUnloadingSection": {
+    "message": "Descarregamento de abas inativas"
+  },
+  "tabs100Label": {
+    "message": "100 abas"
+  },
+  "tabs10Label": {
+    "message": "10 abas"
+  },
+  "tabs150Label": {
+    "message": "150 abas"
+  },
+  "tabs15Label": {
+    "message": "15 abas"
+  },
+  "tabs200Label": {
+    "message": "200 abas"
+  },
+  "tabs20Label": {
+    "message": "20 abas"
+  },
+  "tabs300Label": {
+    "message": "300 abas"
+  },
+  "tabs30Label": {
+    "message": "30 abas"
+  },
+  "tabs400Label": {
+    "message": "400 abas"
+  },
+  "tabs40Label": {
+    "message": "40 abas"
+  },
+  "tabs500Label": {
+    "message": "500 abas"
+  },
+  "tabs50Label": {
+    "message": "50 abas"
+  },
+  "tabs600Label": {
+    "message": "600 abas"
+  },
+  "tabs60Label": {
+    "message": "60 abas"
+  },
+  "tabs700Label": {
+    "message": "700 abas"
+  },
+  "tabs70Label": {
+    "message": "70 abas"
+  },
+  "tabs80Label": {
+    "message": "80 abas"
+  },
+  "tabs90Label": {
+    "message": "90 abas"
+  },
+  "tabsCount": {
+    "message": "$count$ abas",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Seções de configuração"
+  },
+  "time10Label": {
+    "message": "10 minutos"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minutos"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minuto"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minutos"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minutos"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minutos"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minutos"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minutos"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minutos"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Descarregar abas inativas em janelas minimizadas"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Descarregar abas inativas quando o navegador não está em foco"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Por que a extensão não pode mudar isso sozinha"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Essas preferências pertencem às configurações internas de restauração de sessão do navegador."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Uma WebExtension comum não pode alterar livremente valores de <code>about:config</code> nem intervir antes do início do mecanismo de restauração de sessão do navegador."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Por isso, o HiberTab não mostra um interruptor que não conseguiria alterar essa configuração."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "A proteção real antes do carregamento deve ser ativada manualmente nas configurações do navegador. Depois que o navegador inicia, a extensão continua gerenciando a liberação de abas da memória de acordo com suas próprias regras."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Descarregamento por janela e foco"
+  },
+  "windowTabsProtection": {
+    "message": "Não descarregar abas nesta janela"
+  },
+  "windowTabsUnprotection": {
+    "message": "Permitir descarregar abas nesta janela"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Ativar som de abas silenciadas nesta janela"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Não foi possível Ativar som de abas silenciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Ativar som de abas silenciadas: $changed$, falhas: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Ativar som de abas silenciadas: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Nenhuma aba silenciada encontrada nesta janela"
+  },
+  "hotkeysTab": {
+    "message": "Atalhos"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nome"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Atalho"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Não definido"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "As configurações de atalhos não estão disponíveis neste navegador."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Descarregar todas as abas"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Descarregar todas as abas desprotegidas"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Descarregar abas inativas na janela em foco"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarregar abas inativas desprotegidas na janela em foco"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Descarregar abas com áudio na janela em foco"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Descarregar abas inativas em outras janelas"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Descarregar abas inativas desprotegidas em outras janelas"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Carregar todas as abas na janela em foco"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Cancelar Carregamento de abas na janela em foco"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Silenciar abas com áudio na janela em foco"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Ativar som de abas silenciadas na janela em foco"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Alternar proteção contra descarregamento desta aba"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Alternar Proteção contra descarregamento de abas na janela em foco"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Limpar Proteção contra descarregamento de abas"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Abra HiberTab Configurações"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Ações"
+  },
+  "hotkeysChange": {
+    "message": "Alterar"
+  },
+  "hotkeysClear": {
+    "message": "Limpar"
+  },
+  "hotkeysCancel": {
+    "message": "Cancelar"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Pressione um novo atalho…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Atalho salvo."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Atalho limpo."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "A edição de atalhos não está disponível neste navegador."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Não foi possível salvar o atalho. Tente outro."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Pressione um atalho com Ctrl, Alt ou Command mais outra tecla."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Alteração de atalho cancelada."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Comandos"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Configurações"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Alternar Descarregar abas inativas em janelas minimizadas"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Alternar Carregar abas na janela em foco"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Alternar Não descarregar abas"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Alternar Não descarregar abas com áudio"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Alternar Não descarregar abas na janela ativa"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Alternar Não descarregar abas"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Alternar no menu de contexto da aba"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Comandos — Atalho"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Configurações — Atalho"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Abas descarregadas"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Por que o HiberTab não faz isso sozinho"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "O HiberTab descarrega abas usando o mecanismo de descarte integrado do navegador."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "O Firefox não oferece às WebExtensions uma API oficial segura para estilizar abas individuais na barra de abas do navegador."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Por isso, a aparência das abas descarregadas deve ser configurada pelo arquivo de tema personalizado userChrome.css do navegador, não pela extensão."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Como ativar o userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Abra <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Procure <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> e defina o valor como <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Abra <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Encontre <code>Profile Folder</code> / <code>Pasta do perfil</code> e abra essa pasta."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Crie uma pasta chamada <code>chrome</code> dentro da pasta do perfil, se ela ainda não existir."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Crie um arquivo chamado <code>userChrome.css</code> dentro da pasta <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Cole o exemplo de CSS abaixo."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Reinicie completamente o Firefox ou o LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Caminhos típicos no macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Caminhos típicos do userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "O mais seguro ainda é abrir a pasta real do perfil pelo about:support, porque os nomes de perfil são diferentes em cada instalação."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Exemplo de CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "O efeito no favicon é aplicado apenas à imagem do favicon. Ele não aplica filtros à aba inteira."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Exemplo de CSS para abas descarregadas"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Como desativar efeitos que você não precisa"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Todos os blocos CSS são independentes. Você não precisa usar todos eles."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Para desativar um bloco, coloque <code>/*</code> antes dele e <code>*/</code> depois dele. Para ativá-lo novamente, remova esses dois marcadores de comentário."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Não ative ao mesmo tempo o bloco normal de favicon em escala de cinza e o bloco opcional de favicon em escala de cinza + inversão. Escolha um estilo de favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Desempenho"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Esse efeito deve ser leve porque o filtro é limitado à pequena imagem do favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "A ordem de menor custo é: estilizar o texto, adicionar o marcador de lua opcional ao lado do favicon e aplicar escala de cinza apenas ao favicon. É melhor manter a inversão completa como opcional."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Evite blur, animações, sombras grandes e filtros na aba inteira. Eles são mais caros e não são necessários aqui."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Se você mantém centenas de abas abertas e quer a configuração mais leve, deixe apenas os blocos de estilo de texto e de favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Limitação importante"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css é uma personalização do perfil do navegador, não parte do HiberTab. Atualizações do Firefox ou do LibreWolf podem alterar seletores internos de abas, então o CSS pode precisar de ajustes depois."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Velocidade de carregamento das abas"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Rápida"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lenta"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "O HiberTab pode carregar automaticamente abas descarregadas na janela em foco após um pequeno atraso. A configuração de velocidade de carregamento de abas vale tanto para o carregamento automático da janela em foco quanto para o comando manual de carregar: o modo rápido envia comandos de recarregamento rapidamente em lotes, enquanto o modo lento inicia as abas com mais cuidado e pode ser cancelado antes que as abas restantes sejam iniciadas."
+  },
+  "infoProtectionParagraph": {
+    "message": "O HiberTab pode proteger abas fixadas, abas com áudio, abas na janela ativa, abas usadas recentemente, abas protegidas manualmente e abas privadas quando o acesso a janelas privadas é permitido. Abas protegidas pelo navegador sempre são respeitadas nos modos automático e suave."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Os controles manuais podem descarregar ou carregar abas na janela atual, em outras janelas ou em todas as janelas. Comandos de áudio podem descarregar abas audíveis, silenciar abas audíveis ou reativar o som de abas silenciadas na janela atual. Atalhos podem executar comandos e alternar configurações selecionadas sem abrir o popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "O popup tem as abas Comandos e Configurações para ações rápidas e opções usadas com frequência. A página completa de configurações contém as abas Configurações, Atalhos, Carregamento na inicialização, Visualização de abas descarregadas e Informações. A entrada do HiberTab no menu de contexto das abas do navegador pode ser mostrada ou ocultada, e a página de visualização de abas descarregadas explica como estilizar essas abas com userChrome.css."
+  }
+}

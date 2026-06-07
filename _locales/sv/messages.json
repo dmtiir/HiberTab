@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Vad som ska aktiveras i about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Öppna <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Hitta <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> och sätt värdet till <code>true</code> om du vill att fästa flikar också ska återställas på begäran."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Hitta <code>browser.sessionstore.restore_on_demand</code> och sätt värdet till <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Kunde inte Tysta flikar med ljud: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Tysta flikar med ljud: $changed$, misslyckades: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Tysta flikar med ljud: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatisk frigöring från minnet efter tid"
+  },
+  "autoDiscardSection": {
+    "message": "Automatisk frigöring från minnet"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Läs in flikar i det fokuserade fönstret"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Webbläsarens inaktivitetstid före urlastning"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frekvens för flikkontroller"
+  },
+  "checkTabsSection": {
+    "message": "Flikkontroller"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Avbryt Flikinläsning i det här fönstret"
+  },
+  "contextClearAllProtections": {
+    "message": "Rensa skydd mot frigöring från minnet från alla flikar"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Frigör alla inaktiva flikar från minnet"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Frigör alla inaktiva oskyddade flikar från minnet"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Lasta ur inaktiva flikar i det här fönstret"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Frigör inaktiva flikar i andra fönster från minnet"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Lasta ur inaktiva oskyddade flikar i det här fönstret"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Lasta ur flikar med ljud i det här fönstret"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Lasta ur inaktiva oskyddade flikar i andra fönster"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Läs in alla flikar i det här fönstret"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Tysta flikar med ljud i det här fönstret"
+  },
+  "contextSettingTurnOff": {
+    "message": "Stäng av"
+  },
+  "contextSettingTurnOn": {
+    "message": "Slå på"
+  },
+  "contextSettings": {
+    "message": "Inställningar…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Växla skydd för denna flik"
+  },
+  "currentTabProtection": {
+    "message": "Frigör inte den här fliken från minnet"
+  },
+  "currentTabUnprotection": {
+    "message": "Tillåt frigöring av den här fliken från minnet"
+  },
+  "discardAfterMinutes": {
+    "message": "Tid att behålla en flik i minnet"
+  },
+  "discardProtectionSection": {
+    "message": "Skydd mot urlastning av flikar"
+  },
+  "discardedCount": {
+    "message": "Frigjorda från minnet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Klart"
+  },
+  "errorDetails": {
+    "message": "Fel. Information finns i tilläggets konsol."
+  },
+  "extensionDescription": {
+    "message": "Avancerad flikhibernation för Firefox med en integritetsfokuserad design."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Allmän information"
+  },
+  "generalInfoParagraph1": {
+    "message": "Avancerad flikhibernation för Firefox med en integritetsfokuserad design."
+  },
+  "generalInfoParagraph2": {
+    "message": "Tillägget använder webbläsarens inbyggda mekanism för att frigöra flikar från minnet: en flik stängs inte, den ligger kvar i flikraden och läses in igen när du återvänder till den."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Automatisk frigöring från minnet efter tid frigör flikar från minnet när de har varit inaktiva längre än den valda perioden."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Den faktiska frigöringen från minnet sker vid nästa automatiska flikkontroll."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Flikskydd förhindrar automatisk och manuell frigöring av den fliken från minnet under den aktuella webbläsarsessionen."
+  },
+  "howItWorksHeading": {
+    "message": "Huvudlägen"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Gränsen för flikar i minnet räknar de flikar som för närvarande är inlästa och frigör gamla inaktiva flikar från minnet om antalet inlästa flikar överskrider den valda gränsen."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Frekvensen för flikkontroller påverkar både automatisk frigöring från minnet efter tid och gränsen för inlästa flikar."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Ett kortare intervall gör att tillägget reagerar snabbare; ett längre intervall kör bakgrundskontroller mer sällan."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Om webbläsaren tillåter tillägget att köras i privata fönster visas inställningen ”Frigör inte privata flikar från minnet”."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Om åtkomst till privata fönster inte är tillåten kan tillägget inte se eller hantera privata flikar och döljer denna inställning från gränssnittet."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Aktiva och skyddade flikar räknas mot gränsen, men frigörs inte från minnet."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Skyddsregler har prioritet över gränsen för inlästa flikar. Om antalet skyddade inlästa flikar är högre än den valda gränsen kan fler flikar förbli inlästa än gränsvärdet."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Detta skydd behålls när tilläggets lägen aktiveras eller inaktiveras, men återställs när webbläsaren startas om."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Urlastning efter fönster och fokus kan lasta ur inaktiva flikar från minimerade fönster och efter att webbläsaren inte har varit fokuserad under den valda inaktivitetstiden."
+  },
+  "infoMessagePrefix": {
+    "message": "Information:"
+  },
+  "infoTab": {
+    "message": "Info"
+  },
+  "interfaceSection": {
+    "message": "Gränssnitt"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Tillägget kan inte frigöra den aktiva fliken i ett fönster från minnet. Om flera fönster är öppna har varje fönster sin egen aktiva flik, och den kan förbli inläst."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Om en flik är markerad av webbläsaren eller ett annat tillägg som skyddad mot automatisk frigöring från minnet, hoppar HiberTab alltid över den i automatiska och mjuka lägen."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Det finns ingen separat inställning för detta: denna tekniska markering behandlas som flikskydd. Det hårda manuella kommandot förblir en uttrycklig tvingad åtgärd av användaren."
+  },
+  "limitationsHeading": {
+    "message": "Begränsningar"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Tillägget läser inte sidinnehåll och granskar inte formulärfält: om webbläsaren vägrar frigöra en flik från minnet minns tillägget bara flikens tekniska identifierare och försöker inte igen förrän du återvänder till fliken, stänger den eller startar om webbläsaren."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Tillägget begränsar inte minne i megabyte. I stället arbetar det med begripliga regler: tid att behålla en flik i minnet och gräns för inlästa flikar."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Tillägget visar ingen lista över skyddade flikar med adresser eller titlar eftersom det inte läser URL:er eller fliktitlar."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "I stället visar tillägget antalet skyddade flikar och tillhandahåller kommandon för att skydda en flik eller rensa skyddet från alla flikar."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Vissa flikar kan vägra att frigöras från minnet om webbläsaren bedömer att det inte är säkert, till exempel på grund av beforeunload, osparade data eller särskilt sidbeteende."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Detta gäller även minimerade eller ofokuserade fönster: HiberTab kan lasta ur inaktiva flikar där, men webbläsaren tillåter inte att den aktiva fliken i det fönstret lastas ur."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Flikinläsning avbruten — startade: $started$, misslyckades: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Flikinläsning avbruten — startade: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Kunde inte Flikinläsning: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Flikinläsning — startade: $started$, misslyckades: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Flikinläsning — startade: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Om kommandot körs från en fliks snabbmeny förblir även fliken som öppnade menyn inläst."
+  },
+  "manualDiscardHeading": {
+    "message": "Manuella kontroller"
+  },
+  "manualHardParagraph": {
+    "message": "Kommandot ”Frigör alla inaktiva flikar från minnet” är ett hårt manuellt kommando: det kan frigöra fästa flikar, flikar med ljud och flikar som webbläsaren har markerat som skyddade mot automatisk frigöring från minnet, om webbläsaren tillåter det."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Det rör ändå inte aktiva flikar, flikar som redan frigjorts från minnet, privata flikar när privat frigöring är avstängd, manuellt skyddade flikar eller flikar som webbläsaren redan har vägrat frigöra från minnet."
+  },
+  "manualSoftParagraph": {
+    "message": "Kommandot ”Frigör alla inaktiva oskyddade flikar från minnet” är ett skonsamt manuellt kommando: det respekterar dessutom inställningarna för ”Skydd mot frigöring från minnet” och hoppar alltid över flikar som webbläsaren eller ett annat tillägg markerat som skyddade mot automatisk frigöring från minnet."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Gräns för inlästa flikar"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Gräns för flikar i minnet"
+  },
+  "noAudibleTabsFound": {
+    "message": "Inga flikar med ljud hittades"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Ingen flikinläsning i det här fönstret"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Inga urlastade flikar hittades"
+  },
+  "offShort": {
+    "message": "Av"
+  },
+  "openFullSettings": {
+    "message": "Öppna fullständiga inställningar"
+  },
+  "openOptions": {
+    "message": "Inställningar"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — inställningar"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — inställningar",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Kunde inte spara inställningar. Information finns i tilläggets konsol."
+  },
+  "optionsSubtitle": {
+    "message": "Avancerad flikhibernation för Firefox med en integritetsfokuserad design."
+  },
+  "popupCommandsTab": {
+    "message": "Kommandon"
+  },
+  "popupStatusLoading": {
+    "message": "Läser in status…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Lasta ur alla flikar"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Lasta ur alla oskyddade flikar"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Lasta ur flikar i det här fönstret"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Lasta ur flikar i andra fönster"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Lasta ur alla oskyddade flikar i det här fönstret"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Lasta ur flikar med ljud i det här fönstret"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Lasta ur alla oskyddade flikar i andra fönster"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Popup-avsnitt"
+  },
+  "privacyHeading": {
+    "message": "Integritet"
+  },
+  "privacyNoAllSites": {
+    "message": "Ingen behörighet att komma åt alla webbplatser."
+  },
+  "privacyNoContent": {
+    "message": "Ingen åtkomst till sidinnehåll eller webbplatsdata."
+  },
+  "privacyNoContentScripts": {
+    "message": "Inga content scripts och ingen kod som injiceras i sidor."
+  },
+  "privacyNoHistory": {
+    "message": "Ingen åtkomst till webbläsarhistorik."
+  },
+  "privacyNoUrls": {
+    "message": "Ingen åtkomst till URL:er, fliktitlar eller webbplatsikoner."
+  },
+  "privacyParagraph1": {
+    "message": "Tillägget använder endast minimala behörigheter för timers, snabbmenyer och lagring av inställningar."
+  },
+  "privacyParagraph2": {
+    "message": "Det arbetar med flikarnas tekniska tillstånd och lagrar endast inställningar, tillfälliga flikidentifierare och tidsstämplar som behövs för att frigöra flikar från minnet och skydda dem."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Ladda inte ur nyligen använda flikar"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Antal senaste flikar som hålls inlästa"
+  },
+  "protectionCleared": {
+    "message": "Skydd rensat"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Rekommenderade about:config-inställningar"
+  },
+  "resetDefaults": {
+    "message": "Återställ standardvärden"
+  },
+  "settingsTab": {
+    "message": "Inställningar"
+  },
+  "showInContextMenu": {
+    "message": "Visa i flikens snabbmeny"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Frigör inte flikar i det aktiva fönstret från minnet"
+  },
+  "skipAudibleTabs": {
+    "message": "Frigör inte flikar med ljud från minnet"
+  },
+  "skipPinnedTabs": {
+    "message": "Frigör inte fästa flikar från minnet"
+  },
+  "skipPrivateTabs": {
+    "message": "Frigör inte privata flikar från minnet"
+  },
+  "startupHeading": {
+    "message": "Inaktivera inläsning av inaktiva flikar när webbläsaren startar"
+  },
+  "startupIntroParagraph1": {
+    "message": "Om webbläsaren återställer många fönster och flikar vid start kan du inaktivera inläsning av inaktiva flikar vid start i webbläsarens egna inställningar."
+  },
+  "startupIntroParagraph2": {
+    "message": "Då ligger inaktiva bakgrundsflikar kvar i flikraden, men laddar inte sitt innehåll förrän du väljer dem."
+  },
+  "startupLoadingTab": {
+    "message": "Startladdning"
+  },
+  "startupRulesHeading": {
+    "message": "Hur detta fungerar med tilläggets regler"
+  },
+  "startupRulesParagraph1": {
+    "message": "Inställningarna för ”Skydd mot frigöring från minnet” fungerar fortfarande för automatisk och skonsam manuell frigöring från minnet efter att webbläsaren har startat."
+  },
+  "startupRulesParagraph2": {
+    "message": "De ersätter inte flikåterställning på begäran, utan kompletterar den vid normal användning av webbläsaren."
+  },
+  "startupRulesParagraph3": {
+    "message": "Om webbläsaren ändå börjar läsa in inaktiva flikar vid start, kontrollera dessa två <code>about:config</code>-inställningar och webbläsarens inställningar för återställning av föregående session."
+  },
+  "statsDisabled": {
+    "message": "Automatisk frigöring från minnet: av, Gräns: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Inlästa $loaded$, Frigjorda från minnet $unloaded$, Skyddade $protected$, Gräns: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Flikkontroll"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Flikinläsning körs redan"
+  },
+  "tabLoadingCanceled": {
+    "message": "Flikinläsning avbruten"
+  },
+  "tabLoadingSection": {
+    "message": "Flikinläsning"
+  },
+  "tabUnloadingSection": {
+    "message": "Urlastning av inaktiva flikar"
+  },
+  "tabs100Label": {
+    "message": "100 flikar"
+  },
+  "tabs10Label": {
+    "message": "10 flikar"
+  },
+  "tabs150Label": {
+    "message": "150 flikar"
+  },
+  "tabs15Label": {
+    "message": "15 flikar"
+  },
+  "tabs200Label": {
+    "message": "200 flikar"
+  },
+  "tabs20Label": {
+    "message": "20 flikar"
+  },
+  "tabs300Label": {
+    "message": "300 flikar"
+  },
+  "tabs30Label": {
+    "message": "30 flikar"
+  },
+  "tabs400Label": {
+    "message": "400 flikar"
+  },
+  "tabs40Label": {
+    "message": "40 flikar"
+  },
+  "tabs500Label": {
+    "message": "500 flikar"
+  },
+  "tabs50Label": {
+    "message": "50 flikar"
+  },
+  "tabs600Label": {
+    "message": "600 flikar"
+  },
+  "tabs60Label": {
+    "message": "60 flikar"
+  },
+  "tabs700Label": {
+    "message": "700 flikar"
+  },
+  "tabs70Label": {
+    "message": "70 flikar"
+  },
+  "tabs80Label": {
+    "message": "80 flikar"
+  },
+  "tabs90Label": {
+    "message": "90 flikar"
+  },
+  "tabsCount": {
+    "message": "$count$ flikar",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Inställningsavsnitt"
+  },
+  "time10Label": {
+    "message": "10 minuter"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minuter"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minut"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minuter"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minuter"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minuter"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minuter"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minuter"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minuter"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Lasta ur inaktiva flikar i minimerade fönster"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Lasta ur inaktiva flikar när webbläsaren inte är fokuserad"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Varför tillägget inte kan ändra detta själv"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Dessa inställningar hör till webbläsarens interna inställningar för sessionsåterställning."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Ett vanligt WebExtension-tillägg kan inte fritt ändra värden i <code>about:config</code> och kan inte ingripa innan webbläsarens mekanism för sessionsåterställning startar."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Därför visar HiberTab ingen växlare som ändå inte skulle kunna ändra denna inställning."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Det verkliga skyddet före inläsning måste aktiveras manuellt i webbläsarens inställningar. När webbläsaren har startat fortsätter tillägget att hantera frigöring av flikar från minnet enligt sina egna regler."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Urlastning efter fönster och fokus"
+  },
+  "windowTabsProtection": {
+    "message": "Lasta inte ur flikar i det här fönstret"
+  },
+  "windowTabsUnprotection": {
+    "message": "Tillåt urlastning av flikar i det här fönstret"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Slå på ljud för tystade flikar i det här fönstret"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Kunde inte Slå på ljud för tystade flikar: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Slå på ljud för tystade flikar: $changed$, misslyckades: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Slå på ljud för tystade flikar: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Inga tystade flikar hittades i det här fönstret"
+  },
+  "hotkeysTab": {
+    "message": "Snabbtangenter"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Namn"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Genväg"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Inte inställd"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Genvägsinställningar är inte tillgängliga i den här webbläsaren."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Lasta ur alla flikar"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Lasta ur alla oskyddade flikar"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Lasta ur inaktiva flikar i det fokuserade fönstret"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Lasta ur inaktiva oskyddade flikar i det fokuserade fönstret"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Lasta ur flikar med ljud i det fokuserade fönstret"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Lasta ur inaktiva flikar i andra fönster"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Lasta ur inaktiva oskyddade flikar i andra fönster"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Läs in alla flikar i det fokuserade fönstret"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Avbryt Flikinläsning i det fokuserade fönstret"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Tysta flikar med ljud i det fokuserade fönstret"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Slå på ljud för tystade flikar i det fokuserade fönstret"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Växla skydd mot minnesfrigöring för den här fliken"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Växla Skydd mot urlastning av flikar i det fokuserade fönstret"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Rensa Skydd mot urlastning av flikar"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Öppna HiberTab Inställningar"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Åtgärder"
+  },
+  "hotkeysChange": {
+    "message": "Ändra"
+  },
+  "hotkeysClear": {
+    "message": "Rensa"
+  },
+  "hotkeysCancel": {
+    "message": "Avbryt"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Tryck på en ny genväg…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Genväg sparad."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Genväg rensad."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Redigering av genvägar är inte tillgänglig i den här webbläsaren."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Kunde inte spara genvägen. Prova en annan."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Tryck på en genväg med Ctrl, Alt eller Command plus en annan tangent."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Genvägsändring avbruten."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Kommandon"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Inställningar"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Växla Lasta ur inaktiva flikar i minimerade fönster"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Växla Läs in flikar i det fokuserade fönstret"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Växla Lasta inte ur flikar"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Växla Lasta inte ur flikar med ljud"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Växla Lasta inte ur flikar i det aktiva fönstret"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Växla Lasta inte ur flikar"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Växla i flikens snabbmeny"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Kommandon — Genväg"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Inställningar — Genväg"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Urladdade flikar"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Varför HiberTab inte gör detta själv"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab laddar ur flikar via webbläsarens inbyggda discard-mekanism."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox ger inte WebExtensions något säkert officiellt API för att stilsätta enskilda flikar i webbläsarens flikrad."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Därför måste utseendet för urladdade flikar konfigureras via webbläsarens anpassade temafil userChrome.css, inte via tillägget."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Så aktiverar du userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Öppna <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Hitta <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> och sätt värdet till <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Öppna <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Hitta <code>Profile Folder</code> / <code>Profilmapp</code> och öppna den mappen."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Skapa en mapp som heter <code>chrome</code> i profilmappen om den inte redan finns."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Skapa en fil som heter <code>userChrome.css</code> i mappen <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Klistra in CSS-exemplet nedan."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Starta om Firefox eller LibreWolf helt."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typiska macOS-sökvägar"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typiska sökvägar till userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Det säkraste är fortfarande att öppna den faktiska profilmappen från about:support, eftersom profilnamn skiljer sig åt mellan installationer."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS-exempel"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Favicon-effekten tillämpas bara på favicon-bilden. Den lägger inte filtereffekter på hela fliken."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-exempel för urladdade flikar"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Så stänger du av effekter du inte behöver"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Alla CSS-block är oberoende. Du behöver inte använda dem alla."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "För att stänga av ett block, sätt <code>/*</code> före det och <code>*/</code> efter det. För att aktivera det igen tar du bort dessa två kommentarsmarkörer."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Aktivera inte det vanliga gråskale-faviconblocket och det valfria gråskala + invertering-faviconblocket samtidigt. Välj en favicon-stil."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Prestanda"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Den här effekten bör vara billig eftersom filtret är begränsat till den lilla favicon-bilden."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Den billigare ordningen är: stilsätt text, lägg till den valfria månemarkeringen bredvid faviconen och använd gråskala endast på faviconen. Full invertering bör helst vara valfri."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Undvik blur, animationer, stora skuggor och filter på hela fliken. De är dyrare och behövs inte här."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Om du håller hundratals flikar öppna och vill ha den lättaste inställningen, behåll bara blocken för textstil och favicon-stil."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Viktig begränsning"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css är en anpassning av webbläsarprofilen, inte en del av HiberTab. Uppdateringar av Firefox eller LibreWolf kan ändra interna flikselektorer, så CSS kan behöva justeras senare."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Flikarnas laddningshastighet"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Snabb"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Långsam"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab kan automatiskt läsa in urlastade flikar i det fokuserade fönstret efter en kort fördröjning. Inställningen för flikarnas inläsningshastighet gäller både automatisk inläsning i fokuserat fönster och det manuella inläsningskommandot: snabbt läge skickar snabbt omladdningskommandon i grupper, medan långsamt läge startar flikar mer försiktigt och kan avbrytas innan återstående flikar startas."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab kan skydda fästa flikar, flikar med ljud, flikar i det aktiva fönstret, nyligen använda flikar, manuellt skyddade flikar och privata flikar när åtkomst till privata fönster är tillåten. Flikar som skyddas av webbläsaren respekteras alltid i automatiska och mjuka lägen."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Manuella kontroller kan lasta ur eller läsa in flikar i det aktuella fönstret, andra fönster eller alla fönster. Ljudkommandon kan lasta ur hörbara flikar, stänga av ljudet på hörbara flikar eller slå på ljudet igen för tystade flikar i det aktuella fönstret. Kortkommandon kan köra kommandon och växla valda inställningar utan att öppna popupen."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popupen har flikarna Kommandon och Inställningar för snabba åtgärder och ofta använda alternativ. Den fullständiga inställningssidan innehåller flikarna Inställningar, Kortkommandon, Inläsning vid start, Vy för urlastade flikar och Information. HiberTab-posten i webbläsarens flikkontextmeny kan visas eller döljas, och sidan för vy av urlastade flikar förklarar hur de kan stylas med userChrome.css."
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "מה להפעיל ב־about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "פתח את <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "חפשו את <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> והגדירו את הערך ל־<code>true</code> אם ברצונכם שגם כרטיסיות מוצמדות ישוחזרו לפי דרישה."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "חפשו את <code>browser.sessionstore.restore_on_demand</code> והגדירו את הערך ל־<code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "לא ניתן השתק כרטיסיות עם שמע: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "השתק כרטיסיות עם שמע: $changed$, נכשלו: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "השתק כרטיסיות עם שמע: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "פריקה אוטומטית לפי זמן"
+  },
+  "autoDiscardSection": {
+    "message": "פריקה אוטומטית"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "טען כרטיסיות בחלון שבמוקד"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "זמן חוסר פעילות של הדפדפן לפני פריקה"
+  },
+  "checkPeriodMinutes": {
+    "message": "תדירות בדיקת כרטיסיות"
+  },
+  "checkTabsSection": {
+    "message": "בדיקת כרטיסיות"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "בטל טעינת כרטיסיות בחלון הזה"
+  },
+  "contextClearAllProtections": {
+    "message": "הסרת הגנה מפני פריקה מכל הכרטיסיות"
+  },
+  "contextDiscardAllInactive": {
+    "message": "פריקת כל הכרטיסיות הלא פעילות"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "פריקת כל הכרטיסיות הלא פעילות שאינן מוגנות"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "פרוק כרטיסיות לא פעילות בחלון הזה"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "פריקת כרטיסיות לא פעילות בחלונות אחרים"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "פרוק כרטיסיות לא פעילות ולא מוגנות בחלון הזה"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "פרוק כרטיסיות עם שמע בחלון הזה"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "פרוק כרטיסיות לא פעילות ולא מוגנות בחלונות אחרים"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "טען כל הכרטיסיות בחלון הזה"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "השתק כרטיסיות עם שמע בחלון הזה"
+  },
+  "contextSettingTurnOff": {
+    "message": "כבה"
+  },
+  "contextSettingTurnOn": {
+    "message": "הפעל"
+  },
+  "contextSettings": {
+    "message": "הגדרות…"
+  },
+  "contextToggleTabProtection": {
+    "message": "החלפת הגנת הכרטיסייה הזו"
+  },
+  "currentTabProtection": {
+    "message": "לא לפרוק את הכרטיסייה הזו"
+  },
+  "currentTabUnprotection": {
+    "message": "לאפשר לפרוק את הכרטיסייה הזו"
+  },
+  "discardAfterMinutes": {
+    "message": "משך שמירת כרטיסייה בזיכרון"
+  },
+  "discardProtectionSection": {
+    "message": "הגנה מפני פריקת כרטיסיות"
+  },
+  "discardedCount": {
+    "message": "נפרקו: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "בוצע"
+  },
+  "errorDetails": {
+    "message": "שגיאה. הפרטים נמצאים במסוף התוסף."
+  },
+  "extensionDescription": {
+    "message": "תרדמת כרטיסיות מתקדמת ל-Firefox עם עיצוב שמציב את הפרטיות בראש."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "מידע כללי"
+  },
+  "generalInfoParagraph1": {
+    "message": "תרדמת כרטיסיות מתקדמת ל-Firefox עם עיצוב שמציב את הפרטיות בראש."
+  },
+  "generalInfoParagraph2": {
+    "message": "התוסף משתמש במנגנון פריקת הכרטיסיות המובנה של הדפדפן: הכרטיסייה אינה נסגרת, נשארת בסרגל הכרטיסיות ונטענת מחדש כשחוזרים אליה."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "פריקה אוטומטית לפי זמן פורקת כרטיסיות שהיו לא פעילות זמן ארוך יותר ממשך השמירה שנבחר עבור כרטיסייה בזיכרון."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "הפריקה בפועל מתבצעת בבדיקת הכרטיסיות האוטומטית הבאה."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "הגנת כרטיסייה מונעת פריקה אוטומטית וידנית של אותה כרטיסייה במהלך הפעלת הדפדפן הנוכחית."
+  },
+  "howItWorksHeading": {
+    "message": "מצבים עיקריים"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "מגבלת הכרטיסיות בזיכרון סופרת את הכרטיסיות הטעונות כעת ופורקת כרטיסיות לא פעילות ישנות אם מספר הכרטיסיות הטעונות חורג מהמגבלה שנבחרה."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "תדירות בדיקת הכרטיסיות משפיעה גם על פריקה אוטומטית לפי זמן וגם על מגבלת הכרטיסיות הטעונות."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "מרווח קצר יותר גורם לתוסף להגיב מהר יותר; מרווח ארוך יותר מריץ בדיקות רקע לעיתים רחוקות יותר."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "אם הדפדפן מאפשר לתוסף לפעול בחלונות פרטיים, ההגדרה „לא לפרוק כרטיסיות פרטיות” תופיע."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "אם הגישה לחלונות פרטיים אינה מותרת, התוסף אינו יכול לראות או לנהל כרטיסיות פרטיות ומסתיר את ההגדרה הזו מהממשק."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "כרטיסיות פעילות ומוגנות נספרות במסגרת המגבלה, אך אינן נפרקות."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "כללי ההגנה מקבלים עדיפות על מגבלת הכרטיסיות הטעונות. אם מספר הכרטיסיות הטעונות המוגנות גבוה מהמגבלה שנבחרה, ייתכן שיותר כרטיסיות יישארו טעונות מערך המגבלה."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "ההגנה הזו נשמרת כשמצבי התוסף מופעלים או מושבתים, אך מתאפסת בעת הפעלה מחדש של הדפדפן."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "פריקה לפי חלון ומוקד יכולה לפרוק כרטיסיות לא פעילות מחלונות ממוזערים ולאחר שהדפדפן לא היה במוקד במשך הזמן שנבחר."
+  },
+  "infoMessagePrefix": {
+    "message": "מידע:"
+  },
+  "infoTab": {
+    "message": "מידע"
+  },
+  "interfaceSection": {
+    "message": "ממשק"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "התוסף אינו יכול לפרוק את הכרטיסייה הפעילה בחלון. אם פתוחים כמה חלונות, לכל חלון יש כרטיסייה פעילה משלו, והיא עשויה להישאר טעונה."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "אם כרטיסייה סומנה על ידי הדפדפן או על ידי תוסף אחר כמוגנת מפריקה אוטומטית, HiberTab תמיד ידלג עליה במצבים אוטומטיים ורכים."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "אין לכך הגדרה נפרדת: סימון טכני זה מטופל כהגנת כרטיסייה. הפקודה הידנית הקשיחה נשארת פעולה כפויה ומפורשת של המשתמש."
+  },
+  "limitationsHeading": {
+    "message": "מגבלות"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "התוסף אינו קורא תוכן דפים ואינו בודק שדות טופס: אם הדפדפן מסרב לפרוק כרטיסייה, התוסף זוכר רק את המזהה הטכני של הכרטיסייה ואינו מנסה שוב עד שחוזרים אליה, סוגרים אותה או מפעילים מחדש את הדפדפן."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "התוסף אינו מגביל זיכרון במגה־בייט. במקום זאת הוא עובד באמצעות כללים מובנים: משך שמירת כרטיסייה בזיכרון ומגבלת כרטיסיות טעונות."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "התוסף אינו מציג רשימת כרטיסיות מוגנות עם כתובות או כותרות, מפני שהוא אינו קורא כתובות URL או כותרות כרטיסיות."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "במקום זאת, היא מציגה את מספר הכרטיסיות המוגנות ומספקת פקודות להגנה על כרטיסייה או לניקוי ההגנה מכל הכרטיסיות."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "כרטיסיות מסוימות עשויות לסרב להיפרק אם הדפדפן סבור שלא בטוח לפרוק אותן, למשל בגלל beforeunload, נתונים שלא נשמרו או התנהגות מיוחדת של הדף."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "זה חל גם על חלונות ממוזערים או ללא מוקד: HiberTab יכול לפרוק בהם כרטיסיות לא פעילות, אך הדפדפן אינו מאפשר לפרוק את הכרטיסייה הפעילה של אותו חלון."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "טעינת הכרטיסיות בוטלה — התחילו: $started$, נכשלו: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "טעינת הכרטיסיות בוטלה — התחילו: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "לא ניתן טעינת כרטיסיות: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "טעינת כרטיסיות — התחילו: $started$, נכשלו: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "טעינת כרטיסיות — התחילו: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "אם הפקודה מופעלת מתפריט ההקשר של כרטיסייה, גם הכרטיסייה שממנה נפתח התפריט נשארת טעונה."
+  },
+  "manualDiscardHeading": {
+    "message": "פקדים ידניים"
+  },
+  "manualHardParagraph": {
+    "message": "הפקודה „פריקת כל הכרטיסיות הלא פעילות” היא פקודת פריקה ידנית קשיחה: היא יכולה לפרוק כרטיסיות מוצמדות, כרטיסיות עם שמע וכרטיסיות שהדפדפן סימן כמוגנות מפריקה אוטומטית, אם הדפדפן מאפשר זאת."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "עם זאת, היא אינה נוגעת בכרטיסיות פעילות, בכרטיסיות שכבר נפרקו, בכרטיסיות פרטיות כאשר פריקה פרטית מושבתת, בכרטיסיות שהוגנו ידנית או בכרטיסיות שהדפדפן כבר סירב לפרוק."
+  },
+  "manualSoftParagraph": {
+    "message": "הפקודה „פריקת כל הכרטיסיות הלא פעילות שאינן מוגנות” היא פקודת פריקה ידנית רכה: היא גם מכבדת את הגדרות „הגנה מפני פריקה” ותמיד מדלגת על כרטיסיות שהדפדפן או תוסף אחר סימנו כמוגנות מפריקה אוטומטית."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "מגבלת כרטיסיות טעונות"
+  },
+  "memoryTabsLimitSection": {
+    "message": "מגבלת כרטיסיות בזיכרון"
+  },
+  "noAudibleTabsFound": {
+    "message": "לא נמצאו כרטיסיות עם שמע"
+  },
+  "noTabLoadingInWindow": {
+    "message": "אין טעינת כרטיסיות בחלון הזה"
+  },
+  "noUnloadedTabsFound": {
+    "message": "לא נמצאו כרטיסיות פרוקות"
+  },
+  "offShort": {
+    "message": "כבוי"
+  },
+  "openFullSettings": {
+    "message": "פתח הגדרות מלאות"
+  },
+  "openOptions": {
+    "message": "הגדרות"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — הגדרות"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — הגדרות",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "לא ניתן לשמור את ההגדרות. הפרטים נמצאים במסוף התוסף."
+  },
+  "optionsSubtitle": {
+    "message": "תרדמת כרטיסיות מתקדמת ל-Firefox עם עיצוב שמציב את הפרטיות בראש."
+  },
+  "popupCommandsTab": {
+    "message": "פקודות"
+  },
+  "popupStatusLoading": {
+    "message": "טוען מצב…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "פרוק כל הכרטיסיות"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "פרוק כל הכרטיסיות הלא מוגנות"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "פרוק כרטיסיות בחלון הזה"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "פרוק כרטיסיות בחלונות אחרים"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "פרוק כל הכרטיסיות הלא מוגנות בחלון הזה"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "פרוק כרטיסיות עם שמע בחלון הזה"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "פרוק כל הכרטיסיות הלא מוגנות בחלונות אחרים"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "מקטעי החלונית"
+  },
+  "privacyHeading": {
+    "message": "פרטיות"
+  },
+  "privacyNoAllSites": {
+    "message": "אין הרשאה לגשת לכל האתרים."
+  },
+  "privacyNoContent": {
+    "message": "אין גישה לתוכן דפים או לנתוני אתרים."
+  },
+  "privacyNoContentScripts": {
+    "message": "אין content scripts ואין קוד שמוזרק לדפים."
+  },
+  "privacyNoHistory": {
+    "message": "אין גישה להיסטוריית הדפדפן."
+  },
+  "privacyNoUrls": {
+    "message": "אין גישה לכתובות URL, לכותרות כרטיסיות או לסמלי אתרים."
+  },
+  "privacyParagraph1": {
+    "message": "התוסף משתמש רק בהרשאות המינימליות הנדרשות לטיימרים, לתפריטי הקשר ולאחסון הגדרות."
+  },
+  "privacyParagraph2": {
+    "message": "הוא עובד עם המצב הטכני של הכרטיסיות ושומר רק הגדרות, מזהי כרטיסיות זמניים וחותמות זמן הנחוצים לפריקה ולהגנה על כרטיסיות."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "אל תפרוק כרטיסיות שהיו בשימוש לאחרונה"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "מספר הכרטיסיות האחרונות שיש להשאיר טעונות"
+  },
+  "protectionCleared": {
+    "message": "ההגנה הוסרה"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "הגדרות about:config מומלצות"
+  },
+  "resetDefaults": {
+    "message": "איפוס לברירות המחדל"
+  },
+  "settingsTab": {
+    "message": "הגדרות"
+  },
+  "showInContextMenu": {
+    "message": "הצגה בתפריט ההקשר של הכרטיסייה"
+  },
+  "skipActiveWindowTabs": {
+    "message": "אל תשחרר מהזיכרון כרטיסיות בחלון הפעיל"
+  },
+  "skipAudibleTabs": {
+    "message": "לא לפרוק כרטיסיות עם שמע"
+  },
+  "skipPinnedTabs": {
+    "message": "לא לפרוק כרטיסיות מוצמדות"
+  },
+  "skipPrivateTabs": {
+    "message": "לא לפרוק כרטיסיות פרטיות"
+  },
+  "startupHeading": {
+    "message": "השבתת טעינת כרטיסיות לא פעילות בעת הפעלת הדפדפן"
+  },
+  "startupIntroParagraph1": {
+    "message": "אם הדפדפן משחזר חלונות וכרטיסיות רבים בעת ההפעלה, ניתן להשבית את טעינת הכרטיסיות הלא פעילות בעת ההפעלה באמצעות הגדרות הדפדפן עצמו."
+  },
+  "startupIntroParagraph2": {
+    "message": "במצב כזה כרטיסיות רקע לא פעילות נשארות בסרגל הכרטיסיות, אך אינן טוענות את התוכן שלהן עד שבוחרים בהן."
+  },
+  "startupLoadingTab": {
+    "message": "טעינת הפעלה"
+  },
+  "startupRulesHeading": {
+    "message": "כיצד זה עובד עם כללי התוסף"
+  },
+  "startupRulesParagraph1": {
+    "message": "הגדרות „הגנה מפני פריקה” ממשיכות לפעול עבור פריקה אוטומטית ופריקה ידנית רכה לאחר הפעלת הדפדפן."
+  },
+  "startupRulesParagraph2": {
+    "message": "הן אינן מחליפות שחזור כרטיסיות לפי דרישה; הן משלימות אותו במהלך שימוש רגיל בדפדפן."
+  },
+  "startupRulesParagraph3": {
+    "message": "אם הדפדפן עדיין מתחיל לטעון כרטיסיות לא פעילות בעת ההפעלה, בדקו את שתי ההעדפות האלה ב־<code>about:config</code> ואת הגדרות הדפדפן לשחזור ההפעלה הקודמת."
+  },
+  "statsDisabled": {
+    "message": "פריקה אוטומטית: כבוי, מגבלה: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "טעונות $loaded$, נפרקו $unloaded$, מוגנות $protected$, מגבלה: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "בדיקת כרטיסיות"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "טעינת הכרטיסיות כבר פועלת"
+  },
+  "tabLoadingCanceled": {
+    "message": "טעינת הכרטיסיות בוטלה"
+  },
+  "tabLoadingSection": {
+    "message": "טעינת כרטיסיות"
+  },
+  "tabUnloadingSection": {
+    "message": "פריקת כרטיסיות לא פעילות"
+  },
+  "tabs100Label": {
+    "message": "100 כרטיסיות"
+  },
+  "tabs10Label": {
+    "message": "10 כרטיסיות"
+  },
+  "tabs150Label": {
+    "message": "150 כרטיסיות"
+  },
+  "tabs15Label": {
+    "message": "15 כרטיסיות"
+  },
+  "tabs200Label": {
+    "message": "200 כרטיסיות"
+  },
+  "tabs20Label": {
+    "message": "20 כרטיסיות"
+  },
+  "tabs300Label": {
+    "message": "300 כרטיסיות"
+  },
+  "tabs30Label": {
+    "message": "30 כרטיסיות"
+  },
+  "tabs400Label": {
+    "message": "400 כרטיסיות"
+  },
+  "tabs40Label": {
+    "message": "40 כרטיסיות"
+  },
+  "tabs500Label": {
+    "message": "500 כרטיסיות"
+  },
+  "tabs50Label": {
+    "message": "50 כרטיסיות"
+  },
+  "tabs600Label": {
+    "message": "600 כרטיסיות"
+  },
+  "tabs60Label": {
+    "message": "60 כרטיסיות"
+  },
+  "tabs700Label": {
+    "message": "700 כרטיסיות"
+  },
+  "tabs70Label": {
+    "message": "70 כרטיסיות"
+  },
+  "tabs80Label": {
+    "message": "80 כרטיסיות"
+  },
+  "tabs90Label": {
+    "message": "90 כרטיסיות"
+  },
+  "tabsCount": {
+    "message": "$count$ כרטיסיות",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "מקטעי הגדרות"
+  },
+  "time10Label": {
+    "message": "10 דקות"
+  },
+  "time10Menu": {
+    "message": "10 דק׳"
+  },
+  "time15Label": {
+    "message": "15 דקות"
+  },
+  "time15Menu": {
+    "message": "15 דק׳"
+  },
+  "time1Label": {
+    "message": "1 דקה"
+  },
+  "time1Menu": {
+    "message": "1 דק׳"
+  },
+  "time20Label": {
+    "message": "20 דקות"
+  },
+  "time20Menu": {
+    "message": "20 דק׳"
+  },
+  "time2Label": {
+    "message": "2 דקות"
+  },
+  "time2Menu": {
+    "message": "2 דק׳"
+  },
+  "time30Label": {
+    "message": "30 דקות"
+  },
+  "time30Menu": {
+    "message": "30 דק׳"
+  },
+  "time5Label": {
+    "message": "5 דקות"
+  },
+  "time5Menu": {
+    "message": "5 דק׳"
+  },
+  "time60Label": {
+    "message": "60 דקות"
+  },
+  "time60Menu": {
+    "message": "60 דק׳"
+  },
+  "timeHalfLabel": {
+    "message": "0.5 דקות"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 דק׳"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "פרוק כרטיסיות לא פעילות בחלונות ממוזערים"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "פרוק כרטיסיות לא פעילות כאשר הדפדפן אינו במוקד"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "מדוע התוסף אינו יכול לשנות זאת בעצמו"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "העדפות אלה שייכות להגדרות הפנימיות של שחזור ההפעלה בדפדפן."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "WebExtension רגיל אינו יכול לשנות בחופשיות ערכי <code>about:config</code> ואינו יכול להתערב לפני שמנגנון שחזור ההפעלה של הדפדפן מתחיל לפעול."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "לכן HiberTab אינו מציג מתג שלא באמת יוכל לשנות את ההגדרה הזו."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "את ההגנה האמיתית לפני הטעינה יש להפעיל ידנית בהגדרות הדפדפן. לאחר שהדפדפן מתחיל לפעול, התוסף ימשיך לנהל את פריקת הכרטיסיות לפי הכללים שלו."
+  },
+  "windowFocusUnloadSection": {
+    "message": "פריקה לפי חלון ומוקד"
+  },
+  "windowTabsProtection": {
+    "message": "אל תפרוק כרטיסיות בחלון הזה"
+  },
+  "windowTabsUnprotection": {
+    "message": "אפשר פריקה של כרטיסיות בחלון הזה"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "בטל השתקה של כרטיסיות מושתקות בחלון הזה"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "לא ניתן בטל השתקה של כרטיסיות מושתקות: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "בטל השתקה של כרטיסיות מושתקות: $changed$, נכשלו: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "בטל השתקה של כרטיסיות מושתקות: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "לא נמצאו כרטיסיות מושתקות בחלון הזה"
+  },
+  "hotkeysTab": {
+    "message": "קיצורי מקשים"
+  },
+  "hotkeysCommandColumn": {
+    "message": "שם"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "קיצור"
+  },
+  "hotkeysNoShortcut": {
+    "message": "לא הוגדר"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "הגדרות קיצורים אינן זמינות בדפדפן זה."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "פרוק כל הכרטיסיות"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "פרוק כל הכרטיסיות הלא מוגנות"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "פרוק כרטיסיות לא פעילות בחלון שבמוקד"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "פרוק כרטיסיות לא פעילות ולא מוגנות בחלון שבמוקד"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "פרוק כרטיסיות עם שמע בחלון שבמוקד"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "פרוק כרטיסיות לא פעילות בחלונות אחרים"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "פרוק כרטיסיות לא פעילות ולא מוגנות בחלונות אחרים"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "טען כל הכרטיסיות בחלון שבמוקד"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "בטל טעינת כרטיסיות בחלון שבמוקד"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "השתק כרטיסיות עם שמע בחלון שבמוקד"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "בטל השתקה של כרטיסיות מושתקות בחלון שבמוקד"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "החלפת הגנת הפריקה עבור הכרטיסייה הזו"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "החלף הגנה מפני פריקת כרטיסיות בחלון שבמוקד"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "נקה הגנה מפני פריקת כרטיסיות"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "פתח את HiberTab הגדרות"
+  },
+  "hotkeysActionsColumn": {
+    "message": "פעולות"
+  },
+  "hotkeysChange": {
+    "message": "שנה"
+  },
+  "hotkeysClear": {
+    "message": "נקה"
+  },
+  "hotkeysCancel": {
+    "message": "בטל"
+  },
+  "hotkeysPressShortcut": {
+    "message": "לחץ על קיצור חדש…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "הקיצור נשמר."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "הקיצור נוקה."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "עריכת קיצורים אינה זמינה בדפדפן זה."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "לא ניתן לשמור את הקיצור. נסה קיצור אחר."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "לחץ על קיצור עם Ctrl, Alt או Command ועוד מקש נוסף."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "שינוי הקיצור בוטל."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "פקודות"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "הגדרות"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "החלף פרוק כרטיסיות לא פעילות בחלונות ממוזערים"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "החלף טען כרטיסיות בחלון שבמוקד"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "החלף אל תפרוק כרטיסיות"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "החלף אל תפרוק כרטיסיות עם שמע"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "החלף אל תפרוק כרטיסיות בחלון הפעיל"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "החלף אל תפרוק כרטיסיות"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "החלף בתפריט ההקשר של הכרטיסייה"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "פקודות — קיצור"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "הגדרות — קיצור"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "לשוניות שנפרקו"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "למה HiberTab לא עושה זאת בעצמו"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab פורק כרטיסיות באמצעות מנגנון ההשלכה המובנה של הדפדפן."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox לא מספק ל-WebExtensions API רשמי ובטוח לעיצוב כרטיסיות בודדות בסרגל הכרטיסיות של הדפדפן."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "לכן יש להגדיר את מראה הכרטיסיות שנפרקו דרך קובץ העיצוב המותאם userChrome.css של הדפדפן, ולא דרך ההרחבה."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "איך להפעיל userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "פתח את <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "מצא את <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> והגדר את הערך ל-<code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "פתח את <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "מצא את <code>Profile Folder</code> / <code>תיקיית פרופיל</code> ופתח את התיקייה הזו."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "צור תיקייה בשם <code>chrome</code> בתוך תיקיית הפרופיל אם היא לא קיימת."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "צור קובץ בשם <code>userChrome.css</code> בתוך תיקיית <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "הדבק את דוגמת ה-CSS שלמטה."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "הפעל מחדש לחלוטין את Firefox או LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "נתיבים טיפוסיים ב-macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "נתיבים טיפוסיים אל userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "הדרך הבטוחה ביותר היא עדיין לפתוח את תיקיית הפרופיל האמיתית מתוך about:support, כי שמות הפרופילים שונים בכל התקנה."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "דוגמת CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "אפקט ה-favicon מוחל רק על תמונת ה-favicon. הוא לא מחיל פילטרים על כל הכרטיסייה."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "דוגמת CSS לכרטיסיות שנפרקו"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "איך להשבית אפקטים שאינך צריך"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "כל בלוקי ה-CSS עצמאיים. אין חובה להשתמש בכולם."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "כדי להשבית בלוק, שים <code>/*</code> לפניו ו-<code>*/</code> אחריו. כדי להפעיל אותו מחדש, הסר את שני סימני ההערה האלה."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "אל תפעיל בו-זמנית את בלוק ה-favicon הרגיל בגווני אפור ואת בלוק ה-favicon האופציונלי בגווני אפור + היפוך. בחר סגנון favicon אחד."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "ביצועים"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "האפקט הזה אמור להיות קל, כי הפילטר מוגבל לתמונת ה-favicon הקטנה."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "הסדר הזול יותר הוא: לעצב את הטקסט, להוסיף את סימן הירח האופציונלי ליד ה-favicon, ולהחיל גווני אפור רק על ה-favicon. עדיף להשאיר היפוך מלא כאפשרות."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "הימנע מטשטוש, אנימציות, צללים גדולים ופילטרים על כל הכרטיסייה. הם יקרים יותר ואינם נחוצים כאן."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "אם יש לך מאות כרטיסיות פתוחות ואתה רוצה את ההגדרה הקלה ביותר, השאר רק את בלוקי סגנון הטקסט וה-favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "מגבלה חשובה"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css הוא התאמה אישית של פרופיל הדפדפן, לא חלק מ-HiberTab. עדכוני Firefox או LibreWolf יכולים לשנות בוררי כרטיסיות פנימיים, ולכן ייתכן שיהיה צורך להתאים את ה-CSS בהמשך."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "מהירות טעינת כרטיסיות"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "מהירה"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "איטית"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab יכול לטעון אוטומטית לשוניות שפורקו בחלון שבמוקד לאחר השהיה קצרה. הגדרת מהירות טעינת הלשוניות חלה גם על טעינה אוטומטית בחלון שבמוקד וגם על פקודת טעינה ידנית: מצב מהיר שולח במהירות פקודות טעינה מחדש באצוות, ואילו מצב איטי מפעיל לשוניות בזהירות רבה יותר וניתן לבטל אותו לפני שהלשוניות הנותרות מתחילות."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab יכול להגן על לשוניות מוצמדות, לשוניות עם שמע, לשוניות בחלון הפעיל, לשוניות שנעשה בהן שימוש לאחרונה, לשוניות שהוגנו ידנית ולשוניות פרטיות כאשר גישה לחלונות פרטיים מותרת. לשוניות שמוגנות על ידי הדפדפן תמיד מכובדות במצבים אוטומטיים ורכים."
+  },
+  "infoManualControlsParagraph": {
+    "message": "פקדים ידניים יכולים לפרוק או לטעון לשוניות בחלון הנוכחי, בחלונות אחרים או בכל החלונות. פקודות שמע יכולות לפרוק לשוניות עם שמע, להשתיק לשוניות עם שמע או לבטל השתקה של לשוניות מושתקות בחלון הנוכחי. קיצורי מקשים יכולים להריץ פקודות ולהחליף הגדרות נבחרות בלי לפתוח את החלון הקופץ."
+  },
+  "infoInterfaceParagraph": {
+    "message": "בחלון הקופץ יש לשוניות פקודות והגדרות לפעולות מהירות ולאפשרויות נפוצות. עמוד ההגדרות המלא כולל את הלשוניות הגדרות, קיצורי מקשים, טעינה בעת הפעלה, תצוגת לשוניות שפורקו ומידע. ניתן להציג או להסתיר את הערך של HiberTab בתפריט ההקשר של לשונית הדפדפן, ועמוד תצוגת הלשוניות שפורקו מסביר כיצד לעצב אותן באמצעות userChrome.css."
+  }
+}

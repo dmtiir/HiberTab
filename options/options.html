@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="optionsDocumentTitle">HiberTab — settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <img src="../icons/icon-48.svg" alt="" width="48" height="48">
+      <div>
+        <h1 id="optionsTitle"><span data-i18n="optionsMainTitle">HiberTab</span> <span id="versionLabel" class="version-label"></span></h1>
+        <p data-i18n="optionsSubtitle">Advanced tab hibernation for Firefox with a privacy-first design.</p>
+      </div>
+    </header>
+
+    <nav class="tabs" data-i18n-aria-label="tabsNavigationLabel" aria-label="Settings sections">
+      <button id="settingsTabButton" class="tab-button active" type="button" aria-controls="settingsPanel" aria-selected="true" data-i18n="settingsTab">Settings</button>
+      <button id="hotkeysTabButton" class="tab-button" type="button" aria-controls="hotkeysPanel" aria-selected="false" data-i18n="hotkeysTab">Hotkeys</button>
+      <button id="startupLoadingTabButton" class="tab-button" type="button" aria-controls="startupLoadingPanel" aria-selected="false" data-i18n="startupLoadingTab">Startup loading</button>
+      <button id="unloadedTabAppearanceTabButton" class="tab-button" type="button" aria-controls="unloadedTabAppearancePanel" aria-selected="false" data-i18n="unloadedTabAppearanceTab">Unloaded tab appearance</button>
+      <button id="infoTabButton" class="tab-button" type="button" aria-controls="infoPanel" aria-selected="false" data-i18n="infoTab">Information</button>
+    </nav>
+
+    <section id="settingsPanel" class="tab-panel active" aria-labelledby="settingsTabButton">
+      <section class="card settings-card">
+        <h2 data-i18n="tabUnloadingSection">Inactive tab unloading</h2>
+
+        <div class="setting-pair-row">
+          <label class="setting-pair-check" for="autoDiscardEnabled">
+            <input id="autoDiscardEnabled" type="checkbox">
+            <span id="autoDiscardEnabledLabel" data-i18n="autoDiscardByTime">Auto discard by time</span>
+          </label>
+          <select id="discardAfterMinutes" aria-labelledby="autoDiscardEnabledLabel"></select>
+        </div>
+
+        <div class="setting-pair-row">
+          <label class="setting-pair-check" for="loadedTabsLimiterEnabled">
+            <input id="loadedTabsLimiterEnabled" type="checkbox">
+            <span id="loadedTabsLimiterEnabledLabel" data-i18n="memoryTabsLimitSection">Tabs in memory limit</span>
+          </label>
+          <div class="number-stepper">
+            <input id="maxLoadedTabsLimit" type="number" inputmode="numeric" min="1" max="9999" step="1" aria-labelledby="loadedTabsLimiterEnabledLabel">
+          </div>
+        </div>
+
+        <div class="setting-pair-row">
+          <label class="setting-pair-check" for="unloadWhenBrowserInactiveEnabled">
+            <input id="unloadWhenBrowserInactiveEnabled" type="checkbox">
+            <span id="unloadWhenBrowserInactiveEnabledLabel" data-i18n="unloadWhenBrowserInactive">Unload when browser is not focused</span>
+          </label>
+          <select id="browserInactiveUnloadAfterMinutes" aria-labelledby="unloadWhenBrowserInactiveEnabledLabel"></select>
+        </div>
+
+        <label class="check-row">
+          <input id="unloadMinimizedWindowInactiveTabsEnabled" type="checkbox">
+          <span data-i18n="unloadMinimizedWindowInactiveTabs">Unload in minimized windows</span>
+        </label>
+      </section>
+
+      <section class="card settings-card">
+        <h2 data-i18n="discardProtectionSection">Tab unload protection</h2>
+
+        <label class="check-row">
+          <input id="skipPinnedTabs" type="checkbox">
+          <span data-i18n="skipPinnedTabs">Do not discard pinned tabs</span>
+        </label>
+
+        <label class="check-row">
+          <input id="skipAudibleTabs" type="checkbox">
+          <span data-i18n="skipAudibleTabs">Do not discard tabs with audio</span>
+        </label>
+
+        <label class="check-row">
+          <input id="skipActiveWindowTabs" type="checkbox">
+          <span data-i18n="skipActiveWindowTabs">Do not unload tabs in the active window</span>
+        </label>
+
+        <div id="recentlyUsedProtectedTabLimitRow" class="setting-pair-row">
+          <label class="setting-pair-check" for="recentlyUsedTabsProtectionEnabled">
+            <input id="recentlyUsedTabsProtectionEnabled" type="checkbox">
+            <span id="recentlyUsedProtectedTabLimitLabel" data-i18n="protectRecentlyUsedTabs">Do not unload recently used tabs</span>
+          </label>
+          <select id="recentlyUsedProtectedTabLimit" aria-labelledby="recentlyUsedProtectedTabLimitLabel"></select>
+        </div>
+
+        <label id="skipPrivateTabsRow" class="check-row">
+          <input id="skipPrivateTabs" type="checkbox">
+          <span data-i18n="skipPrivateTabs">Do not discard private tabs</span>
+        </label>
+      </section>
+
+      <section class="card settings-card">
+        <h2 data-i18n="tabLoadingSection">Tab loading</h2>
+
+        <label class="check-row">
+          <input id="autoLoadFocusedWindowTabsEnabled" type="checkbox">
+          <span data-i18n="autoLoadFocusedWindowTabs">Automatically load tabs in the focused window</span>
+        </label>
+      </section>
+
+      <section class="card settings-card">
+        <h2 data-i18n="tabCheckingSection">Tab checking</h2>
+
+        <label class="field-row">
+          <span data-i18n="checkPeriodMinutes">Tab check frequency</span>
+          <select id="checkPeriodMinutes"></select>
+        </label>
+      </section>
+
+      <section class="card settings-card">
+        <h2 data-i18n="interfaceSection">Interface</h2>
+
+        <label class="check-row">
+          <input id="showInContextMenu" type="checkbox">
+          <span data-i18n="showInContextMenu">Show in the tab context menu</span>
+        </label>
+      </section>
+
+      <footer class="footer">
+        <button id="reset" type="button" data-i18n="resetDefaults">Reset to defaults</button>
+        <span id="status" aria-live="polite"></span>
+      </footer>
+    </section>
+
+    <section id="hotkeysPanel" class="tab-panel" aria-labelledby="hotkeysTabButton" hidden>
+      <section class="card info-card hotkeys-card">
+        <section class="hotkeys-section" aria-labelledby="hotkeysCommandsHeading">
+          <h2 id="hotkeysCommandsHeading" data-i18n="hotkeysCommandsGroup">Commands</h2>
+
+          <div class="hotkeys-table" role="table" data-i18n-aria-label="hotkeysCommandsTableLabel" aria-label="Command keyboard shortcuts">
+            <div class="hotkeys-row hotkeys-header" role="row">
+              <span role="columnheader" data-i18n="hotkeysCommandColumn">Command</span>
+              <span role="columnheader" data-i18n="hotkeysShortcutColumn">Shortcut</span>
+              <span role="columnheader" data-i18n="hotkeysActionsColumn">Actions</span>
+            </div>
+            <div id="hotkeysCommandsList"></div>
+          </div>
+        </section>
+
+        <section class="hotkeys-section" aria-labelledby="hotkeysSettingsHeading">
+          <h2 id="hotkeysSettingsHeading" data-i18n="hotkeysSettingsGroup">Settings</h2>
+
+          <div class="hotkeys-table" role="table" data-i18n-aria-label="hotkeysSettingsTableLabel" aria-label="Setting keyboard shortcuts">
+            <div class="hotkeys-row hotkeys-header" role="row">
+              <span role="columnheader" data-i18n="hotkeysCommandColumn">Command</span>
+              <span role="columnheader" data-i18n="hotkeysShortcutColumn">Shortcut</span>
+              <span role="columnheader" data-i18n="hotkeysActionsColumn">Actions</span>
+            </div>
+            <div id="hotkeysSettingsList"></div>
+          </div>
+        </section>
+
+        <footer class="footer hotkeys-footer">
+          <span id="hotkeysStatus" aria-live="polite"></span>
+        </footer>
+      </section>
+    </section>
+
+    <section id="startupLoadingPanel" class="tab-panel" aria-labelledby="startupLoadingTabButton" hidden>
+      <section class="card info-card">
+        <h3 data-i18n="startupHeading">Disable inactive tab loading at browser startup</h3>
+
+        <p class="muted" data-i18n="startupIntroParagraph1">If the browser restores many windows and tabs at startup, you can disable inactive tab loading at startup using the browser’s own settings.</p>
+        <p class="muted" data-i18n="startupIntroParagraph2">Then background inactive tabs remain on the tab bar but do not load their content until you select them.</p>
+
+        <h3 data-i18n="aboutConfigHeading">What to enable in about:config</h3>
+        <ol class="info-list">
+          <li data-i18n-html="aboutConfigStepOpen">Open <code>about:config</code>.</li>
+          <li data-i18n-html="aboutConfigStepRestoreOnDemand">Find <code>browser.sessionstore.restore_on_demand</code> and set it to <code>true</code>.</li>
+          <li data-i18n-html="aboutConfigStepPinnedOnDemand">Find <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> and set it to <code>true</code> if you want pinned tabs to restore on demand too.</li>
+        </ol>
+
+        <div class="code-block" data-i18n-aria-label="recommendedAboutConfigSettingsLabel" aria-label="Recommended about:config settings">
+          <code>browser.sessionstore.restore_on_demand = true</code>
+          <code>browser.sessionstore.restore_pinned_tabs_on_demand = true</code>
+        </div>
+
+        <h3 data-i18n="whyNotInExtensionHeading">Why the extension cannot switch this itself</h3>
+        <p class="muted" data-i18n="whyNotInExtensionParagraph1">These preferences belong to the browser’s internal session restore settings.</p>
+        <p class="muted" data-i18n-html="whyNotInExtensionParagraph2">A regular WebExtension cannot freely change <code>about:config</code> values and cannot intervene before the browser session restore mechanism starts.</p>
+        <p class="muted" data-i18n="whyNotInExtensionParagraph3">That is why HiberTab does not show a switch that would be unable to change this setting.</p>
+        <p class="muted" data-i18n="whyNotInExtensionParagraph4">Real pre-load protection must be enabled manually in the browser settings. After the browser starts, the extension will continue managing tab discard by its own rules.</p>
+
+        <h3 data-i18n="startupRulesHeading">How this works with extension rules</h3>
+        <p class="muted" data-i18n="startupRulesParagraph1">The “Discard protection” settings still work for automatic and soft manual discard after the browser starts.</p>
+        <p class="muted" data-i18n="startupRulesParagraph2">They do not replace on-demand tab restore; they complement it during normal browser use.</p>
+        <p class="muted last" data-i18n-html="startupRulesParagraph3">If the browser still starts loading inactive tabs at startup, check these two <code>about:config</code> preferences and the browser’s previous session restore settings.</p>
+      </section>
+    </section>
+
+
+    <section id="unloadedTabAppearancePanel" class="tab-panel" aria-labelledby="unloadedTabAppearanceTabButton" hidden>
+      <section class="card info-card">
+        <h3 data-i18n="unloadedTabAppearanceWhyHeading">Why HiberTab does not do this itself</h3>
+        <p class="muted" data-i18n="unloadedTabAppearanceWhyParagraph1">HiberTab unloads tabs through the browser’s built-in discard mechanism.</p>
+        <p class="muted" data-i18n="unloadedTabAppearanceWhyParagraph2">Firefox does not give WebExtensions a safe official API for styling individual tabs in the browser tab strip.</p>
+        <p class="muted" data-i18n="unloadedTabAppearanceWhyParagraph3">For that reason, unloaded tab appearance must be configured through the browser’s custom userChrome.css theme file, not through the extension.</p>
+
+        <h3 data-i18n="unloadedTabAppearanceEnableHeading">How to enable userChrome.css</h3>
+        <ol class="info-list">
+          <li data-i18n-html="unloadedTabAppearanceStepOpenConfig">Open <code>about:config</code>.</li>
+          <li data-i18n-html="unloadedTabAppearanceStepEnablePref">Find <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> and set it to <code>true</code>.</li>
+          <li data-i18n-html="unloadedTabAppearanceStepOpenSupport">Open <code>about:support</code>.</li>
+          <li data-i18n-html="unloadedTabAppearanceStepOpenProfile">Find <code>Profile Folder</code> / <code>Папка профиля</code> and open that folder.</li>
+          <li data-i18n-html="unloadedTabAppearanceStepCreateChrome">Create a folder named <code>chrome</code> inside the profile folder if it does not exist.</li>
+          <li data-i18n-html="unloadedTabAppearanceStepCreateFile">Create a file named <code>userChrome.css</code> inside the <code>chrome</code> folder.</li>
+          <li data-i18n="unloadedTabAppearanceStepPasteCss">Paste the CSS example below.</li>
+          <li data-i18n="unloadedTabAppearanceStepRestart">Completely restart Firefox or LibreWolf.</li>
+        </ol>
+
+        <h3 data-i18n="unloadedTabAppearancePathsHeading">Typical macOS paths</h3>
+        <div class="code-block" data-i18n-aria-label="unloadedTabAppearancePathsLabel" aria-label="Typical userChrome.css paths">
+          <code>~/Library/Application Support/Firefox/Profiles/&lt;profile&gt;/chrome/userChrome.css</code>
+          <code>~/Library/Application Support/LibreWolf/Profiles/&lt;profile&gt;/chrome/userChrome.css</code>
+        </div>
+        <p class="muted" data-i18n="unloadedTabAppearancePathsParagraph">The safest way is still to open the real profile folder from about:support, because profile names are different on every installation.</p>
+
+        <h3 data-i18n="unloadedTabAppearanceCssHeading">CSS example</h3>
+        <p class="muted" data-i18n="unloadedTabAppearanceCssParagraph">The favicon effect is applied only to the favicon image. It does not apply filter effects to the whole tab.</p>
+        <pre class="code-block css-code-block" data-i18n-aria-label="unloadedTabAppearanceCssLabel" aria-label="CSS example for unloaded tabs"><code>/* HiberTab / Unloaded tab appearance
+   Put this file here:
+   &lt;Firefox profile&gt;/chrome/userChrome.css
+
+   Every block below is optional.
+   Do not enable two different favicon blocks at the same time.
+*/
+
+/* 1. Unloaded tab text: dimmer + italic */
+.tabbrowser-tab[pending] {
+  --hibertab-unloaded-tab-color: color-mix(in srgb, currentColor 55%, transparent);
+  --hibertab-unloaded-moon-color: color-mix(in srgb, currentColor 52%, black);
+}
+
+.tabbrowser-tab[pending] .tab-label-container {
+  color: var(--hibertab-unloaded-tab-color) !important;
+  font-style: italic !important;
+}
+
+.tabbrowser-tab[pending] .tab-label {
+  color: currentColor !important;
+  font-style: inherit !important;
+}
+
+/* 2. Favicon only: black-and-white + dim
+   Default lightweight variant.
+*/
+.tabbrowser-tab[pending] .tab-icon-image,
+.tab-icon-image[pending] {
+  filter: grayscale(1) !important;
+  opacity: 0.58 !important;
+}
+
+/* 3. Optional moon mark to the right of the favicon */
+.tabbrowser-tab[pending] .tab-icon-stack {
+  position: relative !important;
+  overflow: visible !important;
+  margin-inline-end: 10px !important;
+}
+
+.tabbrowser-tab[pending] .tab-icon-stack::after {
+  content: "☾";
+  position: absolute !important;
+  top: -6px;
+  inset-inline-start: 16px;
+  z-index: 2;
+  pointer-events: none;
+  font-size: 10px;
+  line-height: 1;
+  font-style: normal;
+  color: var(--hibertab-unloaded-moon-color);
+}
+
+/* 4. Optional stronger favicon variant: black-and-white + full invert.
+   Use this instead of block 2, not together with block 2.
+*/
+/*
+.tabbrowser-tab[pending] .tab-icon-image,
+.tab-icon-image[pending] {
+  filter: grayscale(1) invert(1) contrast(0.95) !important;
+  opacity: 0.68 !important;
+}
+*/</code></pre>
+
+        <h3 data-i18n="unloadedTabAppearanceOptionalHeading">How to disable effects you do not need</h3>
+        <p class="muted" data-i18n="unloadedTabAppearanceOptionalParagraph1">All CSS blocks are independent. You do not have to use them all.</p>
+        <p class="muted" data-i18n-html="unloadedTabAppearanceOptionalParagraph2">To disable a block, put <code>/*</code> before it and <code>*/</code> after it. To enable it again, remove those two comment markers.</p>
+        <p class="muted" data-i18n="unloadedTabAppearanceOptionalParagraph3">Do not enable the normal grayscale favicon block and the optional grayscale + invert favicon block at the same time. Choose one favicon style.</p>
+
+        <h3 data-i18n="unloadedTabAppearancePerformanceHeading">Performance</h3>
+        <p class="muted" data-i18n="unloadedTabAppearancePerformanceParagraph1">This effect should be inexpensive because the filter is limited to the small favicon image.</p>
+        <p class="muted" data-i18n="unloadedTabAppearancePerformanceParagraph2">The lower-cost order is: style text, add the optional moon mark beside the favicon, and apply grayscale only to the favicon. Full invert is better kept optional.</p>
+        <p class="muted" data-i18n="unloadedTabAppearancePerformanceParagraph3">Avoid blur, animations, large shadows, and filters on the whole tab. Those are more expensive and are not needed here.</p>
+        <p class="muted" data-i18n="unloadedTabAppearancePerformanceParagraph4">If you keep hundreds of tabs open and want the lightest setup, keep only the text style and favicon style blocks.</p>
+
+        <h3 data-i18n="unloadedTabAppearanceWarningHeading">Important limitation</h3>
+        <p class="muted last" data-i18n="unloadedTabAppearanceWarningParagraph">userChrome.css is a browser profile customization, not part of HiberTab. Firefox or LibreWolf updates can change internal tab selectors, so the CSS may need adjustment later.</p>
+      </section>
+    </section>
+
+    <section id="infoPanel" class="tab-panel" aria-labelledby="infoTabButton" hidden>
+      <section class="card info-card">
+        <h3 data-i18n="generalInfoHeading">General information</h3>
+        <p class="muted" data-i18n="generalInfoParagraph1">Advanced tab hibernation for Firefox with a privacy-first design.</p>
+        <p class="muted" data-i18n="generalInfoParagraph2">The extension uses the browser’s built-in tab unload mechanism: a tab is not closed, remains on the tab bar, and loads again when you return to it.</p>
+
+        <h3 data-i18n="privacyHeading">Privacy</h3>
+        <ul class="info-list">
+          <li data-i18n="privacyNoHistory">No access to browser history.</li>
+          <li data-i18n="privacyNoUrls">No access to URLs, tab titles, or site icons.</li>
+          <li data-i18n="privacyNoContent">No access to page content or website data.</li>
+          <li data-i18n="privacyNoAllSites">No permission to access all websites.</li>
+          <li data-i18n="privacyNoContentScripts">No content scripts and no code injected into pages.</li>
+        </ul>
+        <p class="muted" data-i18n="privacyParagraph1">The extension uses only minimal permissions for timers, context menus, and settings storage.</p>
+        <p class="muted" data-i18n="privacyParagraph2">It works with technical tab state and stores only settings, temporary tab identifiers, and timestamps needed for unloading and protecting tabs.</p>
+
+        <h3 data-i18n="howItWorksHeading">Main modes</h3>
+        <p class="muted" data-i18n="howItWorksAutoParagraph">Time-based automatic unloading unloads tabs that have been inactive longer than the selected time to keep a tab in memory.</p>
+        <p class="muted" data-i18n="howItWorksCheckParagraph">The actual unloading happens on the next automatic tab check.</p>
+
+        <p class="muted" data-i18n="howItWorksLimitParagraph">The tabs in memory limit counts currently loaded tabs and unloads old inactive tabs if the number of loaded tabs exceeds the selected limit.</p>
+        <p class="muted" data-i18n="howItWorksProtectedParagraph">Active and protected tabs are counted toward the limit but are not unloaded.</p>
+
+        <p class="muted" data-i18n="howItWorksProtectionPriorityParagraph">Protection rules have priority over the loaded tabs limit. If the number of protected loaded tabs is higher than the selected limit, more tabs may remain loaded than the limit value.</p>
+
+        <p class="muted" data-i18n="howItWorksPeriodParagraph">The tab check frequency affects both time-based automatic unloading and the loaded tabs limit.</p>
+        <p class="muted" data-i18n="howItWorksPeriodTradeoffParagraph">A shorter interval makes the extension react faster; a longer interval runs background checks less often.</p>
+
+        <p class="muted" data-i18n="howItWorksWindowFocusUnloadParagraph">Window and focus unloading can unload inactive tabs from minimized windows and after Firefox has not been focused for the selected browser inactive time.</p>
+
+        <h3 data-i18n="tabLoadingSection">Tab loading</h3>
+        <p class="muted" data-i18n="infoTabLoadingParagraph">HiberTab can automatically load unloaded tabs in the focused window after a short debounce delay. The tab loading speed setting applies to both automatic focused-window loading and the manual load command: fast mode quickly dispatches reload commands in batches, while slow mode starts tabs more carefully and can be canceled before remaining tabs are started.</p>
+
+        <h3 data-i18n="discardProtectionSection">Tab unload protection</h3>
+        <p class="muted" data-i18n="howItWorksCurrentProtectionParagraph">Tab protection prevents automatic and manual unload of that tab during the current browser session.</p>
+        <p class="muted" data-i18n="howItWorksSessionProtectionParagraph">This protection is preserved when extension modes are enabled or disabled, but it resets when the browser restarts.</p>
+        <p class="muted" data-i18n="infoProtectionParagraph">HiberTab can protect pinned tabs, tabs with audio, tabs in the active window, recently used tabs, manually protected tabs, and private tabs when private-window access is allowed. Browser-protected tabs are always respected in automatic and soft modes.</p>
+
+        <p class="muted" data-i18n="howItWorksPrivateAllowedParagraph">If the browser allows the extension to run in private windows, the “Do not unload private tabs” setting appears.</p>
+        <p class="muted" data-i18n="howItWorksPrivateDeniedParagraph">If private-window access is not allowed, the extension cannot see or manage private tabs and hides this setting from the interface.</p>
+
+        <h3 data-i18n="manualDiscardHeading">Manual controls</h3>
+        <p class="muted" data-i18n="manualHardParagraph">The “Unload all inactive tabs” command is a hard manual unload command: it may unload pinned tabs, audible tabs, and tabs marked by the browser as protected from automatic unload if the browser allows it.</p>
+        <p class="muted" data-i18n="manualHardSkipsParagraph">It still does not touch active tabs, already unloaded tabs, private tabs when private unload is disabled, manually protected tabs, or tabs the browser has already refused to unload.</p>
+
+        <p class="muted" data-i18n="manualSoftParagraph">The “Unload all inactive unprotected tabs” command is a soft manual unload command: it additionally respects the unload protection settings and always skips tabs marked by the browser or another extension as protected from automatic unload.</p>
+        <p class="muted" data-i18n="manualClickedTabParagraph">If the command is run from a tab context menu, the tab that opened the menu also stays loaded.</p>
+        <p class="muted" data-i18n="infoManualControlsParagraph">Manual controls can unload or load tabs in the current window, other windows, or all windows. Audio commands can unload audible tabs, mute audible tabs, or unmute muted tabs in the current window. Hotkeys can run commands and toggle selected settings without opening the popup.</p>
+
+        <h3 data-i18n="interfaceSection">Interface</h3>
+        <p class="muted" data-i18n="infoInterfaceParagraph">The popup has Commands and Settings tabs for quick actions and frequently used options. The full settings page contains Settings, Hotkeys, Startup loading, Unloaded tab view, and Information tabs. The HiberTab entry in the browser tab context menu can be shown or hidden, and the unloaded tab view page explains how to style unloaded tabs through userChrome.css.</p>
+
+        <h3 data-i18n="limitationsHeading">Limitations</h3>
+        <p class="muted" data-i18n="limitationsActiveTabParagraph">The extension cannot unload the active tab in a window. If several windows are open, each window has its own active tab, and it may remain loaded.</p>
+        <p class="muted" data-i18n="limitationsWindowActiveTabsParagraph">This also applies to minimized or unfocused windows: the extension can unload inactive tabs there, but the browser does not allow it to unload the active tab of that window.</p>
+
+        <p class="muted" data-i18n="limitationsAutoDiscardableParagraph">If a tab is marked by the browser or another extension as protected from automatic unload, HiberTab always skips it in automatic and soft modes.</p>
+        <p class="muted" data-i18n="limitationsAutoDiscardableSettingParagraph">There is no separate setting for this: this technical flag is treated as tab protection. The hard manual command remains an explicit force action by the user.</p>
+
+        <p class="muted" data-i18n="limitationsRejectedParagraph">Some tabs may refuse to unload if the browser considers them unsafe to unload, for example because of beforeunload, unsaved data, or special page behavior.</p>
+        <p class="muted" data-i18n="limitationsNoContentParagraph">The extension does not read page content or inspect form fields: if the browser refuses to unload a tab, the extension remembers only the technical tab identifier and does not retry until you return to that tab, close it, or restart the browser.</p>
+
+        <p class="muted" data-i18n="limitationsNoProtectedListParagraph">The extension does not show a list of protected tabs with addresses or titles because it does not read URLs or tab titles.</p>
+        <p class="muted" data-i18n="limitationsProtectedCountParagraph">Instead, it shows the number of protected tabs and provides commands to protect a tab or clear protection from all tabs.</p>
+
+        <p class="muted last" data-i18n="limitationsNoMegabytesParagraph">The extension does not limit memory in megabytes. Instead, it works through understandable rules: time to keep a tab in memory and a loaded tabs limit.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="../shared/settings.js"></script>
+  <script src="../shared/setting-options.js"></script>
+  <script src="../shared/i18n-core.js"></script>
+  <script src="../shared/i18n-dom.js"></script>
+  <script src="../shared/i18n-format.js"></script>
+  <script src="../shared/ui-dom-helpers.js"></script>
+  <script src="../shared/ui-bindings.js"></script>
+  <script src="../shared/settings-panel-ui.js"></script>
+  <script src="../shared/private-browsing-access.js"></script>
+  <script src="settings-ui.js"></script>
+  <script src="hotkeys-ui.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

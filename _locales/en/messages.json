@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "What to enable in about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Open <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Find <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> and set it to <code>true</code> if you want pinned tabs to restore on demand too."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Find <code>browser.sessionstore.restore_on_demand</code> and set it to <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Could not mute audible tabs: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Muted audible tabs: $changed$, failed: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Muted audible tabs: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatic unloading by time"
+  },
+  "autoDiscardSection": {
+    "message": "Automatic unloading"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Automatically load tabs in the focused window"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Browser inactivity time before unloading"
+  },
+  "checkPeriodMinutes": {
+    "message": "Tab check frequency"
+  },
+  "checkTabsSection": {
+    "message": "Tab checks"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Cancel tab loading in this window"
+  },
+  "contextClearAllProtections": {
+    "message": "Clear unload protection from all tabs"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Unload all inactive tabs"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Unload all inactive unprotected tabs"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Unload inactive tabs in this window"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Unload inactive tabs in other windows"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Unload inactive unprotected tabs in this window"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Unload audible tabs in this window"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Unload inactive unprotected tabs in other windows"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Load all tabs in this window"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Mute audible tabs in this window"
+  },
+  "contextSettingTurnOff": {
+    "message": "Turn off"
+  },
+  "contextSettingTurnOn": {
+    "message": "Turn on"
+  },
+  "contextSettings": {
+    "message": "Settings…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Toggle protection for this tab"
+  },
+  "currentTabProtection": {
+    "message": "Do not unload this tab"
+  },
+  "currentTabUnprotection": {
+    "message": "Allow unloading this tab"
+  },
+  "discardAfterMinutes": {
+    "message": "Time to keep a tab in memory"
+  },
+  "discardProtectionSection": {
+    "message": "Tab unload protection"
+  },
+  "discardedCount": {
+    "message": "Unloaded: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Done"
+  },
+  "errorDetails": {
+    "message": "Error. Details are in the extension console."
+  },
+  "extensionDescription": {
+    "message": "Advanced tab hibernation for Firefox with a privacy-first design."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "General information"
+  },
+  "generalInfoParagraph1": {
+    "message": "Advanced tab hibernation for Firefox with a privacy-first design."
+  },
+  "generalInfoParagraph2": {
+    "message": "The extension uses the browser’s built-in tab unload mechanism: a tab is not closed, remains on the tab bar, and loads again when you return to it."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Time-based automatic unloading unloads tabs that have been inactive longer than the selected time to keep a tab in memory."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "The actual unloading happens on the next automatic tab check."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Tab protection prevents automatic and manual unload of that tab during the current browser session."
+  },
+  "howItWorksHeading": {
+    "message": "Main modes"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "The tabs in memory limit counts currently loaded tabs and unloads old inactive tabs if the number of loaded tabs exceeds the selected limit."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "The tab check frequency affects both time-based automatic unloading and the loaded tabs limit."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "A shorter interval makes the extension react faster; a longer interval runs background checks less often."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "If the browser allows the extension to run in private windows, the “Do not unload private tabs” setting appears."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "If private-window access is not allowed, the extension cannot see or manage private tabs and hides this setting from the interface."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Active and protected tabs are counted toward the limit but are not unloaded."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Protection rules have priority over the loaded tabs limit. If the number of protected loaded tabs is higher than the selected limit, more tabs may remain loaded than the limit value."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "This protection is preserved when extension modes are enabled or disabled, but it resets when the browser restarts."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Window and focus unloading can unload inactive tabs from minimized windows and after the browser has not been focused for the selected browser inactive time."
+  },
+  "infoMessagePrefix": {
+    "message": "Info:"
+  },
+  "infoTab": {
+    "message": "Information"
+  },
+  "interfaceSection": {
+    "message": "Interface"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "The extension cannot unload the active tab in a window. If several windows are open, each window has its own active tab, and it may remain loaded."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "If a tab is marked by the browser or another extension as protected from automatic unload, HiberTab always skips it in automatic and soft modes."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "There is no separate setting for this: this technical flag is treated as tab protection. The hard manual command remains an explicit force action by the user."
+  },
+  "limitationsHeading": {
+    "message": "Limitations"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "The extension does not read page content or inspect form fields: if the browser refuses to unload a tab, the extension remembers only the technical tab identifier and does not retry until you return to that tab, close it, or restart the browser."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "The extension does not limit memory in megabytes. Instead, it works through understandable rules: time to keep a tab in memory and a loaded tabs limit."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "The extension does not show a list of protected tabs with addresses or titles because it does not read URLs or tab titles."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Instead, it shows the number of protected tabs and provides commands to protect a tab or clear protection from all tabs."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Some tabs may refuse to unload if the browser considers them unsafe to unload, for example because of beforeunload, unsaved data, or special page behavior."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "This also applies to minimized or unfocused windows: the extension can unload inactive tabs there, but the browser does not allow it to unload the active tab of that window."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Loading canceled. Started: $started$, failed: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Loading canceled. Started: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Could not load tabs: $count$ failed",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Loading started: $started$, failed: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Loading started: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "If the command is run from a tab context menu, the tab that opened the menu also stays loaded."
+  },
+  "manualDiscardHeading": {
+    "message": "Manual controls"
+  },
+  "manualHardParagraph": {
+    "message": "The “Unload all inactive tabs” command is a forceful manual unload command: it may unload pinned tabs, audible tabs, and tabs marked by the browser as protected from automatic unloading if the browser allows it."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "It still does not touch active tabs, already unloaded tabs, private tabs when private unloading is disabled, manually protected tabs, or tabs the browser has already refused to unload."
+  },
+  "manualSoftParagraph": {
+    "message": "The “Unload all inactive unprotected tabs” command is a protection-aware manual unload command: it additionally respects the “Unload protection” settings and always skips tabs marked by the browser or another extension as protected from automatic unloading."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Loaded tabs limit"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Tabs in memory limit"
+  },
+  "noAudibleTabsFound": {
+    "message": "No audible tabs found"
+  },
+  "noTabLoadingInWindow": {
+    "message": "No tab loading in this window"
+  },
+  "noUnloadedTabsFound": {
+    "message": "No unloaded tabs found"
+  },
+  "offShort": {
+    "message": "Off"
+  },
+  "openFullSettings": {
+    "message": "Open full settings"
+  },
+  "openOptions": {
+    "message": "Settings"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — settings"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — settings",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Could not save settings. Details are in the extension console."
+  },
+  "optionsSubtitle": {
+    "message": "Advanced tab hibernation for Firefox with a privacy-first design."
+  },
+  "popupCommandsTab": {
+    "message": "Commands"
+  },
+  "popupStatusLoading": {
+    "message": "Loading state…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Unload all tabs"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Unload all unprotected tabs"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Unload tabs in this window"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Unload tabs in other windows"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Unload unprotected tabs in this window"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Unload audible tabs in this window"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Unload unprotected tabs in other windows"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Popup sections"
+  },
+  "privacyHeading": {
+    "message": "Privacy"
+  },
+  "privacyNoAllSites": {
+    "message": "No permission to access all websites."
+  },
+  "privacyNoContent": {
+    "message": "No access to page content or website data."
+  },
+  "privacyNoContentScripts": {
+    "message": "No content scripts and no code injected into pages."
+  },
+  "privacyNoHistory": {
+    "message": "No access to browser history."
+  },
+  "privacyNoUrls": {
+    "message": "No access to URLs, tab titles, or site icons."
+  },
+  "privacyParagraph1": {
+    "message": "The extension uses only minimal permissions for timers, context menus, and settings storage."
+  },
+  "privacyParagraph2": {
+    "message": "It works with technical tab state and stores only settings, temporary tab identifiers, and timestamps needed for unloading and protecting tabs."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Do not unload recently used tabs"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Number of recently used tabs to keep loaded"
+  },
+  "protectionCleared": {
+    "message": "Protection cleared"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Recommended about:config settings"
+  },
+  "resetDefaults": {
+    "message": "Reset to defaults"
+  },
+  "settingsTab": {
+    "message": "Settings"
+  },
+  "showInContextMenu": {
+    "message": "Show in the tab context menu"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Do not unload tabs in the active window"
+  },
+  "skipAudibleTabs": {
+    "message": "Do not unload tabs with audio"
+  },
+  "skipPinnedTabs": {
+    "message": "Do not unload pinned tabs"
+  },
+  "skipPrivateTabs": {
+    "message": "Do not unload private tabs"
+  },
+  "startupHeading": {
+    "message": "Disable inactive tab loading at browser startup"
+  },
+  "startupIntroParagraph1": {
+    "message": "If the browser restores many windows and tabs at startup, you can disable inactive tab loading at startup using the browser’s own settings."
+  },
+  "startupIntroParagraph2": {
+    "message": "Then background inactive tabs remain on the tab bar but do not load their content until you select them."
+  },
+  "startupLoadingTab": {
+    "message": "Startup loading"
+  },
+  "startupRulesHeading": {
+    "message": "How this works with extension rules"
+  },
+  "startupRulesParagraph1": {
+    "message": "The “Unload protection” settings still work for automatic unloading and protection-aware manual unloading after the browser starts."
+  },
+  "startupRulesParagraph2": {
+    "message": "They do not replace on-demand tab restore; they complement it during normal browser use."
+  },
+  "startupRulesParagraph3": {
+    "message": "If the browser still starts loading inactive tabs at startup, check these two <code>about:config</code> preferences and the browser’s previous session restore settings."
+  },
+  "statsDisabled": {
+    "message": "Automatic unloading: Off, Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Loaded $loaded$, Unloaded $unloaded$, Protected $protected$, Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Tab checking"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Tab loading is already running"
+  },
+  "tabLoadingCanceled": {
+    "message": "Tab loading canceled"
+  },
+  "tabLoadingSection": {
+    "message": "Tab loading"
+  },
+  "tabUnloadingSection": {
+    "message": "Inactive tab unloading"
+  },
+  "tabs100Label": {
+    "message": "100 tabs"
+  },
+  "tabs10Label": {
+    "message": "10 tabs"
+  },
+  "tabs150Label": {
+    "message": "150 tabs"
+  },
+  "tabs15Label": {
+    "message": "15 tabs"
+  },
+  "tabs200Label": {
+    "message": "200 tabs"
+  },
+  "tabs20Label": {
+    "message": "20 tabs"
+  },
+  "tabs300Label": {
+    "message": "300 tabs"
+  },
+  "tabs30Label": {
+    "message": "30 tabs"
+  },
+  "tabs400Label": {
+    "message": "400 tabs"
+  },
+  "tabs40Label": {
+    "message": "40 tabs"
+  },
+  "tabs500Label": {
+    "message": "500 tabs"
+  },
+  "tabs50Label": {
+    "message": "50 tabs"
+  },
+  "tabs600Label": {
+    "message": "600 tabs"
+  },
+  "tabs60Label": {
+    "message": "60 tabs"
+  },
+  "tabs700Label": {
+    "message": "700 tabs"
+  },
+  "tabs70Label": {
+    "message": "70 tabs"
+  },
+  "tabs80Label": {
+    "message": "80 tabs"
+  },
+  "tabs90Label": {
+    "message": "90 tabs"
+  },
+  "tabsCount": {
+    "message": "$count$ tabs",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Settings sections"
+  },
+  "time10Label": {
+    "message": "10 minutes"
+  },
+  "time10Menu": {
+    "message": "10 min"
+  },
+  "time15Label": {
+    "message": "15 minutes"
+  },
+  "time15Menu": {
+    "message": "15 min"
+  },
+  "time1Label": {
+    "message": "1 minute"
+  },
+  "time1Menu": {
+    "message": "1 min"
+  },
+  "time20Label": {
+    "message": "20 minutes"
+  },
+  "time20Menu": {
+    "message": "20 min"
+  },
+  "time2Label": {
+    "message": "2 minutes"
+  },
+  "time2Menu": {
+    "message": "2 min"
+  },
+  "time30Label": {
+    "message": "30 minutes"
+  },
+  "time30Menu": {
+    "message": "30 min"
+  },
+  "time5Label": {
+    "message": "5 minutes"
+  },
+  "time5Menu": {
+    "message": "5 min"
+  },
+  "time60Label": {
+    "message": "60 minutes"
+  },
+  "time60Menu": {
+    "message": "60 min"
+  },
+  "timeHalfLabel": {
+    "message": "0.5 minutes"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Unload in minimized windows"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Unload when browser is not focused"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Why the extension cannot switch this itself"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "These preferences belong to the browser’s internal session restore settings."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "A regular WebExtension cannot freely change <code>about:config</code> values and cannot intervene before the browser session restore mechanism starts."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "That is why HiberTab does not show a switch that would be unable to change this setting."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Real pre-load protection must be enabled manually in the browser settings. After the browser starts, the extension will continue managing tab unloading by its own rules."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Window and focus unloading"
+  },
+  "windowTabsProtection": {
+    "message": "Do not unload tabs in this window"
+  },
+  "windowTabsUnprotection": {
+    "message": "Allow unloading tabs in this window"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Unmute muted tabs in this window"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Could not unmute tabs: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Unmuted tabs: $changed$, failed: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Unmuted tabs: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "No muted tabs found in this window"
+  },
+  "hotkeysTab": {
+    "message": "Hotkeys"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Name"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Shortcut"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Not set"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Shortcut settings are not available in this browser."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Unload all inactive tabs"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Unload all inactive unprotected tabs"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Unload inactive tabs in the focused window"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Unload inactive unprotected tabs in the focused window"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Unload audible tabs in the focused window"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Unload inactive tabs in other windows"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Unload inactive unprotected tabs in other windows"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Load all tabs in the focused window"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Cancel tab loading in the focused window"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Mute audible tabs in the focused window"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Unmute muted tabs in the focused window"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Toggle unload protection for this tab"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Toggle unload protection for tabs in the focused window"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Clear unload protection from all tabs"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Open HiberTab settings"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Actions"
+  },
+  "hotkeysChange": {
+    "message": "Change"
+  },
+  "hotkeysClear": {
+    "message": "Clear"
+  },
+  "hotkeysCancel": {
+    "message": "Cancel"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Press new shortcut…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Shortcut saved."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Shortcut cleared."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Shortcut editing is not available in this browser."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Could not save shortcut. Try another shortcut."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Press a shortcut with Ctrl, Alt, or Command plus another key."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Shortcut change canceled."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Commands"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Settings"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Toggle unload in minimized windows"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Toggle automatic tab loading in the focused window"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Toggle do not unload pinned tabs"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Toggle do not unload tabs with audio"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Toggle do not unload tabs in the active window"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Toggle do not unload private tabs"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Toggle show in the tab context menu"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Command keyboard shortcuts"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Setting keyboard shortcuts"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Unloaded tab view"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Why HiberTab does not do this itself"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab unloads tabs through the browser’s built-in discard mechanism."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox does not give WebExtensions a safe official API for styling individual tabs in the browser tab strip."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "For that reason, unloaded tab appearance must be configured through the browser’s custom userChrome.css theme file, not through the extension."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "How to enable userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Open <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Find <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> and set it to <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Open <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Find <code>Profile Folder</code> / <code>Папка профиля</code> and open that folder."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Create a folder named <code>chrome</code> inside the profile folder if it does not exist."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Create a file named <code>userChrome.css</code> inside the <code>chrome</code> folder."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Paste the CSS example below."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Completely restart Firefox or LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typical macOS paths"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typical userChrome.css paths"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "The safest way is still to open the real profile folder from about:support, because profile names are different on every installation."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS example"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "The favicon effect is applied only to the favicon image. It does not apply filter effects to the whole tab."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS example for unloaded tabs"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "How to disable effects you do not need"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "All CSS blocks are independent. You do not have to use them all."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "To disable a block, put <code>/*</code> before it and <code>*/</code> after it. To enable it again, remove those two comment markers."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Do not enable the normal grayscale favicon block and the optional grayscale + invert favicon block at the same time. Choose one favicon style."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Performance"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "This effect should be inexpensive because the filter is limited to the small favicon image."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "The lower-cost order is: style text, add the optional moon mark beside the favicon, and apply grayscale only to the favicon. Full invert is better kept optional."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Avoid blur, animations, large shadows, and filters on the whole tab. Those are more expensive and are not needed here."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "If you keep hundreds of tabs open and want the lightest setup, keep only the text style and favicon style blocks."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Important limitation"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css is a browser profile customization, not part of HiberTab. Firefox or LibreWolf updates can change internal tab selectors, so the CSS may need adjustment later."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Tab loading speed"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Fast"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Slow"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab can automatically load unloaded tabs in the focused window after a short debounce delay. The tab loading speed setting applies to both automatic focused-window loading and the manual load command: fast mode quickly dispatches reload commands in batches, while slow mode starts tabs more carefully and can be canceled before remaining tabs are started."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab can protect pinned tabs, tabs with audio, tabs in the active window, recently used tabs, manually protected tabs, and private tabs when private-window access is allowed. Browser-protected tabs are always respected in automatic and soft modes."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Manual controls can unload or load tabs in the current window, other windows, or all windows. Audio commands can unload audible tabs, mute audible tabs, or unmute muted tabs in the current window. Hotkeys can run commands and toggle selected settings without opening the popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "The popup has Commands and Settings tabs for quick actions and frequently used options. The full settings page contains Settings, Hotkeys, Startup loading, Unloaded tab view, and Information tabs. The HiberTab entry in the browser tab context menu can be shown or hidden, and the unloaded tab view page explains how to style unloaded tabs through userChrome.css."
+  }
+}

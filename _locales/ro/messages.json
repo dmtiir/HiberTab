@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Ce trebuie activat în about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Deschideți <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Găsiți <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> și setați valoarea la <code>true</code> dacă doriți ca filele fixate să fie restaurate și ele la cerere."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Găsiți <code>browser.sessionstore.restore_on_demand</code> și setați valoarea la <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Nu s-a putut Dezactivează sunetul pentru file cu sunet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Dezactivează sunetul pentru file cu sunet: $changed$, eșuate: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Dezactivează sunetul pentru file cu sunet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Eliberare automată din memorie după timp"
+  },
+  "autoDiscardSection": {
+    "message": "Eliberare automată din memorie"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Încarcă file în fereastra focalizată"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Timp de inactivitate al browserului înainte de descărcare"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frecvența verificării filelor"
+  },
+  "checkTabsSection": {
+    "message": "Verificarea filelor"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Anulează Încărcarea filelor în această fereastră"
+  },
+  "contextClearAllProtections": {
+    "message": "Elimină protecția împotriva eliberării din memorie de pe toate filele"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Eliberează din memorie toate filele inactive"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Eliberează din memorie toate filele inactive neprotejate"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Descarcă file inactive în această fereastră"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Eliberează din memorie filele inactive din alte ferestre"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarcă file inactive neprotejate în această fereastră"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Descarcă file cu sunet în această fereastră"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Descarcă file inactive neprotejate în alte ferestre"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Încarcă toate filele în această fereastră"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Dezactivează sunetul pentru file cu sunet în această fereastră"
+  },
+  "contextSettingTurnOff": {
+    "message": "Dezactivează"
+  },
+  "contextSettingTurnOn": {
+    "message": "Activează"
+  },
+  "contextSettings": {
+    "message": "Setări…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Comută protecția acestei file"
+  },
+  "currentTabProtection": {
+    "message": "Nu elibera din memorie această filă"
+  },
+  "currentTabUnprotection": {
+    "message": "Permite eliberarea din memorie a acestei file"
+  },
+  "discardAfterMinutes": {
+    "message": "Timpul de păstrare a unei file în memorie"
+  },
+  "discardProtectionSection": {
+    "message": "Protecție împotriva descărcării filelor"
+  },
+  "discardedCount": {
+    "message": "Eliberate din memorie: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Gata"
+  },
+  "errorDetails": {
+    "message": "Eroare. Detaliile sunt în consola extensiei."
+  },
+  "extensionDescription": {
+    "message": "Hibernare avansată a filelor pentru Firefox, cu un design care pune confidențialitatea pe primul loc."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Informații generale"
+  },
+  "generalInfoParagraph1": {
+    "message": "Hibernare avansată a filelor pentru Firefox, cu un design care pune confidențialitatea pe primul loc."
+  },
+  "generalInfoParagraph2": {
+    "message": "Extensia folosește mecanismul integrat al browserului pentru eliberarea filelor din memorie: fila nu este închisă, rămâne pe bara de file și se încarcă din nou când reveniți la ea."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Eliberarea automată din memorie după timp eliberează din memorie filele care au fost inactive mai mult decât perioada selectată."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Eliberarea efectivă din memorie are loc la următoarea verificare automată a filelor."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Protecția unei file împiedică eliberarea automată și manuală din memorie a acelei file în timpul sesiunii curente a browserului."
+  },
+  "howItWorksHeading": {
+    "message": "Moduri principale"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Limita de file în memorie numără filele încărcate curent și eliberează din memorie filele inactive vechi dacă numărul de file încărcate depășește limita selectată."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Frecvența verificării filelor influențează atât eliberarea automată din memorie după timp, cât și limita de file încărcate."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Un interval mai scurt face extensia să reacționeze mai rapid; un interval mai lung rulează verificările de fundal mai rar."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Dacă browserul permite extensiei să ruleze în ferestre private, apare setarea „Nu elibera din memorie filele private”."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Dacă accesul la ferestre private nu este permis, extensia nu poate vedea sau gestiona file private și ascunde această setare din interfață."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Filele active și protejate sunt luate în calcul pentru limită, dar nu sunt eliberate din memorie."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Regulile de protecție au prioritate față de limita filelor încărcate. Dacă numărul filelor încărcate protejate este mai mare decât limita aleasă, pot rămâne încărcate mai multe file decât valoarea limitei."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Această protecție se păstrează când modurile extensiei sunt activate sau dezactivate, dar se resetează la repornirea browserului."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Descărcarea după fereastră și focalizare poate descărca file inactive din ferestre minimizate și după ce browserul nu a fost focalizat pentru timpul de inactivitate selectat."
+  },
+  "infoMessagePrefix": {
+    "message": "Informație:"
+  },
+  "infoTab": {
+    "message": "Informații"
+  },
+  "interfaceSection": {
+    "message": "Interfață"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Extensia nu poate elibera din memorie fila activă a unei ferestre. Dacă sunt deschise mai multe ferestre, fiecare fereastră are propria filă activă, iar aceasta poate rămâne încărcată."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Dacă o filă este marcată de browser sau de altă extensie ca protejată împotriva eliberării automate din memorie, HiberTab o omite întotdeauna în modurile automate și blânde."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Nu există o setare separată pentru aceasta: acest indicator tehnic este tratat ca protecție a filei. Comanda manuală dură rămâne o acțiune forțată explicită a utilizatorului."
+  },
+  "limitationsHeading": {
+    "message": "Limitări"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Extensia nu citește conținutul paginilor și nu inspectează câmpurile formularelor: dacă browserul refuză să elibereze o filă din memorie, extensia reține doar identificatorul tehnic al filei și nu încearcă din nou până când reveniți la acea filă, o închideți sau reporniți browserul."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Extensia nu limitează memoria în megabytes. În schimb, funcționează prin reguli ușor de înțeles: timpul de păstrare a unei file în memorie și limita de file încărcate."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Extensia nu afișează o listă de file protejate cu adrese sau titluri, deoarece nu citește URL-uri sau titluri de file."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "În schimb, extensia afișează numărul de file protejate și oferă comenzi pentru protejarea unei file sau pentru ștergerea protecției de pe toate filele."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Unele file pot refuza să fie eliberate din memorie dacă browserul consideră că nu este sigur să le elibereze, de exemplu din cauza beforeunload, a datelor nesalvate sau a comportamentului special al paginii."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Acest lucru se aplică și ferestrelor minimizate sau nefocalizate: HiberTab poate descărca file inactive acolo, dar browserul nu permite descărcarea filei active a acelei ferestre."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Încărcarea filelor a fost anulată — pornite: $started$, eșuate: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Încărcarea filelor a fost anulată — pornite: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Nu s-a putut Încărcarea filelor: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Încărcarea filelor — pornite: $started$, eșuate: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Încărcarea filelor — pornite: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Dacă această comandă este rulată din meniul contextual al unei file, fila care a deschis meniul rămâne și ea încărcată."
+  },
+  "manualDiscardHeading": {
+    "message": "Comenzi manuale"
+  },
+  "manualHardParagraph": {
+    "message": "Comanda „Eliberează din memorie toate filele inactive” este o comandă manuală dură: poate elibera din memorie file fixate, file cu sunet și file marcate de browser ca protejate împotriva eliberării automate din memorie, dacă browserul permite acest lucru."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Totuși, nu atinge file active, file deja eliberate din memorie, file private când eliberarea privată din memorie este dezactivată, file protejate manual sau file pe care browserul a refuzat deja să le elibereze din memorie."
+  },
+  "manualSoftParagraph": {
+    "message": "Comanda „Eliberează din memorie toate filele inactive neprotejate” este o comandă manuală care respectă protecțiile: respectă suplimentar setările „Protecție împotriva eliberării din memorie” și omite întotdeauna filele marcate de browser sau de altă extensie ca protejate împotriva eliberării automate din memorie."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limită de file încărcate"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limită de file în memorie"
+  },
+  "noAudibleTabsFound": {
+    "message": "Nu s-au găsit file cu sunet"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Nu există încărcare de file în această fereastră"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Nu s-au găsit file descărcate"
+  },
+  "offShort": {
+    "message": "Oprit"
+  },
+  "openFullSettings": {
+    "message": "Deschide setările complete"
+  },
+  "openOptions": {
+    "message": "Setări"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — setări"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — setări",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Setările nu au putut fi salvate. Detaliile sunt în consola extensiei."
+  },
+  "optionsSubtitle": {
+    "message": "Hibernare avansată a filelor pentru Firefox, cu un design care pune confidențialitatea pe primul loc."
+  },
+  "popupCommandsTab": {
+    "message": "Comenzi"
+  },
+  "popupStatusLoading": {
+    "message": "Se încarcă starea…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Descarcă toate filele"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Descarcă toate filele neprotejate"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Descarcă file în această fereastră"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Descarcă file în alte ferestre"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarcă toate filele neprotejate în această fereastră"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Descarcă file cu sunet în această fereastră"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Descarcă toate filele neprotejate în alte ferestre"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Secțiuni popup"
+  },
+  "privacyHeading": {
+    "message": "Confidențialitate"
+  },
+  "privacyNoAllSites": {
+    "message": "Fără permisiune de acces la toate site-urile."
+  },
+  "privacyNoContent": {
+    "message": "Fără acces la conținutul paginilor sau la datele site-urilor."
+  },
+  "privacyNoContentScripts": {
+    "message": "Fără scripturi de conținut și fără cod injectat în pagini."
+  },
+  "privacyNoHistory": {
+    "message": "Fără acces la istoricul browserului."
+  },
+  "privacyNoUrls": {
+    "message": "Fără acces la URL-uri, titlurile filelor sau pictogramele site-urilor."
+  },
+  "privacyParagraph1": {
+    "message": "Extensia folosește doar permisiunile minime pentru temporizatoare, meniuri contextuale și stocarea setărilor."
+  },
+  "privacyParagraph2": {
+    "message": "Lucrează cu starea tehnică a filelor și stochează doar setări, identificatori temporari ai filelor și marcaje de timp necesare pentru eliberarea filelor din memorie și protejarea lor."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Nu descărca filele folosite recent"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Numărul de file recente menținute încărcate"
+  },
+  "protectionCleared": {
+    "message": "Protecție eliminată"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Setări about:config recomandate"
+  },
+  "resetDefaults": {
+    "message": "Resetează la valorile implicite"
+  },
+  "settingsTab": {
+    "message": "Setări"
+  },
+  "showInContextMenu": {
+    "message": "Afișează în meniul contextual al filei"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Nu elibera din memorie filele din fereastra activă"
+  },
+  "skipAudibleTabs": {
+    "message": "Nu elibera din memorie filele cu sunet"
+  },
+  "skipPinnedTabs": {
+    "message": "Nu elibera din memorie filele fixate"
+  },
+  "skipPrivateTabs": {
+    "message": "Nu elibera din memorie filele private"
+  },
+  "startupHeading": {
+    "message": "Dezactivează încărcarea filelor inactive la pornirea browserului"
+  },
+  "startupIntroParagraph1": {
+    "message": "Dacă browserul restaurează multe ferestre și file la pornire, puteți dezactiva încărcarea filelor inactive la pornire folosind setările proprii ale browserului."
+  },
+  "startupIntroParagraph2": {
+    "message": "Astfel, filele inactive din fundal rămân pe bara de file, dar nu își încarcă conținutul până când le selectați."
+  },
+  "startupLoadingTab": {
+    "message": "Încărcare start"
+  },
+  "startupRulesHeading": {
+    "message": "Cum funcționează cu regulile extensiei"
+  },
+  "startupRulesParagraph1": {
+    "message": "Setările „Protecție împotriva eliberării din memorie” continuă să funcționeze pentru eliberarea automată și eliberarea manuală care respectă protecțiile după pornirea browserului."
+  },
+  "startupRulesParagraph2": {
+    "message": "Ele nu înlocuiesc restaurarea filelor la cerere, ci o completează în timpul utilizării normale a browserului."
+  },
+  "startupRulesParagraph3": {
+    "message": "Dacă browserul începe totuși să încarce file inactive la pornire, verificați aceste două preferințe din <code>about:config</code> și setările browserului pentru restaurarea sesiunii anterioare."
+  },
+  "statsDisabled": {
+    "message": "Eliberare automată din memorie: oprită, Limită: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Încărcate $loaded$, Eliberate din memorie $unloaded$, Protejate $protected$, Limită: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Verificarea filelor"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Încărcarea filelor rulează deja"
+  },
+  "tabLoadingCanceled": {
+    "message": "Încărcarea filelor a fost anulată"
+  },
+  "tabLoadingSection": {
+    "message": "Încărcarea filelor"
+  },
+  "tabUnloadingSection": {
+    "message": "Descărcarea filelor inactive"
+  },
+  "tabs100Label": {
+    "message": "100 file"
+  },
+  "tabs10Label": {
+    "message": "10 file"
+  },
+  "tabs150Label": {
+    "message": "150 file"
+  },
+  "tabs15Label": {
+    "message": "15 file"
+  },
+  "tabs200Label": {
+    "message": "200 file"
+  },
+  "tabs20Label": {
+    "message": "20 file"
+  },
+  "tabs300Label": {
+    "message": "300 file"
+  },
+  "tabs30Label": {
+    "message": "30 file"
+  },
+  "tabs400Label": {
+    "message": "400 file"
+  },
+  "tabs40Label": {
+    "message": "40 file"
+  },
+  "tabs500Label": {
+    "message": "500 file"
+  },
+  "tabs50Label": {
+    "message": "50 file"
+  },
+  "tabs600Label": {
+    "message": "600 file"
+  },
+  "tabs60Label": {
+    "message": "60 file"
+  },
+  "tabs700Label": {
+    "message": "700 file"
+  },
+  "tabs70Label": {
+    "message": "70 file"
+  },
+  "tabs80Label": {
+    "message": "80 file"
+  },
+  "tabs90Label": {
+    "message": "90 file"
+  },
+  "tabsCount": {
+    "message": "$count$ file",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Secțiuni de setări"
+  },
+  "time10Label": {
+    "message": "10 minute"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minute"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minut"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minute"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minute"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minute"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minute"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minute"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minute"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Descarcă file inactive în ferestre minimizate"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Descarcă file inactive când browserul nu este focalizat"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "De ce extensia nu poate schimba singură această opțiune"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Aceste preferințe aparțin setărilor interne de restaurare a sesiunii ale browserului."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "O WebExtension obișnuită nu poate schimba liber valorile din <code>about:config</code> și nu poate interveni înainte de pornirea mecanismului de restaurare a sesiunii al browserului."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "De aceea HiberTab nu afișează un comutator care nu ar putea schimba această setare."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Protecția reală înainte de încărcare trebuie activată manual în setările browserului. După pornirea browserului, extensia va continua să gestioneze eliberarea filelor din memorie după propriile reguli."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Descărcare după fereastră și focalizare"
+  },
+  "windowTabsProtection": {
+    "message": "Nu descărca file în această fereastră"
+  },
+  "windowTabsUnprotection": {
+    "message": "Permite descărcarea file în această fereastră"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Activează sunetul pentru file dezactivate sonor în această fereastră"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Nu s-a putut Activează sunetul pentru file dezactivate sonor: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Activează sunetul pentru file dezactivate sonor: $changed$, eșuate: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Activează sunetul pentru file dezactivate sonor: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Nu s-au găsit file dezactivate sonor în această fereastră"
+  },
+  "hotkeysTab": {
+    "message": "Taste rapide"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nume"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Scurtătură"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Nesetat"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Setările pentru scurtături nu sunt disponibile în acest browser."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Descarcă toate filele"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Descarcă toate filele neprotejate"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Descarcă file inactive în fereastra focalizată"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarcă file inactive neprotejate în fereastra focalizată"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Descarcă file cu sunet în fereastra focalizată"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Descarcă file inactive în alte ferestre"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Descarcă file inactive neprotejate în alte ferestre"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Încarcă toate filele în fereastra focalizată"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Anulează Încărcarea filelor în fereastra focalizată"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Dezactivează sunetul pentru file cu sunet în fereastra focalizată"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Activează sunetul pentru file dezactivate sonor în fereastra focalizată"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Comută protecția împotriva eliberării din memorie pentru această filă"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Comută Protecție împotriva descărcării filelor în fereastra focalizată"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Șterge Protecție împotriva descărcării filelor"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Deschideți HiberTab Setări"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Acțiuni"
+  },
+  "hotkeysChange": {
+    "message": "Schimbă"
+  },
+  "hotkeysClear": {
+    "message": "Șterge"
+  },
+  "hotkeysCancel": {
+    "message": "Anulează"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Apăsați o scurtătură nouă…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Scurtătura a fost salvată."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Scurtătura a fost ștearsă."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Editarea scurtăturilor nu este disponibilă în acest browser."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Nu s-a putut salva scurtătura. Încercați alta."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Apăsați o scurtătură cu Ctrl, Alt sau Command plus o altă tastă."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Schimbarea scurtăturii a fost anulată."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Comenzi"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Setări"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Comută Descarcă file inactive în ferestre minimizate"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Comută Încarcă file în fereastra focalizată"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Comută Nu descărca file"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Comută Nu descărca file cu sunet"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Comută Nu descărca file în fereastra activă"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Comută Nu descărca file"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Comută în meniul contextual al filei"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Comenzi — Scurtătură"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Setări — Scurtătură"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "File descărcate"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "De ce HiberTab nu face asta singur"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab descarcă file prin mecanismul integrat de discard al browserului."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox nu oferă WebExtensions un API oficial sigur pentru stilizarea filelor individuale din bara de file a browserului."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "De aceea, aspectul filelor descărcate trebuie configurat prin fișierul de temă personalizat userChrome.css al browserului, nu prin extensie."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Cum se activează userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Deschideți <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Găsește <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> și setează valoarea la <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Deschideți <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Găsește <code>Profile Folder</code> / <code>Dosar profil</code> și deschide acel dosar."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Creează un dosar numit <code>chrome</code> în dosarul profilului dacă nu există."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Creează un fișier numit <code>userChrome.css</code> în dosarul <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Lipește exemplul CSS de mai jos."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Repornește complet Firefox sau LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Căi macOS tipice"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Căi tipice către userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Cea mai sigură metodă rămâne să deschizi dosarul real al profilului din about:support, deoarece numele profilurilor diferă la fiecare instalare."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Exemplu CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Efectul favicon se aplică doar imaginii favicon. Nu aplică filtre întregii file."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Exemplu CSS pentru file descărcate"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Cum dezactivezi efectele de care nu ai nevoie"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Toate blocurile CSS sunt independente. Nu trebuie să le folosești pe toate."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Pentru a dezactiva un bloc, pune <code>/*</code> înaintea lui și <code>*/</code> după el. Pentru a-l activa din nou, elimină acești doi markeri de comentariu."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Nu activa simultan blocul favicon normal în tonuri de gri și blocul favicon opțional tonuri de gri + inversare. Alege un singur stil de favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Performanță"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Acest efect ar trebui să fie ieftin, deoarece filtrul este limitat la mica imagine favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Ordinea cu cost mai mic este: stilizează textul, adaugă semnul opțional de lună lângă favicon și aplică tonuri de gri doar pe favicon. Inversarea completă este mai bine să rămână opțională."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Evită blur, animații, umbre mari și filtre pe întreaga filă. Sunt mai costisitoare și nu sunt necesare aici."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Dacă ții sute de file deschise și vrei cea mai ușoară configurare, păstrează doar blocurile pentru stilul textului și al faviconului."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Limitare importantă"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css este o personalizare a profilului browserului, nu face parte din HiberTab. Actualizările Firefox sau LibreWolf pot schimba selectorii interni ai filelor, astfel că CSS-ul poate necesita ajustări mai târziu."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Viteza de încărcare a filelor"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Rapidă"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lentă"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab poate încărca automat filele descărcate în fereastra focalizată după o scurtă întârziere. Setarea vitezei de încărcare a filelor se aplică atât încărcării automate în fereastra focalizată, cât și comenzii manuale de încărcare: modul rapid trimite repede comenzi de reîncărcare în loturi, iar modul lent pornește filele mai atent și poate fi anulat înainte de pornirea filelor rămase."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab poate proteja filele fixate, filele cu sunet, filele din fereastra activă, filele folosite recent, filele protejate manual și filele private atunci când accesul la ferestre private este permis. Filele protejate de browser sunt întotdeauna respectate în modurile automate și blânde."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Comenzile manuale pot descărca sau încărca file în fereastra curentă, în alte ferestre sau în toate ferestrele. Comenzile audio pot descărca file audibile, pot opri sunetul filelor audibile sau pot reporni sunetul filelor dezactivate din fereastra curentă. Scurtăturile pot rula comenzi și pot comuta setări selectate fără a deschide popupul."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popupul are filele Comenzi și Setări pentru acțiuni rapide și opțiuni folosite frecvent. Pagina completă de setări conține filele Setări, Scurtături, Încărcare la pornire, Vizualizare file descărcate și Informații. Intrarea HiberTab din meniul contextual al filelor browserului poate fi afișată sau ascunsă, iar pagina de vizualizare a filelor descărcate explică stilizarea prin userChrome.css."
+  }
+}

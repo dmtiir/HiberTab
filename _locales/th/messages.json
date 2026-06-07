@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "สิ่งที่ต้องเปิดใน about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "เปิด <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "ค้นหา <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> แล้วตั้งค่าเป็น <code>true</code> หากต้องการให้แท็บที่ปักหมุดถูกกู้คืนตามต้องการด้วย"
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "ค้นหา <code>browser.sessionstore.restore_on_demand</code> แล้วตั้งค่าเป็น <code>true</code>"
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "ไม่สามารถ ปิดเสียง แท็บที่มีเสียง: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "ปิดเสียง แท็บที่มีเสียง: $changed$, ล้มเหลว: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "ปิดเสียง แท็บที่มีเสียง: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "ยกเลิกโหลดแท็บอัตโนมัติตามเวลา"
+  },
+  "autoDiscardSection": {
+    "message": "ยกเลิกโหลดแท็บอัตโนมัติ"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "โหลด แท็บ ในหน้าต่างที่โฟกัส"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "เวลาที่เบราว์เซอร์ไม่ใช้งานก่อนยกเลิกโหลด"
+  },
+  "checkPeriodMinutes": {
+    "message": "ความถี่ในการตรวจสอบแท็บ"
+  },
+  "checkTabsSection": {
+    "message": "การตรวจสอบแท็บ"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "ยกเลิก การโหลดแท็บ ในหน้าต่างนี้"
+  },
+  "contextClearAllProtections": {
+    "message": "ล้างการป้องกันการยกเลิกโหลดจากทุกแท็บ"
+  },
+  "contextDiscardAllInactive": {
+    "message": "ยกเลิกโหลดแท็บที่ไม่ใช้งานทั้งหมด"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "ยกเลิกโหลดแท็บที่ไม่ใช้งานและไม่ถูกป้องกันทั้งหมด"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งาน ในหน้าต่างนี้"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "ยกเลิกโหลดแท็บที่ไม่ใช้งานในหน้าต่างอื่น"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งานและไม่ป้องกัน ในหน้าต่างนี้"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่มีเสียง ในหน้าต่างนี้"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งานและไม่ป้องกัน ในหน้าต่างอื่น"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "โหลด แท็บทั้งหมด ในหน้าต่างนี้"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "ปิดเสียง แท็บที่มีเสียง ในหน้าต่างนี้"
+  },
+  "contextSettingTurnOff": {
+    "message": "ปิด"
+  },
+  "contextSettingTurnOn": {
+    "message": "เปิด"
+  },
+  "contextSettings": {
+    "message": "การตั้งค่า…"
+  },
+  "contextToggleTabProtection": {
+    "message": "สลับการป้องกันแท็บนี้"
+  },
+  "currentTabProtection": {
+    "message": "ไม่ยกเลิกโหลดแท็บนี้"
+  },
+  "currentTabUnprotection": {
+    "message": "อนุญาตให้ยกเลิกโหลดแท็บนี้"
+  },
+  "discardAfterMinutes": {
+    "message": "เวลาที่เก็บแท็บไว้ในหน่วยความจำ"
+  },
+  "discardProtectionSection": {
+    "message": "การป้องกันการยกเลิกโหลดแท็บ"
+  },
+  "discardedCount": {
+    "message": "ยกเลิกโหลดแล้ว: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "เสร็จสิ้น"
+  },
+  "errorDetails": {
+    "message": "เกิดข้อผิดพลาด รายละเอียดอยู่ในคอนโซลของส่วนขยาย"
+  },
+  "extensionDescription": {
+    "message": "การไฮเบอร์เนตแท็บขั้นสูงสำหรับ Firefox พร้อมการออกแบบที่ให้ความสำคัญกับความเป็นส่วนตัว"
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "ข้อมูลทั่วไป"
+  },
+  "generalInfoParagraph1": {
+    "message": "การไฮเบอร์เนตแท็บขั้นสูงสำหรับ Firefox พร้อมการออกแบบที่ให้ความสำคัญกับความเป็นส่วนตัว"
+  },
+  "generalInfoParagraph2": {
+    "message": "ส่วนขยายใช้กลไกการยกเลิกโหลดแท็บในตัวของเบราว์เซอร์: แท็บไม่ได้ถูกปิด แต่ยังอยู่บนแถบแท็บและจะโหลดใหม่เมื่อคุณกลับไปที่แท็บนั้น"
+  },
+  "howItWorksAutoParagraph": {
+    "message": "การยกเลิกโหลดแท็บอัตโนมัติตามเวลาจะยกเลิกโหลดแท็บที่ไม่ใช้งานนานกว่าระยะเวลาที่เลือกไว้สำหรับเก็บแท็บในหน่วยความจำ"
+  },
+  "howItWorksCheckParagraph": {
+    "message": "การยกเลิกโหลดแท็บจริงจะเกิดขึ้นในการตรวจสอบแท็บอัตโนมัติครั้งถัดไป"
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "การป้องกันแท็บจะป้องกันการยกเลิกโหลดแท็บนั้นทั้งแบบอัตโนมัติและแบบสั่งเองในระหว่างเซสชันเบราว์เซอร์ปัจจุบัน"
+  },
+  "howItWorksHeading": {
+    "message": "โหมดหลัก"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "ขีดจำกัดแท็บในหน่วยความจำจะนับแท็บที่โหลดอยู่ในขณะนั้น และยกเลิกโหลดแท็บที่ไม่ใช้งานเก่าหากจำนวนแท็บที่โหลดเกินขีดจำกัดที่เลือกไว้"
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "ความถี่ในการตรวจสอบแท็บมีผลทั้งต่อการยกเลิกโหลดแท็บอัตโนมัติตามเวลาและขีดจำกัดแท็บที่โหลดแล้ว"
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "ช่วงเวลาที่สั้นกว่าทำให้ส่วนขยายตอบสนองเร็วขึ้น ส่วนช่วงเวลาที่ยาวกว่าทำให้การตรวจสอบเบื้องหลังเกิดขึ้นไม่บ่อย"
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "หากเบราว์เซอร์อนุญาตให้ส่วนขยายทำงานในหน้าต่างส่วนตัว การตั้งค่า “ไม่ยกเลิกโหลดแท็บส่วนตัว” จะปรากฏขึ้น"
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "หากไม่อนุญาตให้เข้าถึงหน้าต่างส่วนตัว ส่วนขยายจะไม่สามารถเห็นหรือจัดการแท็บส่วนตัวได้ และจะซ่อนการตั้งค่านี้จากอินเทอร์เฟซ"
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "แท็บที่ใช้งานอยู่และแท็บที่ได้รับการป้องกันจะถูกนับในขีดจำกัด แต่จะไม่ถูกยกเลิกโหลด"
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "กฎการป้องกันมีความสำคัญเหนือขีดจำกัดแท็บที่โหลดอยู่ หากจำนวนแท็บที่โหลดและได้รับการป้องกันมากกว่าขีดจำกัดที่เลือก อาจมีแท็บที่ยังคงโหลดอยู่มากกว่าค่าขีดจำกัด"
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "การป้องกันนี้จะคงอยู่เมื่อเปิดหรือปิดโหมดของส่วนขยาย แต่จะรีเซ็ตเมื่อรีสตาร์ทเบราว์เซอร์"
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "การยกเลิกโหลดตามหน้าต่างและโฟกัสสามารถยกเลิกโหลดแท็บที่ไม่ใช้งานจากหน้าต่างที่ย่อไว้ และหลังจากที่เบราว์เซอร์ไม่ได้โฟกัสตามเวลาที่เลือก"
+  },
+  "infoMessagePrefix": {
+    "message": "ข้อมูล:"
+  },
+  "infoTab": {
+    "message": "ข้อมูล"
+  },
+  "interfaceSection": {
+    "message": "อินเทอร์เฟซ"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "ส่วนขยายไม่สามารถยกเลิกโหลดแท็บที่ใช้งานอยู่ของหน้าต่างได้ หากเปิดหลายหน้าต่าง แต่ละหน้าต่างจะมีแท็บที่ใช้งานอยู่ของตัวเอง และแท็บนั้นอาจยังคงโหลดอยู่"
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "หากแท็บถูกเบราว์เซอร์หรือส่วนขยายอื่นทำเครื่องหมายว่าป้องกันการยกเลิกโหลดอัตโนมัติ HiberTab จะข้ามแท็บนั้นเสมอในโหมดอัตโนมัติและโหมดนุ่มนวล"
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "ไม่มีการตั้งค่าแยกสำหรับเรื่องนี้: เครื่องหมายทางเทคนิคนี้ถูกมองว่าเป็นการป้องกันแท็บ คำสั่งด้วยตนเองแบบเข้มงวดยังคงเป็นการกระทำบังคับที่ผู้ใช้เลือกอย่างชัดเจน"
+  },
+  "limitationsHeading": {
+    "message": "ข้อจำกัด"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "ส่วนขยายไม่อ่านเนื้อหาหน้าเว็บและไม่ตรวจสอบช่องฟอร์ม: หากเบราว์เซอร์ปฏิเสธการยกเลิกโหลดแท็บ ส่วนขยายจะจำเฉพาะตัวระบุทางเทคนิคของแท็บ และจะไม่ลองอีกจนกว่าคุณจะกลับไปที่แท็บนั้น ปิดแท็บ หรือรีสตาร์ทเบราว์เซอร์"
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "ส่วนขยายไม่จำกัดหน่วยความจำเป็นเมกะไบต์ แต่ทำงานด้วยกฎที่เข้าใจง่าย: เวลาที่เก็บแท็บในหน่วยความจำและขีดจำกัดแท็บที่โหลดแล้ว"
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "ส่วนขยายไม่แสดงรายการแท็บที่ได้รับการป้องกันพร้อมที่อยู่หรือชื่อ เพราะไม่ได้อ่าน URL หรือชื่อแท็บ"
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "แทนที่จะทำเช่นนั้น ส่วนขยายจะแสดงจำนวนแท็บที่ได้รับการป้องกัน และมีคำสั่งสำหรับป้องกันแท็บหรือล้างการป้องกันจากทุกแท็บ"
+  },
+  "limitationsRejectedParagraph": {
+    "message": "บางแท็บอาจปฏิเสธการยกเลิกโหลดหากเบราว์เซอร์เห็นว่าไม่ปลอดภัย เช่น เพราะ beforeunload ข้อมูลที่ยังไม่ได้บันทึก หรือพฤติกรรมพิเศษของหน้าเว็บ"
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "สิ่งนี้ใช้กับหน้าต่างที่ย่อไว้หรือไม่ได้โฟกัสด้วย: HiberTab สามารถยกเลิกโหลดแท็บที่ไม่ใช้งานได้ แต่เบราว์เซอร์ไม่อนุญาตให้ยกเลิกโหลดแท็บที่ใช้งานของหน้าต่างนั้น"
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "ยกเลิกการโหลดแท็บแล้ว — เริ่มแล้ว: $started$, ล้มเหลว: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "ยกเลิกการโหลดแท็บแล้ว — เริ่มแล้ว: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "ไม่สามารถ การโหลดแท็บ: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "การโหลดแท็บ — เริ่มแล้ว: $started$, ล้มเหลว: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "การโหลดแท็บ — เริ่มแล้ว: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "หากเรียกใช้คำสั่งจากเมนูบริบทของแท็บ แท็บที่เปิดเมนูนั้นจะยังคงโหลดอยู่ด้วย"
+  },
+  "manualDiscardHeading": {
+    "message": "การควบคุมด้วยตนเอง"
+  },
+  "manualHardParagraph": {
+    "message": "คำสั่ง “ยกเลิกโหลดแท็บที่ไม่ใช้งานทั้งหมด” เป็นคำสั่งยกเลิกโหลดแท็บด้วยตนเองแบบเข้มงวด: สามารถยกเลิกโหลดแท็บที่ปักหมุด แท็บที่มีเสียง และแท็บที่เบราว์เซอร์ทำเครื่องหมายว่าป้องกันการยกเลิกโหลดอัตโนมัติ หากเบราว์เซอร์อนุญาต"
+  },
+  "manualHardSkipsParagraph": {
+    "message": "อย่างไรก็ตาม คำสั่งนี้จะไม่แตะต้องแท็บที่ใช้งานอยู่ แท็บที่ถูกยกเลิกโหลดแล้ว แท็บส่วนตัวเมื่อปิดการยกเลิกโหลดแท็บส่วนตัว แท็บที่ป้องกันด้วยตนเอง หรือแท็บที่เบราว์เซอร์เคยปฏิเสธไม่ให้ยกเลิกโหลด"
+  },
+  "manualSoftParagraph": {
+    "message": "คำสั่ง “ยกเลิกโหลดแท็บที่ไม่ใช้งานและไม่ถูกป้องกันทั้งหมด” เป็นคำสั่งยกเลิกโหลดแท็บด้วยตนเองแบบนุ่มนวล: ยังเคารพการตั้งค่า “การป้องกันการยกเลิกโหลดแท็บ” และจะข้ามแท็บที่เบราว์เซอร์หรือส่วนขยายอื่นทำเครื่องหมายว่าป้องกันการยกเลิกโหลดอัตโนมัติเสมอ"
+  },
+  "maxLoadedTabsLimit": {
+    "message": "ขีดจำกัดแท็บที่โหลดแล้ว"
+  },
+  "memoryTabsLimitSection": {
+    "message": "ขีดจำกัดแท็บในหน่วยความจำ"
+  },
+  "noAudibleTabsFound": {
+    "message": "ไม่พบแท็บที่มีเสียง"
+  },
+  "noTabLoadingInWindow": {
+    "message": "ไม่มีการโหลดแท็บในหน้าต่างนี้"
+  },
+  "noUnloadedTabsFound": {
+    "message": "ไม่พบแท็บที่ยกเลิกโหลด"
+  },
+  "offShort": {
+    "message": "ปิด"
+  },
+  "openFullSettings": {
+    "message": "เปิดการตั้งค่าเต็ม"
+  },
+  "openOptions": {
+    "message": "การตั้งค่า"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — การตั้งค่า"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — การตั้งค่า",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "ไม่สามารถบันทึกการตั้งค่าได้ รายละเอียดอยู่ในคอนโซลของส่วนขยาย"
+  },
+  "optionsSubtitle": {
+    "message": "การไฮเบอร์เนตแท็บขั้นสูงสำหรับ Firefox พร้อมการออกแบบที่ให้ความสำคัญกับความเป็นส่วนตัว"
+  },
+  "popupCommandsTab": {
+    "message": "คำสั่ง"
+  },
+  "popupStatusLoading": {
+    "message": "กำลังโหลดสถานะ…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "ยกเลิกโหลด แท็บทั้งหมด"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ป้องกันทั้งหมด"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "ยกเลิกโหลด แท็บ ในหน้าต่างนี้"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "ยกเลิกโหลด แท็บ ในหน้าต่างอื่น"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ป้องกันทั้งหมด ในหน้าต่างนี้"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่มีเสียง ในหน้าต่างนี้"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ป้องกันทั้งหมด ในหน้าต่างอื่น"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "ส่วนของป๊อปอัป"
+  },
+  "privacyHeading": {
+    "message": "ความเป็นส่วนตัว"
+  },
+  "privacyNoAllSites": {
+    "message": "ไม่มีสิทธิ์เข้าถึงทุกเว็บไซต์"
+  },
+  "privacyNoContent": {
+    "message": "ไม่เข้าถึงเนื้อหาหน้าเว็บหรือข้อมูลเว็บไซต์"
+  },
+  "privacyNoContentScripts": {
+    "message": "ไม่มี content scripts และไม่มีโค้ดที่ฉีดเข้าไปในหน้าเว็บ"
+  },
+  "privacyNoHistory": {
+    "message": "ไม่เข้าถึงประวัติเบราว์เซอร์"
+  },
+  "privacyNoUrls": {
+    "message": "ไม่เข้าถึง URL ชื่อแท็บ หรือไอคอนเว็บไซต์"
+  },
+  "privacyParagraph1": {
+    "message": "ส่วนขยายใช้เฉพาะสิทธิ์ขั้นต่ำสำหรับตัวจับเวลา เมนูบริบท และการจัดเก็บการตั้งค่า"
+  },
+  "privacyParagraph2": {
+    "message": "ส่วนขยายทำงานกับสถานะทางเทคนิคของแท็บ และเก็บเฉพาะการตั้งค่า ตัวระบุแท็บชั่วคราว และเวลาที่จำเป็นสำหรับการยกเลิกโหลดและป้องกันแท็บ"
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "ไม่ยกเลิกการโหลดแท็บที่ใช้ล่าสุด"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "จำนวนแท็บล่าสุดที่ให้คงโหลดไว้"
+  },
+  "protectionCleared": {
+    "message": "ล้างการป้องกันแล้ว"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "การตั้งค่า about:config ที่แนะนำ"
+  },
+  "resetDefaults": {
+    "message": "รีเซ็ตเป็นค่าเริ่มต้น"
+  },
+  "settingsTab": {
+    "message": "การตั้งค่า"
+  },
+  "showInContextMenu": {
+    "message": "แสดงในเมนูบริบทของแท็บ"
+  },
+  "skipActiveWindowTabs": {
+    "message": "อย่าปลดแท็บในหน้าต่างที่ใช้งานอยู่ออกจากหน่วยความจำ"
+  },
+  "skipAudibleTabs": {
+    "message": "ไม่ยกเลิกโหลดแท็บที่มีเสียง"
+  },
+  "skipPinnedTabs": {
+    "message": "ไม่ยกเลิกโหลดแท็บที่ปักหมุด"
+  },
+  "skipPrivateTabs": {
+    "message": "ไม่ยกเลิกโหลดแท็บส่วนตัว"
+  },
+  "startupHeading": {
+    "message": "ปิดการโหลดแท็บที่ไม่ใช้งานเมื่อเริ่มต้นเบราว์เซอร์"
+  },
+  "startupIntroParagraph1": {
+    "message": "หากเบราว์เซอร์กู้คืนหน้าต่างและแท็บจำนวนมากเมื่อเริ่มต้น คุณสามารถปิดการโหลดแท็บที่ไม่ใช้งานเมื่อเริ่มต้นได้ด้วยการตั้งค่าของเบราว์เซอร์เอง"
+  },
+  "startupIntroParagraph2": {
+    "message": "จากนั้นแท็บที่ไม่ใช้งานในพื้นหลังจะยังอยู่บนแถบแท็บ แต่จะไม่โหลดเนื้อหาจนกว่าคุณจะเลือกแท็บนั้น"
+  },
+  "startupLoadingTab": {
+    "message": "โหลดตอนเริ่ม"
+  },
+  "startupRulesHeading": {
+    "message": "สิ่งนี้ทำงานร่วมกับกฎของส่วนขยายอย่างไร"
+  },
+  "startupRulesParagraph1": {
+    "message": "การตั้งค่า “การป้องกันการยกเลิกโหลดแท็บ” ยังคงทำงานสำหรับการยกเลิกโหลดแท็บอัตโนมัติและการยกเลิกโหลดแท็บด้วยตนเองแบบนุ่มนวลหลังจากเบราว์เซอร์เริ่มแล้ว"
+  },
+  "startupRulesParagraph2": {
+    "message": "การตั้งค่านี้ไม่ได้แทนที่การกู้คืนแท็บตามต้องการ แต่เสริมการทำงานนั้นระหว่างการใช้งานเบราว์เซอร์ตามปกติ"
+  },
+  "startupRulesParagraph3": {
+    "message": "หากเบราว์เซอร์ยังคงโหลดแท็บที่ไม่ใช้งานเมื่อเริ่มต้น ให้ตรวจสอบค่ากำหนด <code>about:config</code> สองรายการนี้และการตั้งค่าการกู้คืนเซสชันก่อนหน้าของเบราว์เซอร์"
+  },
+  "statsDisabled": {
+    "message": "การยกเลิกโหลดอัตโนมัติ: ปิด, ขีดจำกัด: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "โหลดแล้ว $loaded$, ยกเลิกโหลดแล้ว $unloaded$, ป้องกัน $protected$, ขีดจำกัด: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "การตรวจสอบแท็บ"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "การโหลดแท็บกำลังทำงานอยู่แล้ว"
+  },
+  "tabLoadingCanceled": {
+    "message": "ยกเลิกการโหลดแท็บแล้ว"
+  },
+  "tabLoadingSection": {
+    "message": "การโหลดแท็บ"
+  },
+  "tabUnloadingSection": {
+    "message": "การยกเลิกโหลดแท็บที่ไม่ใช้งาน"
+  },
+  "tabs100Label": {
+    "message": "100 แท็บ"
+  },
+  "tabs10Label": {
+    "message": "10 แท็บ"
+  },
+  "tabs150Label": {
+    "message": "150 แท็บ"
+  },
+  "tabs15Label": {
+    "message": "15 แท็บ"
+  },
+  "tabs200Label": {
+    "message": "200 แท็บ"
+  },
+  "tabs20Label": {
+    "message": "20 แท็บ"
+  },
+  "tabs300Label": {
+    "message": "300 แท็บ"
+  },
+  "tabs30Label": {
+    "message": "30 แท็บ"
+  },
+  "tabs400Label": {
+    "message": "400 แท็บ"
+  },
+  "tabs40Label": {
+    "message": "40 แท็บ"
+  },
+  "tabs500Label": {
+    "message": "500 แท็บ"
+  },
+  "tabs50Label": {
+    "message": "50 แท็บ"
+  },
+  "tabs600Label": {
+    "message": "600 แท็บ"
+  },
+  "tabs60Label": {
+    "message": "60 แท็บ"
+  },
+  "tabs700Label": {
+    "message": "700 แท็บ"
+  },
+  "tabs70Label": {
+    "message": "70 แท็บ"
+  },
+  "tabs80Label": {
+    "message": "80 แท็บ"
+  },
+  "tabs90Label": {
+    "message": "90 แท็บ"
+  },
+  "tabsCount": {
+    "message": "$count$ แท็บ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "ส่วนการตั้งค่า"
+  },
+  "time10Label": {
+    "message": "10 นาที"
+  },
+  "time10Menu": {
+    "message": "10 นาที"
+  },
+  "time15Label": {
+    "message": "15 นาที"
+  },
+  "time15Menu": {
+    "message": "15 นาที"
+  },
+  "time1Label": {
+    "message": "1 นาที"
+  },
+  "time1Menu": {
+    "message": "1 นาที"
+  },
+  "time20Label": {
+    "message": "20 นาที"
+  },
+  "time20Menu": {
+    "message": "20 นาที"
+  },
+  "time2Label": {
+    "message": "2 นาที"
+  },
+  "time2Menu": {
+    "message": "2 นาที"
+  },
+  "time30Label": {
+    "message": "30 นาที"
+  },
+  "time30Menu": {
+    "message": "30 นาที"
+  },
+  "time5Label": {
+    "message": "5 นาที"
+  },
+  "time5Menu": {
+    "message": "5 นาที"
+  },
+  "time60Label": {
+    "message": "60 นาที"
+  },
+  "time60Menu": {
+    "message": "60 นาที"
+  },
+  "timeHalfLabel": {
+    "message": "0.5 นาที"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 นาที"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งาน ในหน้าต่างที่ย่อไว้"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งาน เมื่อเบราว์เซอร์ไม่ได้โฟกัส"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "ทำไมส่วนขยายจึงไม่สามารถเปลี่ยนค่านี้เองได้"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "ค่ากำหนดเหล่านี้เป็นส่วนหนึ่งของการตั้งค่าการกู้คืนเซสชันภายในของเบราว์เซอร์"
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "WebExtension ทั่วไปไม่สามารถเปลี่ยนค่า <code>about:config</code> ได้อย่างอิสระ และไม่สามารถแทรกแซงก่อนที่กลไกกู้คืนเซสชันของเบราว์เซอร์จะเริ่มทำงาน"
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "ดังนั้น HiberTab จึงไม่แสดงสวิตช์ที่ไม่สามารถเปลี่ยนการตั้งค่านี้ได้จริง"
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "การป้องกันจริงก่อนการโหลดต้องเปิดด้วยตนเองในการตั้งค่าเบราว์เซอร์ หลังจากเบราว์เซอร์เริ่มทำงานแล้ว ส่วนขยายจะจัดการการยกเลิกโหลดแท็บตามกฎของตัวเองต่อไป"
+  },
+  "windowFocusUnloadSection": {
+    "message": "การยกเลิกโหลดตามหน้าต่างและโฟกัส"
+  },
+  "windowTabsProtection": {
+    "message": "อย่ายกเลิกโหลด แท็บ ในหน้าต่างนี้"
+  },
+  "windowTabsUnprotection": {
+    "message": "อนุญาตให้ยกเลิกโหลด แท็บ ในหน้าต่างนี้"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "เปิดเสียง แท็บที่ปิดเสียง ในหน้าต่างนี้"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "ไม่สามารถ เปิดเสียง แท็บที่ปิดเสียง: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "เปิดเสียง แท็บที่ปิดเสียง: $changed$, ล้มเหลว: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "เปิดเสียง แท็บที่ปิดเสียง: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "ไม่พบแท็บที่ปิดเสียงในหน้าต่างนี้"
+  },
+  "hotkeysTab": {
+    "message": "ปุ่มลัด"
+  },
+  "hotkeysCommandColumn": {
+    "message": "ชื่อ"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "ปุ่มลัด"
+  },
+  "hotkeysNoShortcut": {
+    "message": "ยังไม่ได้ตั้งค่า"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "การตั้งค่าปุ่มลัดไม่พร้อมใช้งานในเบราว์เซอร์นี้"
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "ยกเลิกโหลด แท็บทั้งหมด"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ป้องกันทั้งหมด"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งาน ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งานและไม่ป้องกัน ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "ยกเลิกโหลด แท็บที่มีเสียง ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งาน ในหน้าต่างอื่น"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "ยกเลิกโหลด แท็บที่ไม่ใช้งานและไม่ป้องกัน ในหน้าต่างอื่น"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "โหลด แท็บทั้งหมด ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "ยกเลิก การโหลดแท็บ ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "ปิดเสียง แท็บที่มีเสียง ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "เปิดเสียง แท็บที่ปิดเสียง ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "สลับการป้องกันการยกเลิกโหลดสำหรับแท็บนี้"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "สลับ การป้องกันการยกเลิกโหลดแท็บ ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "ล้าง การป้องกันการยกเลิกโหลดแท็บ"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "เปิด HiberTab การตั้งค่า"
+  },
+  "hotkeysActionsColumn": {
+    "message": "การกระทำ"
+  },
+  "hotkeysChange": {
+    "message": "เปลี่ยน"
+  },
+  "hotkeysClear": {
+    "message": "ล้าง"
+  },
+  "hotkeysCancel": {
+    "message": "ยกเลิก"
+  },
+  "hotkeysPressShortcut": {
+    "message": "กดปุ่มลัดใหม่…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "บันทึกปุ่มลัดแล้ว"
+  },
+  "hotkeysShortcutCleared": {
+    "message": "ล้างปุ่มลัดแล้ว"
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "การแก้ไขปุ่มลัดไม่พร้อมใช้งานในเบราว์เซอร์นี้"
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "บันทึกปุ่มลัดไม่ได้ ลองปุ่มลัดอื่น"
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "กดปุ่มลัดด้วย Ctrl, Alt หรือ Command พร้อมปุ่มอื่น"
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "ยกเลิกการเปลี่ยนปุ่มลัดแล้ว"
+  },
+  "hotkeysCommandsGroup": {
+    "message": "คำสั่ง"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "การตั้งค่า"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "สลับ ยกเลิกโหลด แท็บที่ไม่ใช้งาน ในหน้าต่างที่ย่อไว้"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "สลับ โหลด แท็บ ในหน้าต่างที่โฟกัส"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "สลับ อย่ายกเลิกโหลด แท็บ"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "สลับ อย่ายกเลิกโหลด แท็บที่มีเสียง"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "สลับ อย่ายกเลิกโหลด แท็บ ในหน้าต่างที่ใช้งาน"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "สลับ อย่ายกเลิกโหลด แท็บ"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "สลับ ในเมนูบริบทของแท็บ"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "คำสั่ง — ปุ่มลัด"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "การตั้งค่า — ปุ่มลัด"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "แท็บที่ยกเลิกโหลด"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "ทำไม HiberTab จึงไม่ทำสิ่งนี้เอง"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab unload แท็บผ่านกลไก discard ในตัวของเบราว์เซอร์"
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox ไม่ได้ให้ API ทางการที่ปลอดภัยแก่ WebExtensions สำหรับปรับสไตล์แท็บแต่ละแท็บในแถบแท็บของเบราว์เซอร์"
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "ดังนั้นรูปลักษณ์ของแท็บที่ unload แล้วต้องตั้งค่าผ่านไฟล์ธีมกำหนดเอง userChrome.css ของเบราว์เซอร์ ไม่ใช่ผ่านส่วนขยาย"
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "วิธีเปิดใช้ userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "เปิด <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "ค้นหา <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> แล้วตั้งค่าเป็น <code>true</code>"
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "เปิด <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "หา <code>Profile Folder</code> / <code>โฟลเดอร์โปรไฟล์</code> แล้วเปิดโฟลเดอร์นั้น"
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "สร้างโฟลเดอร์ชื่อ <code>chrome</code> ภายในโฟลเดอร์โปรไฟล์ หากยังไม่มี"
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "สร้างไฟล์ชื่อ <code>userChrome.css</code> ภายในโฟลเดอร์ <code>chrome</code>"
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "วางตัวอย่าง CSS ด้านล่าง"
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "รีสตาร์ท Firefox หรือ LibreWolf ทั้งหมด"
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "พาธ macOS ทั่วไป"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "พาธ userChrome.css ทั่วไป"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "วิธีที่ปลอดภัยที่สุดยังคงเป็นการเปิดโฟลเดอร์โปรไฟล์จริงจาก about:support เพราะชื่อโปรไฟล์ต่างกันในแต่ละการติดตั้ง"
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "ตัวอย่าง CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "เอฟเฟกต์ favicon จะใช้กับภาพ favicon เท่านั้น ไม่ได้ใช้ฟิลเตอร์กับทั้งแท็บ"
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "ตัวอย่าง CSS สำหรับแท็บที่ unload แล้ว"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "วิธีปิดเอฟเฟกต์ที่ไม่ต้องการ"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "บล็อก CSS ทั้งหมดเป็นอิสระต่อกัน ไม่จำเป็นต้องใช้ทั้งหมด"
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "หากต้องการปิดบล็อก ให้ใส่ <code>/*</code> ก่อนบล็อก และ <code>*/</code> หลังบล็อก หากต้องการเปิดอีกครั้ง ให้ลบเครื่องหมายคอมเมนต์สองตัวนี้"
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "อย่าเปิดใช้บล็อก favicon grayscale ปกติพร้อมกับบล็อก favicon grayscale + invert แบบเลือกได้ในเวลาเดียวกัน ให้เลือกสไตล์ favicon เพียงแบบเดียว"
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "ประสิทธิภาพ"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "เอฟเฟกต์นี้ควรมีค่าใช้จ่ายต่ำ เพราะฟิลเตอร์จำกัดอยู่ที่ภาพ favicon ขนาดเล็ก"
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "ลำดับที่ใช้ทรัพยากรน้อยกว่าคือ: ปรับสไตล์ข้อความ เพิ่มสัญลักษณ์ดวงจันทร์แบบเลือกได้ข้าง favicon และใช้ grayscale เฉพาะกับ favicon การ invert เต็มรูปแบบควรเก็บไว้เป็นตัวเลือก"
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "หลีกเลี่ยง blur, animation, เงาขนาดใหญ่ และฟิลเตอร์ทั้งแท็บ สิ่งเหล่านี้มีค่าใช้จ่ายสูงกว่าและไม่จำเป็นที่นี่"
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "ถ้าคุณเปิดแท็บหลายร้อยแท็บและต้องการการตั้งค่าที่เบาที่สุด ให้คงไว้เฉพาะบล็อกสไตล์ข้อความและสไตล์ favicon"
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "ข้อจำกัดสำคัญ"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css เป็นการปรับแต่งโปรไฟล์ของเบราว์เซอร์ ไม่ใช่ส่วนหนึ่งของ HiberTab การอัปเดต Firefox หรือ LibreWolf อาจเปลี่ยน selector ภายในของแท็บ ดังนั้น CSS อาจต้องปรับแก้ภายหลัง"
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "ความเร็วในการโหลดแท็บ"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "เร็ว"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "ช้า"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab สามารถโหลดแท็บที่ถูกยกเลิกการโหลดในหน้าต่างที่กำลังโฟกัสโดยอัตโนมัติหลังจากหน่วงเวลาสั้น ๆ การตั้งค่าความเร็วการโหลดแท็บใช้กับทั้งการโหลดอัตโนมัติของหน้าต่างที่โฟกัสและคำสั่งโหลดด้วยตนเอง: โหมดเร็วจะส่งคำสั่งโหลดซ้ำเป็นชุดอย่างรวดเร็ว ส่วนโหมดช้าจะเริ่มแท็บอย่างระมัดระวังมากขึ้นและสามารถยกเลิกได้ก่อนที่แท็บที่เหลือจะเริ่มทำงาน"
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab สามารถป้องกันแท็บที่ปักหมุด แท็บที่มีเสียง แท็บในหน้าต่างที่ใช้งานอยู่ แท็บที่ใช้ล่าสุด แท็บที่ป้องกันด้วยตนเอง และแท็บส่วนตัวเมื่ออนุญาตให้เข้าถึงหน้าต่างส่วนตัว แท็บที่เบราว์เซอร์ป้องกันไว้จะได้รับการเคารพเสมอในโหมดอัตโนมัติและโหมดแบบนุ่มนวล"
+  },
+  "infoManualControlsParagraph": {
+    "message": "การควบคุมด้วยตนเองสามารถยกเลิกการโหลดหรือโหลดแท็บในหน้าต่างปัจจุบัน หน้าต่างอื่น หรือทุกหน้าต่าง คำสั่งเสียงสามารถยกเลิกการโหลดแท็บที่มีเสียง ปิดเสียงแท็บที่มีเสียง หรือเปิดเสียงแท็บที่ถูกปิดเสียงในหน้าต่างปัจจุบัน ปุ่มลัดสามารถเรียกใช้คำสั่งและสลับการตั้งค่าที่เลือกได้โดยไม่ต้องเปิดป๊อปอัป"
+  },
+  "infoInterfaceParagraph": {
+    "message": "ป๊อปอัปมีแท็บคำสั่งและการตั้งค่าสำหรับการทำงานด่วนและตัวเลือกที่ใช้บ่อย หน้าการตั้งค่าเต็มมีแท็บการตั้งค่า ปุ่มลัด การโหลดเมื่อเริ่มต้น มุมมองแท็บที่ถูกยกเลิกการโหลด และข้อมูล รายการ HiberTab ในเมนูบริบทของแท็บเบราว์เซอร์สามารถแสดงหรือซ่อนได้ และหน้ามุมมองแท็บที่ถูกยกเลิกการโหลดอธิบายวิธีจัดรูปแบบด้วย userChrome.css"
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Co zapnout v about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Otevřete <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Najděte <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> a nastavte hodnotu na <code>true</code>, pokud chcete, aby se připnuté panely také obnovovaly na vyžádání."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Najděte <code>browser.sessionstore.restore_on_demand</code> a nastavte hodnotu na <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Nepodařilo se Ztlumit panely se zvukem: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Ztlumit panely se zvukem: $changed$, selhalo: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Ztlumit panely se zvukem: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatické uvolňování z paměti podle času"
+  },
+  "autoDiscardSection": {
+    "message": "Automatické uvolňování z paměti"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Načíst panely v aktivním okně"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Doba neaktivity prohlížeče před uspáním"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frekvence kontroly panelů"
+  },
+  "checkTabsSection": {
+    "message": "Kontrola panelů"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Zrušit Načítání panelů v tomto okně"
+  },
+  "contextClearAllProtections": {
+    "message": "Odstranit ochranu před uvolněním z paměti ze všech panelů"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Uvolnit z paměti všechny neaktivní panely"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Uvolnit z paměti všechny neaktivní nechráněné panely"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Uspat neaktivní panely v tomto okně"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Uvolnit z paměti neaktivní panely v jiných oknech"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Uspat neaktivní nechráněné panely v tomto okně"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Uspat panely se zvukem v tomto okně"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Uspat neaktivní nechráněné panely v ostatních oknech"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Načíst všechny panely v tomto okně"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Ztlumit panely se zvukem v tomto okně"
+  },
+  "contextSettingTurnOff": {
+    "message": "Vypnout"
+  },
+  "contextSettingTurnOn": {
+    "message": "Zapnout"
+  },
+  "contextSettings": {
+    "message": "Nastavení…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Přepnout ochranu tohoto panelu"
+  },
+  "currentTabProtection": {
+    "message": "Neuvolňovat tento panel z paměti"
+  },
+  "currentTabUnprotection": {
+    "message": "Povolit uvolnění tohoto panelu z paměti"
+  },
+  "discardAfterMinutes": {
+    "message": "Doba ponechání panelu v paměti"
+  },
+  "discardProtectionSection": {
+    "message": "Ochrana proti uspání panelů"
+  },
+  "discardedCount": {
+    "message": "Uvolněno z paměti: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Hotovo"
+  },
+  "errorDetails": {
+    "message": "Chyba. Podrobnosti jsou v konzoli rozšíření."
+  },
+  "extensionDescription": {
+    "message": "Pokročilá hibernace panelů pro Firefox s návrhem, který staví soukromí na první místo."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Obecné informace"
+  },
+  "generalInfoParagraph1": {
+    "message": "Pokročilá hibernace panelů pro Firefox s návrhem, který staví soukromí na první místo."
+  },
+  "generalInfoParagraph2": {
+    "message": "Rozšíření používá vestavěný mechanismus uvolňování z paměti panelů prohlížeče: panel se nezavře, zůstane na liště panelů a znovu se načte, když se k němu vrátíte."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Automatické uvolňování z paměti podle času uvolňuje z paměti panely, které byly neaktivní déle než zvolená doba ponechání panelu v paměti."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Skutečné uvolnění z paměti proběhne při nejbližší automatické kontrole panelů."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Ochrana panelu brání automatickému i ručnímu uvolnění daného panelu z paměti během aktuální relace prohlížeče."
+  },
+  "howItWorksHeading": {
+    "message": "Hlavní režimy"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Limit panelů v paměti počítá aktuálně načtené panely a uvolňuje z paměti staré neaktivní panely, pokud počet načtených panelů překročí zvolený limit."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Frekvence kontroly panelů ovlivňuje jak automatické uvolňování z paměti podle času, tak limit načtených panelů."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Kratší interval umožňuje rozšíření reagovat rychleji; delší interval spouští kontroly na pozadí méně často."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Pokud prohlížeč dovolí rozšíření běžet v soukromých oknech, zobrazí se nastavení „Neuvolňovat soukromé panely z paměti“."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Pokud přístup k soukromým oknům není povolen, rozšíření nevidí ani nespravuje soukromé panely a toto nastavení v rozhraní skryje."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Aktivní a chráněné panely se do limitu počítají, ale neuvolňují se z paměti."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Pravidla ochrany mají přednost před limitem načtených karet. Pokud je počet chráněných načtených karet vyšší než vybraný limit, může zůstat načteno více karet, než je hodnota limitu."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Tato ochrana se zachová při zapnutí nebo vypnutí režimů rozšíření, ale resetuje se po restartu prohlížeče."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Uspávání podle okna a zaměření může uspávat neaktivní panely z minimalizovaných oken a poté, co prohlížeč nebyl vybranou dobu aktivní."
+  },
+  "infoMessagePrefix": {
+    "message": "Informace:"
+  },
+  "infoTab": {
+    "message": "Informace"
+  },
+  "interfaceSection": {
+    "message": "Rozhraní"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Rozšíření nemůže uvolnit z paměti aktivní panel okna. Pokud je otevřeno několik oken, každé má vlastní aktivní panel a ten může zůstat načtený."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Pokud je panel označen prohlížečem nebo jiným rozšířením jako chráněný před automatickým uvolněním z paměti, HiberTab jej v automatických a měkkých režimech vždy přeskočí."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Pro toto neexistuje samostatné nastavení: tato technická značka se považuje za ochranu panelu. Tvrdý ruční příkaz zůstává výslovnou vynucenou akcí uživatele."
+  },
+  "limitationsHeading": {
+    "message": "Omezení"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Rozšíření nečte obsah stránek ani nekontroluje pole formulářů: pokud prohlížeč odmítne panel uvolnit z paměti, rozšíření si zapamatuje pouze technický identifikátor panelu a nepokusí se znovu, dokud se k panelu nevrátíte, nezavřete jej nebo nerestartujete prohlížeč."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Rozšíření neomezuje paměť v megabajtech. Místo toho pracuje se srozumitelnými pravidly: dobou ponechání panelu v paměti a limitem načtených panelů."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Rozšíření nezobrazuje seznam chráněných panelů s adresami nebo názvy, protože nečte URL ani názvy panelů."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Místo toho zobrazuje počet chráněných panelů a nabízí příkazy k ochraně panelu nebo ke zrušení ochrany všech panelů."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Některé panely mohou odmítnout uvolnění z paměti, pokud prohlížeč usoudí, že je nelze bezpečně uvolnit z paměti, například kvůli beforeunload, neuloženým datům nebo zvláštnímu chování stránky."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "To platí i pro minimalizovaná nebo neaktivní okna: HiberTab tam může uspávat neaktivní panely, ale prohlížeč nedovolí uspát aktivní panel daného okna."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Načítání panelů zrušeno — spuštěno: $started$, selhalo: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Načítání panelů zrušeno — spuštěno: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Nepodařilo se Načítání panelů: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Načítání panelů — spuštěno: $started$, selhalo: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Načítání panelů — spuštěno: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Pokud je příkaz spuštěn z kontextové nabídky panelu, panel, ze kterého byla nabídka otevřena, také zůstane načtený."
+  },
+  "manualDiscardHeading": {
+    "message": "Ruční ovládání"
+  },
+  "manualHardParagraph": {
+    "message": "Příkaz „Uvolnit z paměti všechny neaktivní panely“ je tvrdý ruční příkaz: může uvolnit z paměti připnuté panely, panely se zvukem a panely označené prohlížečem jako chráněné před automatickým uvolněním z paměti, pokud to prohlížeč dovolí."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Stále se však nedotkne aktivních panelů, již uvolněných z paměti panelů, soukromých panelů při vypnutém soukromém uvolňování z paměti, ručně chráněných panelů ani panelů, jejichž uvolnění z paměti prohlížeč již odmítl."
+  },
+  "manualSoftParagraph": {
+    "message": "Příkaz „Uvolnit z paměti všechny neaktivní nechráněné panely“ je měkký ruční příkaz: navíc respektuje nastavení „Ochrana před uvolněním z paměti“ a vždy přeskočí panely označené prohlížečem nebo jiným rozšířením jako chráněné před automatickým uvolněním z paměti."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limit načtených panelů"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limit panelů v paměti"
+  },
+  "noAudibleTabsFound": {
+    "message": "Nebyly nalezeny žádné panely se zvukem"
+  },
+  "noTabLoadingInWindow": {
+    "message": "V tomto okně neprobíhá načítání panelů"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Nebyly nalezeny žádné uspané panely"
+  },
+  "offShort": {
+    "message": "Vyp."
+  },
+  "openFullSettings": {
+    "message": "Otevřít úplné nastavení"
+  },
+  "openOptions": {
+    "message": "Nastavení"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — nastavení"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — nastavení",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Nastavení se nepodařilo uložit. Podrobnosti jsou v konzoli rozšíření."
+  },
+  "optionsSubtitle": {
+    "message": "Pokročilá hibernace panelů pro Firefox s návrhem, který staví soukromí na první místo."
+  },
+  "popupCommandsTab": {
+    "message": "Příkazy"
+  },
+  "popupStatusLoading": {
+    "message": "Načítá se stav…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Uspat všechny panely"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Uspat všechny nechráněné panely"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Uspat panely v tomto okně"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Uspat panely v ostatních oknech"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Uspat všechny nechráněné panely v tomto okně"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Uspat panely se zvukem v tomto okně"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Uspat všechny nechráněné panely v ostatních oknech"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Sekce vyskakovacího okna"
+  },
+  "privacyHeading": {
+    "message": "Soukromí"
+  },
+  "privacyNoAllSites": {
+    "message": "Žádné oprávnění k přístupu ke všem webům."
+  },
+  "privacyNoContent": {
+    "message": "Žádný přístup k obsahu stránek nebo datům webů."
+  },
+  "privacyNoContentScripts": {
+    "message": "Žádné obsahové skripty ani kód vkládaný do stránek."
+  },
+  "privacyNoHistory": {
+    "message": "Žádný přístup k historii prohlížeče."
+  },
+  "privacyNoUrls": {
+    "message": "Žádný přístup k URL, názvům panelů ani ikonám webů."
+  },
+  "privacyParagraph1": {
+    "message": "Rozšíření používá jen minimální oprávnění pro časovače, kontextové nabídky a ukládání nastavení."
+  },
+  "privacyParagraph2": {
+    "message": "Pracuje s technickým stavem panelů a ukládá pouze nastavení, dočasné identifikátory panelů a časové značky potřebné k uvolňování z paměti a ochraně panelů."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Nevykládat nedávno použité karty"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Počet nedávných karet ponechaných načtených"
+  },
+  "protectionCleared": {
+    "message": "Ochrana odstraněna"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Doporučená nastavení about:config"
+  },
+  "resetDefaults": {
+    "message": "Obnovit výchozí hodnoty"
+  },
+  "settingsTab": {
+    "message": "Nastavení"
+  },
+  "showInContextMenu": {
+    "message": "Zobrazit v kontextové nabídce panelu"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Neuvolňovat z paměti karty v aktivním okně"
+  },
+  "skipAudibleTabs": {
+    "message": "Neuvolňovat panely se zvukem z paměti"
+  },
+  "skipPinnedTabs": {
+    "message": "Neuvolňovat připnuté panely z paměti"
+  },
+  "skipPrivateTabs": {
+    "message": "Neuvolňovat soukromé panely z paměti"
+  },
+  "startupHeading": {
+    "message": "Vypnout načítání neaktivních panelů při spuštění prohlížeče"
+  },
+  "startupIntroParagraph1": {
+    "message": "Pokud prohlížeč při spuštění obnovuje mnoho oken a panelů, můžete načítání neaktivních panelů při spuštění vypnout v nastavení samotného prohlížeče."
+  },
+  "startupIntroParagraph2": {
+    "message": "Neaktivní panely na pozadí pak zůstanou na liště panelů, ale jejich obsah se nenačte, dokud je nevyberete."
+  },
+  "startupLoadingTab": {
+    "message": "Načítání při startu"
+  },
+  "startupRulesHeading": {
+    "message": "Jak to funguje s pravidly rozšíření"
+  },
+  "startupRulesParagraph1": {
+    "message": "Nastavení „Ochrana před uvolněním z paměti“ stále fungují pro automatické a měkké ruční uvolňování z paměti po spuštění prohlížeče."
+  },
+  "startupRulesParagraph2": {
+    "message": "Nenahrazují obnovu panelů na vyžádání, ale doplňují ji při běžném používání prohlížeče."
+  },
+  "startupRulesParagraph3": {
+    "message": "Pokud prohlížeč přesto začne při spuštění načítat neaktivní panely, zkontrolujte tyto dvě předvolby v <code>about:config</code> a nastavení obnovy předchozí relace v samotném prohlížeči."
+  },
+  "statsDisabled": {
+    "message": "Automatické uvolňování z paměti: vyp., Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Načteno $loaded$, Uvolněno z paměti $unloaded$, Chráněno $protected$, Limit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Kontrola panelů"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Načítání panelů již běží"
+  },
+  "tabLoadingCanceled": {
+    "message": "Načítání panelů zrušeno"
+  },
+  "tabLoadingSection": {
+    "message": "Načítání panelů"
+  },
+  "tabUnloadingSection": {
+    "message": "Uspávání neaktivních panelů"
+  },
+  "tabs100Label": {
+    "message": "100 panelů"
+  },
+  "tabs10Label": {
+    "message": "10 panelů"
+  },
+  "tabs150Label": {
+    "message": "150 panelů"
+  },
+  "tabs15Label": {
+    "message": "15 panelů"
+  },
+  "tabs200Label": {
+    "message": "200 panelů"
+  },
+  "tabs20Label": {
+    "message": "20 panelů"
+  },
+  "tabs300Label": {
+    "message": "300 panelů"
+  },
+  "tabs30Label": {
+    "message": "30 panelů"
+  },
+  "tabs400Label": {
+    "message": "400 panelů"
+  },
+  "tabs40Label": {
+    "message": "40 panelů"
+  },
+  "tabs500Label": {
+    "message": "500 panelů"
+  },
+  "tabs50Label": {
+    "message": "50 panelů"
+  },
+  "tabs600Label": {
+    "message": "600 panelů"
+  },
+  "tabs60Label": {
+    "message": "60 panelů"
+  },
+  "tabs700Label": {
+    "message": "700 panelů"
+  },
+  "tabs70Label": {
+    "message": "70 panelů"
+  },
+  "tabs80Label": {
+    "message": "80 panelů"
+  },
+  "tabs90Label": {
+    "message": "90 panelů"
+  },
+  "tabsCount": {
+    "message": "$count$ panelů",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Sekce nastavení"
+  },
+  "time10Label": {
+    "message": "10 minut"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minut"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minuta"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minut"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minut"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minut"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minut"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minut"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minuty"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Uspat neaktivní panely v minimalizovaných oknech"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Uspat neaktivní panely když prohlížeč není aktivní"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Proč to rozšíření nemůže přepnout samo"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Tyto předvolby patří k interním nastavením obnovy relace prohlížeče."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Běžné rozšíření WebExtension nemůže libovolně měnit hodnoty <code>about:config</code> a nemůže zasáhnout před spuštěním mechanismu obnovy relace prohlížeče."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Proto HiberTab nezobrazuje přepínač, který by toto nastavení stejně nedokázal změnit."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Skutečnou ochranu před načtením je nutné zapnout ručně v nastavení prohlížeče. Po spuštění prohlížeče bude rozšíření dál spravovat uvolňování z paměti panelů podle vlastních pravidel."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Uspávání podle okna a zaměření"
+  },
+  "windowTabsProtection": {
+    "message": "Neuspávat panely v tomto okně"
+  },
+  "windowTabsUnprotection": {
+    "message": "Povolit uspání panely v tomto okně"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Zrušit ztlumení ztlumené panely v tomto okně"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Nepodařilo se Zrušit ztlumení ztlumené panely: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Zrušit ztlumení ztlumené panely: $changed$, selhalo: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Zrušit ztlumení ztlumené panely: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "V tomto okně nebyly nalezeny žádné ztlumené panely"
+  },
+  "hotkeysTab": {
+    "message": "Klávesové zkratky"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Název"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Zkratka"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Nenastaveno"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Nastavení zkratek není v tomto prohlížeči dostupné."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Uspat všechny panely"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Uspat všechny nechráněné panely"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Uspat neaktivní panely v aktivním okně"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Uspat neaktivní nechráněné panely v aktivním okně"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Uspat panely se zvukem v aktivním okně"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Uspat neaktivní panely v ostatních oknech"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Uspat neaktivní nechráněné panely v ostatních oknech"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Načíst všechny panely v aktivním okně"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Zrušit Načítání panelů v aktivním okně"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Ztlumit panely se zvukem v aktivním okně"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Zrušit ztlumení ztlumené panely v aktivním okně"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Přepnout ochranu tohoto panelu proti uvolnění z paměti"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Přepnout Ochrana proti uspání panelů v aktivním okně"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Vymazat Ochrana proti uspání panelů"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Otevřete HiberTab Nastavení"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Akce"
+  },
+  "hotkeysChange": {
+    "message": "Změnit"
+  },
+  "hotkeysClear": {
+    "message": "Vymazat"
+  },
+  "hotkeysCancel": {
+    "message": "Zrušit"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Stiskněte novou zkratku…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Zkratka uložena."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Zkratka vymazána."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Úprava zkratek není v tomto prohlížeči dostupná."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Zkratku se nepodařilo uložit. Zkuste jinou."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Stiskněte zkratku s Ctrl, Alt nebo Command a další klávesou."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Změna zkratky zrušena."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Příkazy"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Nastavení"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Přepnout Uspat neaktivní panely v minimalizovaných oknech"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Přepnout Načíst panely v aktivním okně"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Přepnout Neuspávat panely"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Přepnout Neuspávat panely se zvukem"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Přepnout Neuspávat panely v aktivním okně"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Přepnout Neuspávat panely"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Přepnout v kontextové nabídce panelu"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Příkazy — Zkratka"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Nastavení — Zkratka"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Odložené karty"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Proč to HiberTab nedělá sám"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab uvolňuje karty pomocí vestavěného mechanismu zahazování v prohlížeči."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox neposkytuje WebExtensions bezpečné oficiální API pro stylování jednotlivých karet v liště karet prohlížeče."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Vzhled uvolněných karet je proto nutné nastavit přes vlastní soubor motivu prohlížeče userChrome.css, ne přes rozšíření."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Jak povolit userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Otevřete <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Najděte <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> a nastavte hodnotu na <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Otevřete <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Najděte <code>Profile Folder</code> / <code>Složka profilu</code> a otevřete tuto složku."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Ve složce profilu vytvořte složku <code>chrome</code>, pokud ještě neexistuje."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Ve složce <code>chrome</code> vytvořte soubor <code>userChrome.css</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Vložte níže uvedený příklad CSS."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Úplně restartujte Firefox nebo LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typické cesty v macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typické cesty k userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Nejbezpečnější je stále otevřít skutečnou složku profilu přes about:support, protože názvy profilů se v každé instalaci liší."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Příklad CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Efekt faviconu se použije pouze na obrázek faviconu. Nepoužívá filtry na celou kartu."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Příklad CSS pro uvolněné karty"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Jak vypnout efekty, které nepotřebujete"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Všechny bloky CSS jsou nezávislé. Nemusíte používat všechny."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Chcete-li blok vypnout, vložte před něj <code>/*</code> a za něj <code>*/</code>. Chcete-li jej znovu zapnout, tyto dvě značky komentáře odstraňte."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Nezapínejte současně běžný blok faviconu ve stupních šedi a volitelný blok faviconu stupně šedi + inverze. Vyberte jeden styl faviconu."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Výkon"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Tento efekt by měl být nenáročný, protože filtr je omezen na malý obrázek faviconu."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Méně náročné pořadí je: upravit text, přidat volitelnou značku měsíce vedle faviconu a použít stupně šedi jen na favicon. Úplnou inverzi je lepší nechat volitelnou."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Vyhněte se rozmazání, animacím, velkým stínům a filtrům na celé kartě. Jsou náročnější a zde nejsou potřeba."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Pokud máte otevřené stovky karet a chcete nejlehčí nastavení, ponechte jen bloky stylu textu a faviconu."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Důležité omezení"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css je úprava profilu prohlížeče, není součástí HiberTab. Aktualizace Firefoxu nebo LibreWolfu mohou změnit interní selektory karet, takže CSS může později vyžadovat úpravu."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Rychlost načítání karet"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Rychlé"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Pomalé"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab může po krátké prodlevě automaticky načítat uvolněné karty v okně, které má fokus. Nastavení rychlosti načítání karet platí pro automatické načítání ve fokusovaném okně i pro ruční příkaz načtení: rychlý režim rychle odesílá příkazy k obnovení po dávkách, zatímco pomalý režim spouští karty opatrněji a lze ho zrušit dříve, než se spustí zbývající karty."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab může chránit připnuté karty, karty se zvukem, karty v aktivním okně, nedávno použité karty, ručně chráněné karty a soukromé karty, pokud je povolen přístup k soukromým oknům. Karty chráněné prohlížečem jsou v automatických a měkkých režimech vždy respektovány."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Ruční ovládání může uvolnit nebo načíst karty v aktuálním okně, v jiných oknech nebo ve všech oknech. Zvukové příkazy mohou uvolnit karty se zvukem, ztlumit je nebo zrušit ztlumení ztlumených karet v aktuálním okně. Klávesové zkratky mohou spouštět příkazy a přepínat vybraná nastavení bez otevření vyskakovacího okna."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Vyskakovací okno obsahuje karty Příkazy a Nastavení pro rychlé akce a často používané volby. Úplná stránka nastavení obsahuje karty Nastavení, Klávesové zkratky, Načítání při spuštění, Zobrazení uvolněných karet a Informace. Položku HiberTab v kontextové nabídce karty prohlížeče lze zobrazit nebo skrýt a stránka zobrazení uvolněných karet vysvětluje, jak je stylovat pomocí userChrome.css."
+  }
+}

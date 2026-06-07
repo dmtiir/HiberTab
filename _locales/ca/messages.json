@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Què cal activar a about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Obre <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Cerqueu <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> i establiu-ne el valor a <code>true</code> si voleu que les pestanyes fixades també es restaurin sota demanda."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Cerqueu <code>browser.sessionstore.restore_on_demand</code> i establiu-ne el valor a <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "No s’ha pogut Silencia pestanyes amb so: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Silencia pestanyes amb so: $changed$, errors: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Silencia pestanyes amb so: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Alliberament automàtic de memòria per temps"
+  },
+  "autoDiscardSection": {
+    "message": "Alliberament automàtic de memòria"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Carrega pestanyes a la finestra enfocada"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Temps d’inactivitat del navegador abans de descarregar"
+  },
+  "checkPeriodMinutes": {
+    "message": "Freqüència de comprovació de pestanyes"
+  },
+  "checkTabsSection": {
+    "message": "Comprovació de pestanyes"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Cancel·la Càrrega de pestanyes en aquesta finestra"
+  },
+  "contextClearAllProtections": {
+    "message": "Elimina la protecció contra alliberament de memòria de totes les pestanyes"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Allibera de memòria totes les pestanyes inactives"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Allibera de memòria totes les pestanyes inactives no protegides"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Descarrega pestanyes inactives en aquesta finestra"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Allibera de memòria les pestanyes inactives d’altres finestres"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarrega pestanyes inactives no protegides en aquesta finestra"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Descarrega pestanyes amb so en aquesta finestra"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Descarrega pestanyes inactives no protegides en altres finestres"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Carrega totes les pestanyes en aquesta finestra"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Silencia pestanyes amb so en aquesta finestra"
+  },
+  "contextSettingTurnOff": {
+    "message": "Desactiva"
+  },
+  "contextSettingTurnOn": {
+    "message": "Activa"
+  },
+  "contextSettings": {
+    "message": "Configuració…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Commuta la protecció d’aquesta pestanya"
+  },
+  "currentTabProtection": {
+    "message": "No alliberar de memòria aquesta pestanya"
+  },
+  "currentTabUnprotection": {
+    "message": "Permetre alliberar de memòria aquesta pestanya"
+  },
+  "discardAfterMinutes": {
+    "message": "Temps per mantenir una pestanya en memòria"
+  },
+  "discardProtectionSection": {
+    "message": "Protecció contra la descàrrega de pestanyes"
+  },
+  "discardedCount": {
+    "message": "Alliberades de memòria: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Fet"
+  },
+  "errorDetails": {
+    "message": "Error. Els detalls són a la consola de l’extensió."
+  },
+  "extensionDescription": {
+    "message": "Hibernació avançada de pestanyes per al Firefox amb un disseny centrat en la privadesa."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Informació general"
+  },
+  "generalInfoParagraph1": {
+    "message": "Hibernació avançada de pestanyes per al Firefox amb un disseny centrat en la privadesa."
+  },
+  "generalInfoParagraph2": {
+    "message": "L’extensió utilitza el mecanisme integrat del navegador per alliberar pestanyes de la memòria: la pestanya no es tanca, roman a la barra de pestanyes i es torna a carregar quan hi torneu."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "L’alliberament automàtic de memòria per temps allibera de la memòria les pestanyes que han estat inactives durant més temps que el període seleccionat."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "L’alliberament real de memòria es produeix a la següent comprovació automàtica de pestanyes."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "La protecció d’una pestanya impedeix l’alliberament automàtic i manual d’aquella pestanya durant la sessió actual del navegador."
+  },
+  "howItWorksHeading": {
+    "message": "Modes principals"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "El límit de pestanyes en memòria compta les pestanyes carregades actualment i allibera de la memòria les pestanyes inactives antigues si el nombre de pestanyes carregades supera el límit seleccionat."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "La freqüència de comprovació de pestanyes afecta tant l’alliberament automàtic de memòria per temps com el límit de pestanyes carregades."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Un interval més curt fa que l’extensió respongui més ràpid; un interval més llarg executa comprovacions en segon pla amb menys freqüència."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Si el navegador permet que l’extensió s’executi en finestres privades, apareix la configuració «No alliberar de memòria les pestanyes privades»."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Si no es permet l’accés a finestres privades, l’extensió no pot veure ni gestionar pestanyes privades i amaga aquesta configuració de la interfície."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Les pestanyes actives i protegides compten per al límit, però no s’alliberen de la memòria."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Les regles de protecció tenen prioritat sobre el límit de pestanyes carregades. Si el nombre de pestanyes carregades protegides és superior al límit seleccionat, poden quedar carregades més pestanyes que el valor del límit."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Aquesta protecció es conserva quan s’activen o es desactiven els modes de l’extensió, però es restableix quan es reinicia el navegador."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "La descàrrega per finestra i focus pot descarregar pestanyes inactives de finestres minimitzades i després que el navegador no hagi estat enfocat durant el temps seleccionat."
+  },
+  "infoMessagePrefix": {
+    "message": "Informació:"
+  },
+  "infoTab": {
+    "message": "Informació"
+  },
+  "interfaceSection": {
+    "message": "Interfície"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "L’extensió no pot alliberar de la memòria la pestanya activa d’una finestra. Si hi ha diverses finestres obertes, cada finestra té la seva pròpia pestanya activa i aquesta pot romandre carregada."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Si una pestanya està marcada pel navegador o una altra extensió com a protegida contra l’alliberament automàtic de memòria, HiberTab sempre l’omet en els modes automàtics i suaus."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "No hi ha cap configuració separada per a això: aquesta marca tècnica es tracta com a protecció de pestanya. L’ordre manual estricta continua sent una acció forçada explícita de l’usuari."
+  },
+  "limitationsHeading": {
+    "message": "Limitacions"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "L’extensió no llegeix el contingut de les pàgines ni inspecciona camps de formulari: si el navegador es nega a alliberar una pestanya de la memòria, l’extensió només recorda l’identificador tècnic de la pestanya i no ho torna a intentar fins que torneu a aquesta pestanya, la tanqueu o reinicieu el navegador."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "L’extensió no limita la memòria en megabytes. En lloc d’això, funciona amb regles comprensibles: temps per mantenir una pestanya en memòria i límit de pestanyes carregades."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "L’extensió no mostra una llista de pestanyes protegides amb adreces o títols perquè no llegeix URL ni títols de pestanyes."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "En lloc d’això, mostra el nombre de pestanyes protegides i ofereix ordres per protegir una pestanya o esborrar la protecció de totes les pestanyes."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Algunes pestanyes poden negar-se a ser alliberades de la memòria si el navegador considera que no és segur fer-ho, per exemple per beforeunload, dades no desades o comportament especial de la pàgina."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Això també s’aplica a finestres minimitzades o sense focus: HiberTab pot descarregar-hi pestanyes inactives, però el navegador no permet descarregar la pestanya activa d’aquella finestra."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Càrrega de pestanyes cancel·lada — iniciades: $started$, errors: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Càrrega de pestanyes cancel·lada — iniciades: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "No s’ha pogut Càrrega de pestanyes: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Càrrega de pestanyes — iniciades: $started$, errors: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Càrrega de pestanyes — iniciades: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Si l’ordre s’executa des del menú contextual d’una pestanya, la pestanya des de la qual s’ha obert el menú també roman carregada."
+  },
+  "manualDiscardHeading": {
+    "message": "Controls manuals"
+  },
+  "manualHardParagraph": {
+    "message": "L’ordre «Allibera de memòria totes les pestanyes inactives» és una ordre manual estricta: pot alliberar de la memòria pestanyes fixades, pestanyes amb àudio i pestanyes marcades pel navegador com a protegides contra l’alliberament automàtic de memòria, si el navegador ho permet."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Tot i així, no toca les pestanyes actives, les pestanyes ja alliberades de la memòria, les pestanyes privades quan l’alliberament privat està desactivat, les pestanyes protegides manualment ni les pestanyes que el navegador ja s’ha negat a alliberar de la memòria."
+  },
+  "manualSoftParagraph": {
+    "message": "L’ordre «Allibera de memòria totes les pestanyes inactives no protegides» és una ordre manual suau: també respecta la configuració de «Protecció contra alliberament de memòria» i sempre omet les pestanyes marcades pel navegador o una altra extensió com a protegides contra l’alliberament automàtic de memòria."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Límit de pestanyes carregades"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Límit de pestanyes en memòria"
+  },
+  "noAudibleTabsFound": {
+    "message": "No s’han trobat pestanyes amb so"
+  },
+  "noTabLoadingInWindow": {
+    "message": "No hi ha càrrega de pestanyes en aquesta finestra"
+  },
+  "noUnloadedTabsFound": {
+    "message": "No s’han trobat pestanyes descarregades"
+  },
+  "offShort": {
+    "message": "Desactivat"
+  },
+  "openFullSettings": {
+    "message": "Obre la configuració completa"
+  },
+  "openOptions": {
+    "message": "Configuració"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — configuració"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — configuració",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "No s’ha pogut desar la configuració. Els detalls són a la consola de l’extensió."
+  },
+  "optionsSubtitle": {
+    "message": "Hibernació avançada de pestanyes per al Firefox amb un disseny centrat en la privadesa."
+  },
+  "popupCommandsTab": {
+    "message": "Ordres"
+  },
+  "popupStatusLoading": {
+    "message": "S’està carregant l’estat…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Descarrega totes les pestanyes"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Descarrega totes les pestanyes no protegides"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Descarrega pestanyes en aquesta finestra"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Descarrega pestanyes en altres finestres"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarrega totes les pestanyes no protegides en aquesta finestra"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Descarrega pestanyes amb so en aquesta finestra"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Descarrega totes les pestanyes no protegides en altres finestres"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Seccions de la finestra emergent"
+  },
+  "privacyHeading": {
+    "message": "Privadesa"
+  },
+  "privacyNoAllSites": {
+    "message": "Sense permís per accedir a tots els llocs web."
+  },
+  "privacyNoContent": {
+    "message": "Sense accés al contingut de pàgines ni a dades de llocs web."
+  },
+  "privacyNoContentScripts": {
+    "message": "Sense content scripts ni codi injectat a les pàgines."
+  },
+  "privacyNoHistory": {
+    "message": "Sense accés a l’historial del navegador."
+  },
+  "privacyNoUrls": {
+    "message": "Sense accés a URL, títols de pestanyes ni icones de llocs."
+  },
+  "privacyParagraph1": {
+    "message": "L’extensió només utilitza els permisos mínims per a temporitzadors, menús contextuals i emmagatzematge de configuració."
+  },
+  "privacyParagraph2": {
+    "message": "Treballa amb l’estat tècnic de les pestanyes i només emmagatzema configuració, identificadors temporals de pestanyes i marques de temps necessàries per alliberar pestanyes de la memòria i protegir-les."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "No descarreguis les pestanyes utilitzades recentment"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Nombre de pestanyes recents a mantenir carregades"
+  },
+  "protectionCleared": {
+    "message": "Protecció eliminada"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Configuració recomanada d’about:config"
+  },
+  "resetDefaults": {
+    "message": "Restableix els valors per defecte"
+  },
+  "settingsTab": {
+    "message": "Configuració"
+  },
+  "showInContextMenu": {
+    "message": "Mostra al menú contextual de la pestanya"
+  },
+  "skipActiveWindowTabs": {
+    "message": "No alliberis de la memòria les pestanyes de la finestra activa"
+  },
+  "skipAudibleTabs": {
+    "message": "No alliberar de memòria les pestanyes amb àudio"
+  },
+  "skipPinnedTabs": {
+    "message": "No alliberar de memòria les pestanyes fixades"
+  },
+  "skipPrivateTabs": {
+    "message": "No alliberar de memòria les pestanyes privades"
+  },
+  "startupHeading": {
+    "message": "Desactivar la càrrega de pestanyes inactives en iniciar el navegador"
+  },
+  "startupIntroParagraph1": {
+    "message": "Si el navegador restaura moltes finestres i pestanyes en iniciar-se, podeu desactivar la càrrega de pestanyes inactives a l’inici mitjançant la configuració del mateix navegador."
+  },
+  "startupIntroParagraph2": {
+    "message": "Aleshores les pestanyes inactives en segon pla romanen a la barra de pestanyes, però no carreguen el contingut fins que les seleccioneu."
+  },
+  "startupLoadingTab": {
+    "message": "Càrrega inicial"
+  },
+  "startupRulesHeading": {
+    "message": "Com funciona això amb les regles de l’extensió"
+  },
+  "startupRulesParagraph1": {
+    "message": "La configuració de «Protecció contra alliberament de memòria» continua funcionant per a l’alliberament automàtic i l’alliberament manual suau després que el navegador s’iniciï."
+  },
+  "startupRulesParagraph2": {
+    "message": "No substitueix la restauració de pestanyes sota demanda; la complementa durant l’ús normal del navegador."
+  },
+  "startupRulesParagraph3": {
+    "message": "Si el navegador continua carregant pestanyes inactives a l’inici, comproveu aquestes dues preferències de <code>about:config</code> i la configuració del navegador per restaurar la sessió anterior."
+  },
+  "statsDisabled": {
+    "message": "Alliberament automàtic de memòria: desactivat, Límit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Carregades $loaded$, Alliberades de memòria $unloaded$, Protegides $protected$, Límit: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Comprovació de pestanyes"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "La càrrega de pestanyes ja s’està executant"
+  },
+  "tabLoadingCanceled": {
+    "message": "Càrrega de pestanyes cancel·lada"
+  },
+  "tabLoadingSection": {
+    "message": "Càrrega de pestanyes"
+  },
+  "tabUnloadingSection": {
+    "message": "Descàrrega de pestanyes inactives"
+  },
+  "tabs100Label": {
+    "message": "100 pestanyes"
+  },
+  "tabs10Label": {
+    "message": "10 pestanyes"
+  },
+  "tabs150Label": {
+    "message": "150 pestanyes"
+  },
+  "tabs15Label": {
+    "message": "15 pestanyes"
+  },
+  "tabs200Label": {
+    "message": "200 pestanyes"
+  },
+  "tabs20Label": {
+    "message": "20 pestanyes"
+  },
+  "tabs300Label": {
+    "message": "300 pestanyes"
+  },
+  "tabs30Label": {
+    "message": "30 pestanyes"
+  },
+  "tabs400Label": {
+    "message": "400 pestanyes"
+  },
+  "tabs40Label": {
+    "message": "40 pestanyes"
+  },
+  "tabs500Label": {
+    "message": "500 pestanyes"
+  },
+  "tabs50Label": {
+    "message": "50 pestanyes"
+  },
+  "tabs600Label": {
+    "message": "600 pestanyes"
+  },
+  "tabs60Label": {
+    "message": "60 pestanyes"
+  },
+  "tabs700Label": {
+    "message": "700 pestanyes"
+  },
+  "tabs70Label": {
+    "message": "70 pestanyes"
+  },
+  "tabs80Label": {
+    "message": "80 pestanyes"
+  },
+  "tabs90Label": {
+    "message": "90 pestanyes"
+  },
+  "tabsCount": {
+    "message": "$count$ pestanyes",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Seccions de configuració"
+  },
+  "time10Label": {
+    "message": "10 minuts"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minuts"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minut"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minuts"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minuts"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minuts"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minuts"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minuts"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minuts"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Descarrega pestanyes inactives en finestres minimitzades"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Descarrega pestanyes inactives quan el navegador no està enfocat"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Per què l’extensió no pot canviar-ho per si sola"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Aquestes preferències pertanyen a la configuració interna de restauració de sessió del navegador."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Una WebExtension normal no pot canviar lliurement els valors de <code>about:config</code> ni intervenir abans que s’iniciï el mecanisme de restauració de sessió del navegador."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Per això HiberTab no mostra un interruptor que en realitat no podria canviar aquesta configuració."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "La protecció real abans de la càrrega s’ha d’activar manualment a la configuració del navegador. Després que el navegador s’iniciï, l’extensió continuarà gestionant l’alliberament de memòria de les pestanyes segons les seves pròpies regles."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Descàrrega per finestra i focus"
+  },
+  "windowTabsProtection": {
+    "message": "No descarreguis pestanyes en aquesta finestra"
+  },
+  "windowTabsUnprotection": {
+    "message": "Permet descarregar pestanyes en aquesta finestra"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Activa el so de pestanyes silenciades en aquesta finestra"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "No s’ha pogut Activa el so de pestanyes silenciades: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Activa el so de pestanyes silenciades: $changed$, errors: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Activa el so de pestanyes silenciades: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "No s’han trobat pestanyes silenciades en aquesta finestra"
+  },
+  "hotkeysTab": {
+    "message": "Dreceres"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nom"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Drecera"
+  },
+  "hotkeysNoShortcut": {
+    "message": "No definida"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "La configuració de dreceres no està disponible en aquest navegador."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Descarrega totes les pestanyes"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Descarrega totes les pestanyes no protegides"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Descarrega pestanyes inactives a la finestra enfocada"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Descarrega pestanyes inactives no protegides a la finestra enfocada"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Descarrega pestanyes amb so a la finestra enfocada"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Descarrega pestanyes inactives en altres finestres"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Descarrega pestanyes inactives no protegides en altres finestres"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Carrega totes les pestanyes a la finestra enfocada"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Cancel·la Càrrega de pestanyes a la finestra enfocada"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Silencia pestanyes amb so a la finestra enfocada"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Activa el so de pestanyes silenciades a la finestra enfocada"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Commuta la protecció contra l’alliberament de memòria d’aquesta pestanya"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Commuta Protecció contra la descàrrega de pestanyes a la finestra enfocada"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Neteja Protecció contra la descàrrega de pestanyes"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Obre HiberTab Configuració"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Accions"
+  },
+  "hotkeysChange": {
+    "message": "Canvia"
+  },
+  "hotkeysClear": {
+    "message": "Neteja"
+  },
+  "hotkeysCancel": {
+    "message": "Cancel·la"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Prem una drecera nova…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Drecera desada."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Drecera esborrada."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "L’edició de dreceres no està disponible en aquest navegador."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "No s’ha pogut desar la drecera. Prova’n una altra."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Prem una drecera amb Ctrl, Alt o Command més una altra tecla."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "S’ha cancel·lat el canvi de drecera."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Ordres"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Configuració"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Commuta Descarrega pestanyes inactives en finestres minimitzades"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Commuta Carrega pestanyes a la finestra enfocada"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Commuta No descarreguis pestanyes"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Commuta No descarreguis pestanyes amb so"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Commuta No descarreguis pestanyes a la finestra activa"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Commuta No descarreguis pestanyes"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Commuta al menú contextual de pestanya"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Ordres — Drecera"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Configuració — Drecera"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Pestanyes descarregades"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Per què HiberTab no ho fa directament"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab descarrega pestanyes mitjançant el mecanisme integrat de descart del navegador."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox no dona a WebExtensions cap API oficial segura per donar estil a pestanyes individuals a la barra de pestanyes del navegador."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Per això, l’aspecte de les pestanyes descarregades s’ha de configurar amb el fitxer de tema personalitzat userChrome.css del navegador, no amb l’extensió."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Com activar userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Obre <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Cerca <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> i posa el valor a <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Obre <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Troba <code>Profile Folder</code> / <code>Carpeta del perfil</code> i obre aquesta carpeta."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Crea una carpeta anomenada <code>chrome</code> dins de la carpeta del perfil si no existeix."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Crea un fitxer anomenat <code>userChrome.css</code> dins de la carpeta <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Enganxa l’exemple CSS de sota."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Reinicia completament Firefox o LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Rutes típiques de macOS"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Rutes típiques de userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "La manera més segura continua sent obrir la carpeta real del perfil des d’about:support, perquè els noms de perfil són diferents en cada instal·lació."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Exemple CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "L’efecte del favicon només s’aplica a la imatge del favicon. No aplica filtres a tota la pestanya."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Exemple CSS per a pestanyes descarregades"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Com desactivar els efectes que no necessites"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Tots els blocs CSS són independents. No cal fer-los servir tots."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Per desactivar un bloc, posa <code>/*</code> abans i <code>*/</code> després. Per tornar-lo a activar, elimina aquests dos marcadors de comentari."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "No activis alhora el bloc normal de favicon en escala de grisos i el bloc opcional de favicon en escala de grisos + inversió. Tria un sol estil de favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Rendiment"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Aquest efecte hauria de ser lleuger perquè el filtre es limita a la petita imatge del favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "L’ordre de menor cost és: donar estil al text, afegir la marca de lluna opcional al costat del favicon i aplicar escala de grisos només al favicon. És millor deixar la inversió completa com a opcional."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Evita desenfocament, animacions, ombres grans i filtres a tota la pestanya. Són més costosos i aquí no calen."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Si tens centenars de pestanyes obertes i vols la configuració més lleugera, deixa només els blocs d’estil de text i favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Limitació important"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css és una personalització del perfil del navegador, no una part de HiberTab. Les actualitzacions de Firefox o LibreWolf poden canviar els selectors interns de pestanyes, de manera que el CSS pot necessitar ajustos més endavant."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Velocitat de càrrega de pestanyes"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Ràpida"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lenta"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab pot carregar automàticament les pestanyes descarregades a la finestra amb el focus després d’un breu retard. La configuració de velocitat de càrrega de pestanyes s’aplica tant a la càrrega automàtica de la finestra amb el focus com a l’ordre de càrrega manual: el mode ràpid envia ràpidament ordres de recàrrega per lots, mentre que el mode lent inicia les pestanyes amb més cura i es pot cancel·lar abans que s’iniciïn les pestanyes restants."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab pot protegir pestanyes fixades, pestanyes amb àudio, pestanyes de la finestra activa, pestanyes utilitzades recentment, pestanyes protegides manualment i pestanyes privades quan es permet l’accés a finestres privades. Les pestanyes protegides pel navegador sempre es respecten en els modes automàtic i suau."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Els controls manuals poden descarregar o carregar pestanyes a la finestra actual, en altres finestres o en totes les finestres. Les ordres d’àudio poden descarregar pestanyes audibles, silenciar-les o reactivar pestanyes silenciades a la finestra actual. Les dreceres poden executar ordres i alternar opcions seleccionades sense obrir la finestra emergent."
+  },
+  "infoInterfaceParagraph": {
+    "message": "La finestra emergent té les pestanyes Ordres i Configuració per a accions ràpides i opcions d’ús freqüent. La pàgina completa de configuració conté les pestanyes Configuració, Dreceres, Càrrega a l’inici, Vista de pestanyes descarregades i Informació. L’entrada de HiberTab al menú contextual de pestanyes del navegador es pot mostrar o amagar, i la pàgina de vista de pestanyes descarregades explica com estilitzar-les amb userChrome.css."
+  }
+}

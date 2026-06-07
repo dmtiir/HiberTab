@@ -1,0 +1,153 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extensionName__",
+  "version": "1.0.0",
+  "description": "__MSG_extensionDescription__",
+  "permissions": [
+    "alarms",
+    "menus",
+    "storage"
+  ],
+  "background": {
+    "scripts": [
+      "shared/settings.js",
+      "shared/setting-options.js",
+      "shared/i18n-core.js",
+      "shared/i18n-format.js",
+      "shared/private-browsing-access.js",
+      "background/ids.js",
+      "background/operation-queue.js",
+      "background/storage-store.js",
+      "background/tab-utils.js",
+      "background/alarm.js",
+      "background/session-state.js",
+      "background/discard-policy.js",
+      "background/discard-service.js",
+      "background/minimized-window-discard-service.js",
+      "background/tab-protection-service.js",
+      "background/tab-load-pacing.js",
+      "background/tab-load-service.js",
+      "background/tab-audio-service.js",
+      "background/lazy-load-scheduler.js",
+      "background/auto-load-focused-window.js",
+      "background/command-state.js",
+      "background/tab-stats-service.js",
+      "background/menu-state.js",
+      "background/context-menu-actions.js",
+      "background/context-menu-builder.js",
+      "background/settings-side-effects.js",
+      "background/popup-state.js",
+      "background/command-actions.js",
+      "background/runtime-message-router.js",
+      "background/background.js",
+      "background/hotkey-command-actions.js"
+    ]
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon-16.svg",
+    "32": "icons/icon-32.svg",
+    "48": "icons/icon-48.svg",
+    "128": "icons/icon-128.svg"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "hibertab@dmtiir",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "action": {
+    "default_title": "__MSG_extensionName__",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.svg",
+      "32": "icons/icon-32.svg",
+      "48": "icons/icon-48.svg",
+      "128": "icons/icon-128.svg"
+    }
+  },
+  "incognito": "spanning",
+  "default_locale": "en",
+  "author": "Dmtiir",
+  "homepage_url": "https://github.com/dmtiir/HiberTab",
+  "developer": {
+    "name": "Dmtiir",
+    "url": "https://github.com/dmtiir/HiberTab"
+  },
+  "commands": {
+    "discard-all-inactive": {
+      "description": "__MSG_hotkeyCommandDiscardAllInactive__"
+    },
+    "discard-all-unprotected-inactive": {
+      "description": "__MSG_hotkeyCommandDiscardAllUnprotectedInactive__"
+    },
+    "discard-inactive-in-window": {
+      "description": "__MSG_hotkeyCommandDiscardInactiveInWindow__"
+    },
+    "discard-unprotected-inactive-in-window": {
+      "description": "__MSG_hotkeyCommandDiscardUnprotectedInactiveInWindow__"
+    },
+    "discard-audible-tabs-in-window": {
+      "description": "__MSG_hotkeyCommandDiscardAudibleTabsInWindow__"
+    },
+    "discard-other-windows": {
+      "description": "__MSG_hotkeyCommandDiscardOtherWindows__"
+    },
+    "discard-unprotected-other-windows": {
+      "description": "__MSG_hotkeyCommandDiscardUnprotectedOtherWindows__"
+    },
+    "load-all-tabs-in-window": {
+      "description": "__MSG_hotkeyCommandLoadAllTabsInWindow__"
+    },
+    "cancel-tab-loading-in-window": {
+      "description": "__MSG_hotkeyCommandCancelTabLoadingInWindow__"
+    },
+    "mute-audible-tabs-in-window": {
+      "description": "__MSG_hotkeyCommandMuteAudibleTabsInWindow__"
+    },
+    "unmute-muted-tabs-in-window": {
+      "description": "__MSG_hotkeyCommandUnmuteMutedTabsInWindow__"
+    },
+    "toggle-current-tab-protection": {
+      "description": "__MSG_hotkeyCommandToggleCurrentTabProtection__"
+    },
+    "toggle-window-tabs-protection": {
+      "description": "__MSG_hotkeyCommandToggleWindowTabsProtection__"
+    },
+    "clear-all-tab-protections": {
+      "description": "__MSG_hotkeyCommandClearAllTabProtections__"
+    },
+    "open-options": {
+      "description": "__MSG_hotkeyCommandOpenOptions__"
+    },
+    "toggle-unload-minimized-window-inactive-tabs": {
+      "description": "__MSG_hotkeySettingToggleUnloadMinimizedWindowInactiveTabs__"
+    },
+    "toggle-auto-load-focused-window-tabs": {
+      "description": "__MSG_hotkeySettingToggleAutoLoadFocusedWindowTabs__"
+    },
+    "toggle-skip-pinned-tabs": {
+      "description": "__MSG_hotkeySettingToggleSkipPinnedTabs__"
+    },
+    "toggle-skip-audible-tabs": {
+      "description": "__MSG_hotkeySettingToggleSkipAudibleTabs__"
+    },
+    "toggle-skip-active-window-tabs": {
+      "description": "__MSG_hotkeySettingToggleSkipActiveWindowTabs__"
+    },
+    "toggle-skip-private-tabs": {
+      "description": "__MSG_hotkeySettingToggleSkipPrivateTabs__"
+    },
+    "toggle-show-in-context-menu": {
+      "description": "__MSG_hotkeySettingToggleShowInContextMenu__"
+    }
+  }
+}

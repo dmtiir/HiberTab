@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Cần bật gì trong about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Mở <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Tìm <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> và đặt giá trị thành <code>true</code> nếu bạn muốn tab đã ghim cũng được khôi phục theo yêu cầu."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Tìm <code>browser.sessionstore.restore_on_demand</code> và đặt giá trị thành <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Không thể Tắt tiếng thẻ có âm thanh: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Tắt tiếng thẻ có âm thanh: $changed$, lỗi: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Tắt tiếng thẻ có âm thanh: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Tự động giải phóng theo thời gian"
+  },
+  "autoDiscardSection": {
+    "message": "Tự động giải phóng"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Tải thẻ trong cửa sổ đang được focus"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Thời gian trình duyệt không hoạt động trước khi dỡ tải"
+  },
+  "checkPeriodMinutes": {
+    "message": "Tần suất kiểm tra tab"
+  },
+  "checkTabsSection": {
+    "message": "Kiểm tra tab"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Hủy Tải thẻ trong cửa sổ này"
+  },
+  "contextClearAllProtections": {
+    "message": "Xóa bảo vệ khỏi giải phóng khỏi tất cả tab"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Giải phóng tất cả tab không hoạt động"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Giải phóng tất cả tab không hoạt động không được bảo vệ"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Dỡ tải thẻ không hoạt động trong cửa sổ này"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Giải phóng tab không hoạt động trong cửa sổ khác"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Dỡ tải thẻ không hoạt động không được bảo vệ trong cửa sổ này"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Dỡ tải thẻ có âm thanh trong cửa sổ này"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Dỡ tải thẻ không hoạt động không được bảo vệ trong các cửa sổ khác"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Tải tất cả thẻ trong cửa sổ này"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Tắt tiếng thẻ có âm thanh trong cửa sổ này"
+  },
+  "contextSettingTurnOff": {
+    "message": "Tắt"
+  },
+  "contextSettingTurnOn": {
+    "message": "Bật"
+  },
+  "contextSettings": {
+    "message": "Cài đặt…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Chuyển đổi bảo vệ cho tab này"
+  },
+  "currentTabProtection": {
+    "message": "Không giải phóng thẻ này"
+  },
+  "currentTabUnprotection": {
+    "message": "Cho phép giải phóng thẻ này"
+  },
+  "discardAfterMinutes": {
+    "message": "Thời gian giữ tab trong bộ nhớ"
+  },
+  "discardProtectionSection": {
+    "message": "Bảo vệ khỏi dỡ tải thẻ"
+  },
+  "discardedCount": {
+    "message": "Đã giải phóng: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Xong"
+  },
+  "errorDetails": {
+    "message": "Lỗi. Chi tiết nằm trong bảng điều khiển của tiện ích."
+  },
+  "extensionDescription": {
+    "message": "Ngủ đông tab nâng cao cho Firefox với thiết kế ưu tiên quyền riêng tư."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Thông tin chung"
+  },
+  "generalInfoParagraph1": {
+    "message": "Ngủ đông tab nâng cao cho Firefox với thiết kế ưu tiên quyền riêng tư."
+  },
+  "generalInfoParagraph2": {
+    "message": "Tiện ích sử dụng cơ chế giải phóng tab tích hợp của trình duyệt: tab không bị đóng, vẫn nằm trên thanh tab và tải lại khi bạn quay lại tab đó."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Tự động giải phóng theo thời gian giải phóng các tab không hoạt động lâu hơn thời gian đã chọn để giữ tab trong bộ nhớ."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Việc giải phóng thực sự xảy ra trong lần kiểm tra tab tự động tiếp theo."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Tính năng bảo vệ thẻ ngăn việc tự động và thủ công giải phóng thẻ đó trong phiên trình duyệt hiện tại."
+  },
+  "howItWorksHeading": {
+    "message": "Các chế độ chính"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Giới hạn tab trong bộ nhớ đếm các tab hiện đang được tải và giải phóng các tab không hoạt động cũ nếu số tab đã tải vượt quá giới hạn đã chọn."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Tần suất kiểm tra tab ảnh hưởng đến cả tự động giải phóng theo thời gian và giới hạn tab đã tải."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Khoảng thời gian ngắn hơn giúp tiện ích phản ứng nhanh hơn; khoảng thời gian dài hơn chạy kiểm tra nền ít thường xuyên hơn."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Nếu trình duyệt cho phép tiện ích chạy trong cửa sổ riêng tư, cài đặt “Không giải phóng tab riêng tư” sẽ xuất hiện."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Nếu không được phép truy cập cửa sổ riêng tư, tiện ích không thể thấy hoặc quản lý tab riêng tư và sẽ ẩn cài đặt này khỏi giao diện."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Tab đang hoạt động và tab được bảo vệ được tính vào giới hạn, nhưng không bị giải phóng."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Các quy tắc bảo vệ được ưu tiên hơn giới hạn thẻ đã tải. Nếu số thẻ đã tải được bảo vệ cao hơn giới hạn đã chọn, số thẻ còn được tải có thể nhiều hơn giá trị giới hạn."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Bảo vệ này được giữ khi bật hoặc tắt các chế độ của tiện ích, nhưng được đặt lại khi trình duyệt khởi động lại."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Dỡ tải theo cửa sổ và focus có thể dỡ tải thẻ không hoạt động từ cửa sổ thu nhỏ và sau khi trình duyệt không được focus trong thời gian đã chọn."
+  },
+  "infoMessagePrefix": {
+    "message": "Thông tin:"
+  },
+  "infoTab": {
+    "message": "Thông tin"
+  },
+  "interfaceSection": {
+    "message": "Giao diện"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Tiện ích không thể giải phóng tab đang hoạt động trong một cửa sổ. Nếu có nhiều cửa sổ đang mở, mỗi cửa sổ có tab đang hoạt động riêng và tab đó có thể vẫn được tải."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Nếu một tab được trình duyệt hoặc tiện ích khác đánh dấu là được bảo vệ khỏi tự động giải phóng, HiberTab luôn bỏ qua tab đó trong các chế độ tự động và mềm."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Không có cài đặt riêng cho điều này: cờ kỹ thuật này được xem là bảo vệ tab. Lệnh thủ công mạnh vẫn là hành động cưỡng chế rõ ràng của người dùng."
+  },
+  "limitationsHeading": {
+    "message": "Giới hạn"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Tiện ích không đọc nội dung trang và không kiểm tra các trường biểu mẫu: nếu trình duyệt từ chối giải phóng một tab, tiện ích chỉ ghi nhớ mã định danh kỹ thuật của tab và không thử lại cho đến khi bạn quay lại tab đó, đóng tab hoặc khởi động lại trình duyệt."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Tiện ích không giới hạn bộ nhớ theo megabyte. Thay vào đó, nó hoạt động theo các quy tắc dễ hiểu: thời gian giữ tab trong bộ nhớ và giới hạn tab đã tải."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Tiện ích không hiển thị danh sách tab được bảo vệ kèm địa chỉ hoặc tiêu đề vì không đọc URL hoặc tiêu đề tab."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Thay vào đó, tiện ích hiển thị số thẻ được bảo vệ và cung cấp lệnh để bảo vệ một thẻ hoặc xóa bảo vệ khỏi tất cả thẻ."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Một số tab có thể từ chối bị giải phóng nếu trình duyệt cho rằng không an toàn để giải phóng chúng, ví dụ do beforeunload, dữ liệu chưa lưu hoặc hành vi đặc biệt của trang."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Điều này cũng áp dụng cho cửa sổ thu nhỏ hoặc không được focus: HiberTab có thể dỡ tải thẻ không hoạt động ở đó, nhưng trình duyệt không cho phép dỡ tải thẻ đang hoạt động của cửa sổ đó."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Đã hủy tải thẻ — đã bắt đầu: $started$, lỗi: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Đã hủy tải thẻ — đã bắt đầu: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Không thể Tải thẻ: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Tải thẻ — đã bắt đầu: $started$, lỗi: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Tải thẻ — đã bắt đầu: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Nếu lệnh được chạy từ menu ngữ cảnh của một tab, tab đã mở menu đó cũng vẫn được tải."
+  },
+  "manualDiscardHeading": {
+    "message": "Điều khiển thủ công"
+  },
+  "manualHardParagraph": {
+    "message": "Lệnh “Giải phóng tất cả tab không hoạt động” là lệnh giải phóng thủ công mạnh: nó có thể giải phóng tab đã ghim, tab có âm thanh và tab được trình duyệt đánh dấu là được bảo vệ khỏi tự động giải phóng nếu trình duyệt cho phép."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Tuy vậy, lệnh này vẫn không chạm vào tab đang hoạt động, tab đã được giải phóng, tab riêng tư khi giải phóng riêng tư bị tắt, tab được bảo vệ thủ công hoặc tab mà trình duyệt đã từ chối giải phóng."
+  },
+  "manualSoftParagraph": {
+    "message": "Lệnh “Giải phóng tất cả tab không hoạt động không được bảo vệ” là lệnh giải phóng thủ công mềm: nó cũng tôn trọng cài đặt “Bảo vệ khỏi giải phóng” và luôn bỏ qua các tab được trình duyệt hoặc tiện ích khác đánh dấu là được bảo vệ khỏi tự động giải phóng."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Giới hạn tab đã tải"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Giới hạn tab trong bộ nhớ"
+  },
+  "noAudibleTabsFound": {
+    "message": "Không tìm thấy thẻ có âm thanh"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Không có tải thẻ trong cửa sổ này"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Không tìm thấy thẻ đã dỡ tải"
+  },
+  "offShort": {
+    "message": "Tắt"
+  },
+  "openFullSettings": {
+    "message": "Mở cài đặt đầy đủ"
+  },
+  "openOptions": {
+    "message": "Cài đặt"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — cài đặt"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — cài đặt",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Không thể lưu cài đặt. Chi tiết nằm trong bảng điều khiển của tiện ích."
+  },
+  "optionsSubtitle": {
+    "message": "Ngủ đông tab nâng cao cho Firefox với thiết kế ưu tiên quyền riêng tư."
+  },
+  "popupCommandsTab": {
+    "message": "Lệnh"
+  },
+  "popupStatusLoading": {
+    "message": "Đang tải trạng thái…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Dỡ tải tất cả thẻ"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Dỡ tải tất cả thẻ không được bảo vệ"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Dỡ tải thẻ trong cửa sổ này"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Dỡ tải thẻ trong các cửa sổ khác"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Dỡ tải tất cả thẻ không được bảo vệ trong cửa sổ này"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Dỡ tải thẻ có âm thanh trong cửa sổ này"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Dỡ tải tất cả thẻ không được bảo vệ trong các cửa sổ khác"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Các phần popup"
+  },
+  "privacyHeading": {
+    "message": "Quyền riêng tư"
+  },
+  "privacyNoAllSites": {
+    "message": "Không có quyền truy cập tất cả các trang web."
+  },
+  "privacyNoContent": {
+    "message": "Không truy cập nội dung trang hoặc dữ liệu trang web."
+  },
+  "privacyNoContentScripts": {
+    "message": "Không có content scripts và không có mã được chèn vào trang."
+  },
+  "privacyNoHistory": {
+    "message": "Không truy cập lịch sử trình duyệt."
+  },
+  "privacyNoUrls": {
+    "message": "Không truy cập URL, tiêu đề tab hoặc biểu tượng trang web."
+  },
+  "privacyParagraph1": {
+    "message": "Tiện ích chỉ sử dụng các quyền tối thiểu cho bộ hẹn giờ, menu ngữ cảnh và lưu trữ cài đặt."
+  },
+  "privacyParagraph2": {
+    "message": "Tiện ích làm việc với trạng thái kỹ thuật của tab và chỉ lưu cài đặt, mã định danh tab tạm thời và dấu thời gian cần thiết để giải phóng và bảo vệ tab."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Không dỡ các thẻ được dùng gần đây"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Số thẻ gần đây được giữ đã tải"
+  },
+  "protectionCleared": {
+    "message": "Đã xóa bảo vệ"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Cài đặt about:config được khuyến nghị"
+  },
+  "resetDefaults": {
+    "message": "Đặt lại về mặc định"
+  },
+  "settingsTab": {
+    "message": "Cài đặt"
+  },
+  "showInContextMenu": {
+    "message": "Hiển thị trong menu ngữ cảnh của tab"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Không giải phóng các thẻ trong cửa sổ đang hoạt động khỏi bộ nhớ"
+  },
+  "skipAudibleTabs": {
+    "message": "Không giải phóng tab có âm thanh"
+  },
+  "skipPinnedTabs": {
+    "message": "Không giải phóng tab đã ghim"
+  },
+  "skipPrivateTabs": {
+    "message": "Không giải phóng tab riêng tư"
+  },
+  "startupHeading": {
+    "message": "Tắt tải tab không hoạt động khi trình duyệt khởi động"
+  },
+  "startupIntroParagraph1": {
+    "message": "Nếu trình duyệt khôi phục nhiều cửa sổ và tab khi khởi động, bạn có thể tắt tải tab không hoạt động khi khởi động bằng cài đặt của chính trình duyệt."
+  },
+  "startupIntroParagraph2": {
+    "message": "Khi đó các tab không hoạt động ở nền vẫn nằm trên thanh tab nhưng không tải nội dung cho đến khi bạn chọn chúng."
+  },
+  "startupLoadingTab": {
+    "message": "Tải lúc khởi động"
+  },
+  "startupRulesHeading": {
+    "message": "Cách hoạt động cùng các quy tắc của tiện ích"
+  },
+  "startupRulesParagraph1": {
+    "message": "Các cài đặt “Bảo vệ khỏi giải phóng” vẫn hoạt động cho tự động giải phóng và giải phóng thủ công mềm sau khi trình duyệt khởi động."
+  },
+  "startupRulesParagraph2": {
+    "message": "Chúng không thay thế khôi phục tab theo yêu cầu, mà bổ sung cho nó trong quá trình sử dụng trình duyệt bình thường."
+  },
+  "startupRulesParagraph3": {
+    "message": "Nếu trình duyệt vẫn bắt đầu tải các tab không hoạt động khi khởi động, hãy kiểm tra hai tùy chọn <code>about:config</code> này và cài đặt khôi phục phiên trước đó của chính trình duyệt."
+  },
+  "statsDisabled": {
+    "message": "Tự động giải phóng: tắt, Giới hạn: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Đã tải $loaded$, Đã giải phóng $unloaded$, Được bảo vệ $protected$, Giới hạn: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Kiểm tra thẻ"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Tải thẻ đang chạy"
+  },
+  "tabLoadingCanceled": {
+    "message": "Đã hủy tải thẻ"
+  },
+  "tabLoadingSection": {
+    "message": "Tải thẻ"
+  },
+  "tabUnloadingSection": {
+    "message": "Dỡ tải thẻ không hoạt động"
+  },
+  "tabs100Label": {
+    "message": "100 tab"
+  },
+  "tabs10Label": {
+    "message": "10 tab"
+  },
+  "tabs150Label": {
+    "message": "150 tab"
+  },
+  "tabs15Label": {
+    "message": "15 tab"
+  },
+  "tabs200Label": {
+    "message": "200 tab"
+  },
+  "tabs20Label": {
+    "message": "20 tab"
+  },
+  "tabs300Label": {
+    "message": "300 tab"
+  },
+  "tabs30Label": {
+    "message": "30 tab"
+  },
+  "tabs400Label": {
+    "message": "400 thẻ"
+  },
+  "tabs40Label": {
+    "message": "40 tab"
+  },
+  "tabs500Label": {
+    "message": "500 thẻ"
+  },
+  "tabs50Label": {
+    "message": "50 tab"
+  },
+  "tabs600Label": {
+    "message": "600 thẻ"
+  },
+  "tabs60Label": {
+    "message": "60 tab"
+  },
+  "tabs700Label": {
+    "message": "700 thẻ"
+  },
+  "tabs70Label": {
+    "message": "70 tab"
+  },
+  "tabs80Label": {
+    "message": "80 tab"
+  },
+  "tabs90Label": {
+    "message": "90 tab"
+  },
+  "tabsCount": {
+    "message": "$count$ tab",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Các phần cài đặt"
+  },
+  "time10Label": {
+    "message": "10 phút"
+  },
+  "time10Menu": {
+    "message": "10 phút"
+  },
+  "time15Label": {
+    "message": "15 phút"
+  },
+  "time15Menu": {
+    "message": "15 phút"
+  },
+  "time1Label": {
+    "message": "1 phút"
+  },
+  "time1Menu": {
+    "message": "1 phút"
+  },
+  "time20Label": {
+    "message": "20 phút"
+  },
+  "time20Menu": {
+    "message": "20 phút"
+  },
+  "time2Label": {
+    "message": "2 phút"
+  },
+  "time2Menu": {
+    "message": "2 phút"
+  },
+  "time30Label": {
+    "message": "30 phút"
+  },
+  "time30Menu": {
+    "message": "30 phút"
+  },
+  "time5Label": {
+    "message": "5 phút"
+  },
+  "time5Menu": {
+    "message": "5 phút"
+  },
+  "time60Label": {
+    "message": "60 phút"
+  },
+  "time60Menu": {
+    "message": "60 phút"
+  },
+  "timeHalfLabel": {
+    "message": "0,5 phút"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 phút"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Dỡ tải thẻ không hoạt động trong cửa sổ thu nhỏ"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Dỡ tải thẻ không hoạt động khi trình duyệt không được focus"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Vì sao tiện ích không thể tự chuyển cài đặt này"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Các tùy chọn này thuộc về cài đặt khôi phục phiên nội bộ của trình duyệt."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Một WebExtension thông thường không thể tự do thay đổi giá trị <code>about:config</code> và không thể can thiệp trước khi cơ chế khôi phục phiên của trình duyệt bắt đầu."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Vì vậy HiberTab không hiển thị một công tắc không thể thực sự thay đổi cài đặt này."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Bảo vệ thực sự trước khi tải phải được bật thủ công trong cài đặt trình duyệt. Sau khi trình duyệt khởi động, tiện ích sẽ tiếp tục quản lý việc giải phóng tab theo các quy tắc riêng."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Dỡ tải theo cửa sổ và focus"
+  },
+  "windowTabsProtection": {
+    "message": "Không dỡ tải thẻ trong cửa sổ này"
+  },
+  "windowTabsUnprotection": {
+    "message": "Cho phép dỡ tải thẻ trong cửa sổ này"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Bật tiếng cho thẻ đã tắt tiếng trong cửa sổ này"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Không thể Bật tiếng cho thẻ đã tắt tiếng: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Bật tiếng cho thẻ đã tắt tiếng: $changed$, lỗi: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Bật tiếng cho thẻ đã tắt tiếng: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Không tìm thấy thẻ đã tắt tiếng trong cửa sổ này"
+  },
+  "hotkeysTab": {
+    "message": "Phím tắt"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Tên"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Phím tắt"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Chưa đặt"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Cài đặt phím tắt không khả dụng trong trình duyệt này."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Dỡ tải tất cả thẻ"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Dỡ tải tất cả thẻ không được bảo vệ"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Dỡ tải thẻ không hoạt động trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Dỡ tải thẻ không hoạt động không được bảo vệ trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Dỡ tải thẻ có âm thanh trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Dỡ tải thẻ không hoạt động trong các cửa sổ khác"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Dỡ tải thẻ không hoạt động không được bảo vệ trong các cửa sổ khác"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Tải tất cả thẻ trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Hủy Tải thẻ trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Tắt tiếng thẻ có âm thanh trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Bật tiếng cho thẻ đã tắt tiếng trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Bật/tắt bảo vệ khỏi giải phóng cho thẻ này"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Chuyển đổi Bảo vệ khỏi dỡ tải thẻ trong cửa sổ đang được focus"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Xóa Bảo vệ khỏi dỡ tải thẻ"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Mở HiberTab Cài đặt"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Hành động"
+  },
+  "hotkeysChange": {
+    "message": "Thay đổi"
+  },
+  "hotkeysClear": {
+    "message": "Xóa"
+  },
+  "hotkeysCancel": {
+    "message": "Hủy"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Nhấn phím tắt mới…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Đã lưu phím tắt."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Đã xóa phím tắt."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Chỉnh sửa phím tắt không khả dụng trong trình duyệt này."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Không thể lưu phím tắt. Hãy thử phím tắt khác."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Nhấn phím tắt với Ctrl, Alt hoặc Command cộng với một phím khác."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Đã hủy thay đổi phím tắt."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Lệnh"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Cài đặt"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Chuyển đổi Dỡ tải thẻ không hoạt động trong cửa sổ thu nhỏ"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Chuyển đổi Tải thẻ trong cửa sổ đang được focus"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Chuyển đổi Không dỡ tải thẻ"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Chuyển đổi Không dỡ tải thẻ có âm thanh"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Chuyển đổi Không dỡ tải thẻ trong cửa sổ đang hoạt động"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Chuyển đổi Không dỡ tải thẻ"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Chuyển đổi trong menu ngữ cảnh của thẻ"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Lệnh — Phím tắt"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Cài đặt — Phím tắt"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Tab đã dỡ tải"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Vì sao HiberTab không tự làm việc này"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab dỡ tải các tab thông qua cơ chế discard tích hợp của trình duyệt."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox không cung cấp cho WebExtensions API chính thức an toàn để tạo kiểu cho từng tab riêng lẻ trong thanh tab của trình duyệt."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Vì vậy, giao diện của tab đã dỡ tải phải được cấu hình qua tệp giao diện tùy chỉnh userChrome.css của trình duyệt, không phải qua tiện ích mở rộng."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Cách bật userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Mở <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Tìm <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> và đặt giá trị thành <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Mở <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Tìm <code>Profile Folder</code> / <code>Thư mục hồ sơ</code> và mở thư mục đó."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Tạo thư mục tên <code>chrome</code> trong thư mục hồ sơ nếu thư mục đó chưa tồn tại."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Tạo tệp tên <code>userChrome.css</code> trong thư mục <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Dán ví dụ CSS bên dưới."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Khởi động lại hoàn toàn Firefox hoặc LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Đường dẫn macOS thường gặp"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Đường dẫn userChrome.css thường gặp"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Cách an toàn nhất vẫn là mở thư mục hồ sơ thật từ about:support, vì tên hồ sơ khác nhau trên mỗi bản cài đặt."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Ví dụ CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Hiệu ứng favicon chỉ áp dụng cho ảnh favicon. Nó không áp dụng bộ lọc cho toàn bộ tab."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Ví dụ CSS cho tab đã dỡ tải"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Cách tắt các hiệu ứng không cần thiết"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Tất cả các khối CSS đều độc lập. Bạn không cần dùng tất cả."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Để tắt một khối, đặt <code>/*</code> trước nó và <code>*/</code> sau nó. Để bật lại, hãy xóa hai dấu chú thích đó."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Không bật cùng lúc khối favicon grayscale thông thường và khối favicon grayscale + invert tùy chọn. Hãy chọn một kiểu favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Hiệu năng"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Hiệu ứng này sẽ nhẹ vì bộ lọc chỉ giới hạn ở ảnh favicon nhỏ."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Thứ tự ít tốn tài nguyên hơn là: tạo kiểu văn bản, thêm dấu mặt trăng tùy chọn cạnh favicon, rồi chỉ áp dụng grayscale cho favicon. Nên để invert hoàn toàn là tùy chọn."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Tránh blur, animation, bóng lớn và bộ lọc trên toàn bộ tab. Chúng tốn tài nguyên hơn và không cần thiết ở đây."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Nếu bạn mở hàng trăm tab và muốn thiết lập nhẹ nhất, chỉ giữ các khối kiểu văn bản và kiểu favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Giới hạn quan trọng"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css là tùy chỉnh hồ sơ trình duyệt, không phải một phần của HiberTab. Các bản cập nhật Firefox hoặc LibreWolf có thể thay đổi selector tab nội bộ, vì vậy CSS có thể cần chỉnh lại sau này."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Tốc độ tải thẻ"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Nhanh"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Chậm"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab có thể tự động tải các thẻ đã được dỡ tải trong cửa sổ đang được focus sau một khoảng trễ ngắn. Thiết lập tốc độ tải thẻ áp dụng cho cả tải tự động ở cửa sổ đang focus và lệnh tải thủ công: chế độ nhanh gửi nhanh các lệnh tải lại theo lô, còn chế độ chậm khởi động thẻ cẩn thận hơn và có thể hủy trước khi các thẻ còn lại được bắt đầu."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab có thể bảo vệ thẻ đã ghim, thẻ có âm thanh, thẻ trong cửa sổ đang hoạt động, thẻ dùng gần đây, thẻ được bảo vệ thủ công và thẻ riêng tư khi quyền truy cập cửa sổ riêng tư được cho phép. Các thẻ được trình duyệt bảo vệ luôn được tôn trọng trong chế độ tự động và chế độ mềm."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Điều khiển thủ công có thể dỡ tải hoặc tải thẻ trong cửa sổ hiện tại, các cửa sổ khác hoặc tất cả cửa sổ. Lệnh âm thanh có thể dỡ tải thẻ có âm thanh, tắt tiếng thẻ có âm thanh hoặc bật lại tiếng cho thẻ đã tắt tiếng trong cửa sổ hiện tại. Phím tắt có thể chạy lệnh và chuyển đổi các thiết lập đã chọn mà không cần mở popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popup có các thẻ Lệnh và Thiết lập cho thao tác nhanh và các tùy chọn thường dùng. Trang thiết lập đầy đủ có các thẻ Thiết lập, Phím tắt, Tải khi khởi động, Chế độ xem thẻ đã dỡ tải và Thông tin. Mục HiberTab trong menu ngữ cảnh của thẻ trình duyệt có thể được hiển thị hoặc ẩn, và trang xem thẻ đã dỡ tải giải thích cách tạo kiểu cho chúng bằng userChrome.css."
+  }
+}

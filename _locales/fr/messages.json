@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "À activer dans about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Ouvrez <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Recherchez <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> et définissez sa valeur sur <code>true</code> si vous voulez que les onglets épinglés soient aussi restaurés à la demande."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Recherchez <code>browser.sessionstore.restore_on_demand</code> et définissez sa valeur sur <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Impossible de Couper le son de onglets avec audio: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Couper le son de onglets avec audio: $changed$, échecs: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Couper le son de onglets avec audio: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Déchargement automatique selon le temps"
+  },
+  "autoDiscardSection": {
+    "message": "Déchargement automatique"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Charger onglets dans la fenêtre active"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Durée d’inactivité du navigateur avant le déchargement"
+  },
+  "checkPeriodMinutes": {
+    "message": "Fréquence de vérification des onglets"
+  },
+  "checkTabsSection": {
+    "message": "Vérification des onglets"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Annuler Chargement des onglets dans cette fenêtre"
+  },
+  "contextClearAllProtections": {
+    "message": "Supprimer la protection contre le déchargement de tous les onglets"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Décharger tous les onglets inactifs"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Décharger tous les onglets inactifs non protégés"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Décharger onglets inactifs dans cette fenêtre"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Décharger les onglets inactifs des autres fenêtres"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Décharger onglets inactifs non protégés dans cette fenêtre"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Décharger onglets avec audio dans cette fenêtre"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Décharger onglets inactifs non protégés dans les autres fenêtres"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Charger tous les onglets dans cette fenêtre"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Couper le son de onglets avec audio dans cette fenêtre"
+  },
+  "contextSettingTurnOff": {
+    "message": "Désactiver"
+  },
+  "contextSettingTurnOn": {
+    "message": "Activer"
+  },
+  "contextSettings": {
+    "message": "Paramètres…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Activer/désactiver la protection de cet onglet"
+  },
+  "currentTabProtection": {
+    "message": "Ne pas décharger cet onglet"
+  },
+  "currentTabUnprotection": {
+    "message": "Autoriser le déchargement de cet onglet"
+  },
+  "discardAfterMinutes": {
+    "message": "Durée de conservation d’un onglet en mémoire"
+  },
+  "discardProtectionSection": {
+    "message": "Protection contre le déchargement des onglets"
+  },
+  "discardedCount": {
+    "message": "Déchargés : $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Terminé"
+  },
+  "errorDetails": {
+    "message": "Erreur. Les détails se trouvent dans la console de l’extension."
+  },
+  "extensionDescription": {
+    "message": "Hibernation avancée des onglets pour Firefox, avec une conception axée sur la confidentialité."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Informations générales"
+  },
+  "generalInfoParagraph1": {
+    "message": "Hibernation avancée des onglets pour Firefox, avec une conception axée sur la confidentialité."
+  },
+  "generalInfoParagraph2": {
+    "message": "L’extension utilise le mécanisme intégré de déchargement des onglets du navigateur : un onglet n’est pas fermé, il reste dans la barre d’onglets et se recharge lorsque vous y revenez."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Le déchargement automatique selon le temps décharge les onglets restés inactifs plus longtemps que la durée choisie de conservation d’un onglet en mémoire."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Le déchargement effectif a lieu lors de la prochaine vérification automatique des onglets."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "La protection d’un onglet empêche son déchargement automatique et manuel pendant la session actuelle du navigateur."
+  },
+  "howItWorksHeading": {
+    "message": "Modes principaux"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "La limite d’onglets en mémoire compte les onglets actuellement chargés et décharge les anciens onglets inactifs si le nombre d’onglets chargés dépasse la limite choisie."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "La fréquence de vérification des onglets agit à la fois sur le déchargement automatique selon le temps et sur la limite d’onglets chargés."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Un intervalle plus court rend l’extension plus réactive ; un intervalle plus long exécute moins souvent les vérifications en arrière-plan."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Si le navigateur autorise l’extension à s’exécuter dans les fenêtres privées, le paramètre « Ne pas décharger les onglets privés » apparaît."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Si l’accès aux fenêtres privées n’est pas autorisé, l’extension ne peut pas voir ni gérer les onglets privés et masque ce paramètre dans l’interface."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Les onglets actifs et protégés sont comptabilisés dans la limite, mais ne sont pas déchargés."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Les règles de protection sont prioritaires sur la limite d’onglets chargés. Si le nombre d’onglets chargés protégés est supérieur à la limite sélectionnée, plus d’onglets peuvent rester chargés que la valeur de cette limite."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Cette protection est conservée lorsque les modes de l’extension sont activés ou désactivés, mais elle est réinitialisée au redémarrage du navigateur."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Le déchargement par fenêtre et focus peut décharger les onglets inactifs des fenêtres réduites et après que le navigateur n’a pas été au premier plan pendant la durée sélectionnée."
+  },
+  "infoMessagePrefix": {
+    "message": "Information :"
+  },
+  "infoTab": {
+    "message": "Informations"
+  },
+  "interfaceSection": {
+    "message": "Interface utilisateur"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "L’extension ne peut pas décharger l’onglet actif d’une fenêtre. Si plusieurs fenêtres sont ouvertes, chaque fenêtre possède son propre onglet actif, qui peut rester chargé."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Si un onglet est marqué par le navigateur ou une autre extension comme protégé contre le déchargement automatique, HiberTab l’ignore toujours dans les modes automatiques et doux."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Il n’existe pas de paramètre séparé pour cela : ce marqueur technique est traité comme une protection de l’onglet. La commande manuelle stricte reste une action forcée explicite de l’utilisateur."
+  },
+  "limitationsHeading": {
+    "message": "Limites"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "L’extension ne lit pas le contenu des pages et n’inspecte pas les champs de formulaire : si le navigateur refuse de décharger un onglet, l’extension ne mémorise que l’identifiant technique de l’onglet et ne réessaie pas avant que vous reveniez à cet onglet, que vous le fermiez ou que vous redémarriez le navigateur."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "L’extension ne limite pas la mémoire en mégaoctets. Elle fonctionne plutôt avec des règles compréhensibles : durée de conservation d’un onglet en mémoire et limite d’onglets chargés."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "L’extension n’affiche pas de liste d’onglets protégés avec adresses ou titres, car elle ne lit pas les URL ni les titres d’onglets."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "À la place, l’extension affiche le nombre d’onglets protégés et fournit des commandes pour protéger un onglet ou supprimer la protection de tous les onglets."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Certains onglets peuvent refuser d’être déchargés si le navigateur estime qu’il n’est pas sûr de les décharger, par exemple à cause de beforeunload, de données non enregistrées ou d’un comportement spécial de la page."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Cela s’applique aussi aux fenêtres réduites ou non actives : HiberTab peut y décharger les onglets inactifs, mais le navigateur ne permet pas de décharger l’onglet actif de cette fenêtre."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Chargement des onglets annulé — démarrés: $started$, échecs: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Chargement des onglets annulé — démarrés: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Impossible de Chargement des onglets: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Chargement des onglets — démarrés: $started$, échecs: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Chargement des onglets — démarrés: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Si la commande est lancée depuis le menu contextuel d’un onglet, l’onglet qui a ouvert le menu reste également chargé."
+  },
+  "manualDiscardHeading": {
+    "message": "Commandes manuelles"
+  },
+  "manualHardParagraph": {
+    "message": "La commande « Décharger tous les onglets inactifs » est une commande manuelle stricte : elle peut décharger les onglets épinglés, les onglets avec audio et les onglets marqués par le navigateur comme protégés contre le déchargement automatique si le navigateur l’autorise."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Elle ne touche toutefois pas aux onglets actifs, aux onglets déjà déchargés, aux onglets privés lorsque le déchargement privé est désactivé, aux onglets protégés manuellement ni aux onglets que le navigateur a déjà refusé de décharger."
+  },
+  "manualSoftParagraph": {
+    "message": "La commande « Décharger tous les onglets inactifs non protégés » est une commande manuelle douce : elle respecte en plus les paramètres de « Protection contre le déchargement » et ignore toujours les onglets marqués par le navigateur ou une autre extension comme protégés contre le déchargement automatique."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Limite d’onglets chargés"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Limite d’onglets en mémoire"
+  },
+  "noAudibleTabsFound": {
+    "message": "Aucun onglet avec audio trouvé"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Aucun chargement d’onglets dans cette fenêtre"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Aucun onglet déchargé trouvé"
+  },
+  "offShort": {
+    "message": "Désactivé"
+  },
+  "openFullSettings": {
+    "message": "Ouvrir les paramètres complets"
+  },
+  "openOptions": {
+    "message": "Paramètres"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — paramètres"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — paramètres",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Impossible d’enregistrer les paramètres. Les détails se trouvent dans la console de l’extension."
+  },
+  "optionsSubtitle": {
+    "message": "Hibernation avancée des onglets pour Firefox, avec une conception axée sur la confidentialité."
+  },
+  "popupCommandsTab": {
+    "message": "Commandes"
+  },
+  "popupStatusLoading": {
+    "message": "Chargement de l’état…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Décharger tous les onglets"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Décharger tous les onglets non protégés"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Décharger onglets dans cette fenêtre"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Décharger onglets dans les autres fenêtres"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Décharger tous les onglets non protégés dans cette fenêtre"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Décharger onglets avec audio dans cette fenêtre"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Décharger tous les onglets non protégés dans les autres fenêtres"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Sections du popup"
+  },
+  "privacyHeading": {
+    "message": "Confidentialité"
+  },
+  "privacyNoAllSites": {
+    "message": "Aucune autorisation d’accès à tous les sites web."
+  },
+  "privacyNoContent": {
+    "message": "Aucun accès au contenu des pages ni aux données des sites web."
+  },
+  "privacyNoContentScripts": {
+    "message": "Aucun script de contenu et aucun code injecté dans les pages."
+  },
+  "privacyNoHistory": {
+    "message": "Aucun accès à l’historique du navigateur."
+  },
+  "privacyNoUrls": {
+    "message": "Aucun accès aux URL, aux titres des onglets ni aux icônes des sites."
+  },
+  "privacyParagraph1": {
+    "message": "L’extension utilise uniquement les autorisations minimales pour les minuteurs, les menus contextuels et le stockage des paramètres."
+  },
+  "privacyParagraph2": {
+    "message": "Elle fonctionne avec l’état technique des onglets et ne stocke que les paramètres, les identifiants temporaires d’onglets et les horodatages nécessaires pour décharger et protéger les onglets."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Ne pas décharger les onglets récemment utilisés"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Nombre d’onglets récents à garder chargés"
+  },
+  "protectionCleared": {
+    "message": "Protection supprimée"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Paramètres about:config recommandés"
+  },
+  "resetDefaults": {
+    "message": "Rétablir les valeurs par défaut"
+  },
+  "settingsTab": {
+    "message": "Paramètres"
+  },
+  "showInContextMenu": {
+    "message": "Afficher dans le menu contextuel de l’onglet"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Ne pas décharger les onglets de la fenêtre active"
+  },
+  "skipAudibleTabs": {
+    "message": "Ne pas décharger les onglets avec audio"
+  },
+  "skipPinnedTabs": {
+    "message": "Ne pas décharger les onglets épinglés"
+  },
+  "skipPrivateTabs": {
+    "message": "Ne pas décharger les onglets privés"
+  },
+  "startupHeading": {
+    "message": "Désactiver le chargement des onglets inactifs au démarrage du navigateur"
+  },
+  "startupIntroParagraph1": {
+    "message": "Si le navigateur restaure de nombreuses fenêtres et de nombreux onglets au démarrage, vous pouvez désactiver le chargement des onglets inactifs au démarrage dans les paramètres du navigateur."
+  },
+  "startupIntroParagraph2": {
+    "message": "Les onglets inactifs en arrière-plan restent alors dans la barre d’onglets, mais leur contenu n’est pas chargé tant que vous ne les sélectionnez pas."
+  },
+  "startupLoadingTab": {
+    "message": "Chargement initial"
+  },
+  "startupRulesHeading": {
+    "message": "Comment cela fonctionne avec les règles de l’extension"
+  },
+  "startupRulesParagraph1": {
+    "message": "Les paramètres de « Protection contre le déchargement » continuent de fonctionner pour le déchargement automatique et le déchargement manuel doux après le démarrage du navigateur."
+  },
+  "startupRulesParagraph2": {
+    "message": "Ils ne remplacent pas la restauration des onglets à la demande ; ils la complètent pendant l’utilisation normale du navigateur."
+  },
+  "startupRulesParagraph3": {
+    "message": "Si le navigateur commence tout de même à charger les onglets inactifs au démarrage, vérifiez ces deux préférences dans <code>about:config</code> ainsi que les paramètres de restauration de la session précédente du navigateur."
+  },
+  "statsDisabled": {
+    "message": "Déchargement automatique : désactivé, Limite : $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Chargés $loaded$, Déchargés $unloaded$, Protégés $protected$, Limite : $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Vérification des onglets"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Le chargement des onglets est déjà en cours"
+  },
+  "tabLoadingCanceled": {
+    "message": "Chargement des onglets annulé"
+  },
+  "tabLoadingSection": {
+    "message": "Chargement des onglets"
+  },
+  "tabUnloadingSection": {
+    "message": "Déchargement des onglets inactifs"
+  },
+  "tabs100Label": {
+    "message": "100 onglets"
+  },
+  "tabs10Label": {
+    "message": "10 onglets"
+  },
+  "tabs150Label": {
+    "message": "150 onglets"
+  },
+  "tabs15Label": {
+    "message": "15 onglets"
+  },
+  "tabs200Label": {
+    "message": "200 onglets"
+  },
+  "tabs20Label": {
+    "message": "20 onglets"
+  },
+  "tabs300Label": {
+    "message": "300 onglets"
+  },
+  "tabs30Label": {
+    "message": "30 onglets"
+  },
+  "tabs400Label": {
+    "message": "400 onglets"
+  },
+  "tabs40Label": {
+    "message": "40 onglets"
+  },
+  "tabs500Label": {
+    "message": "500 onglets"
+  },
+  "tabs50Label": {
+    "message": "50 onglets"
+  },
+  "tabs600Label": {
+    "message": "600 onglets"
+  },
+  "tabs60Label": {
+    "message": "60 onglets"
+  },
+  "tabs700Label": {
+    "message": "700 onglets"
+  },
+  "tabs70Label": {
+    "message": "70 onglets"
+  },
+  "tabs80Label": {
+    "message": "80 onglets"
+  },
+  "tabs90Label": {
+    "message": "90 onglets"
+  },
+  "tabsCount": {
+    "message": "$count$ onglets",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Sections des paramètres"
+  },
+  "time10Label": {
+    "message": "10 minutes"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minutes"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minute"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minutes"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minutes"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minutes"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minutes"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minutes"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minute"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Décharger onglets inactifs dans les fenêtres réduites"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Décharger onglets inactifs quand le navigateur n’est pas au premier plan"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Pourquoi l’extension ne peut pas modifier cela elle-même"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Ces préférences appartiennent aux paramètres internes de restauration de session du navigateur."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Une WebExtension classique ne peut pas modifier librement les valeurs de <code>about:config</code> ni intervenir avant le démarrage du mécanisme de restauration de session du navigateur."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "C’est pourquoi HiberTab n’affiche pas un interrupteur qui ne pourrait pas modifier ce paramètre."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "La vraie protection avant chargement doit être activée manuellement dans les paramètres du navigateur. Après le démarrage du navigateur, l’extension continuera à gérer le déchargement des onglets selon ses propres règles."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Déchargement par fenêtre et focus"
+  },
+  "windowTabsProtection": {
+    "message": "Ne pas décharger onglets dans cette fenêtre"
+  },
+  "windowTabsUnprotection": {
+    "message": "Autoriser le déchargement de onglets dans cette fenêtre"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Rétablir le son de onglets coupés dans cette fenêtre"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Impossible de Rétablir le son de onglets coupés: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Rétablir le son de onglets coupés: $changed$, échecs: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Rétablir le son de onglets coupés: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Aucun onglet coupé trouvé dans cette fenêtre"
+  },
+  "hotkeysTab": {
+    "message": "Raccourcis"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nom"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Raccourci"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Non défini"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Les paramètres de raccourcis ne sont pas disponibles dans ce navigateur."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Décharger tous les onglets"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Décharger tous les onglets non protégés"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Décharger onglets inactifs dans la fenêtre active"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Décharger onglets inactifs non protégés dans la fenêtre active"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Décharger onglets avec audio dans la fenêtre active"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Décharger onglets inactifs dans les autres fenêtres"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Décharger onglets inactifs non protégés dans les autres fenêtres"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Charger tous les onglets dans la fenêtre active"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Annuler Chargement des onglets dans la fenêtre active"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Couper le son de onglets avec audio dans la fenêtre active"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Rétablir le son de onglets coupés dans la fenêtre active"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Activer/désactiver la protection contre le déchargement pour cet onglet"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Basculer Protection contre le déchargement des onglets dans la fenêtre active"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Effacer Protection contre le déchargement des onglets"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Ouvrez HiberTab Paramètres"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Actions disponibles"
+  },
+  "hotkeysChange": {
+    "message": "Modifier"
+  },
+  "hotkeysClear": {
+    "message": "Effacer"
+  },
+  "hotkeysCancel": {
+    "message": "Annuler"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Appuyez sur un nouveau raccourci…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Raccourci enregistré."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Raccourci effacé."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "La modification des raccourcis n’est pas disponible dans ce navigateur."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Impossible d’enregistrer le raccourci. Essayez-en un autre."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Appuyez sur un raccourci avec Ctrl, Alt ou Command plus une autre touche."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Modification du raccourci annulée."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Commandes"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Paramètres"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Basculer Décharger onglets inactifs dans les fenêtres réduites"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Basculer Charger onglets dans la fenêtre active"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Basculer Ne pas décharger onglets"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Basculer Ne pas décharger onglets avec audio"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Basculer Ne pas décharger onglets dans la fenêtre active"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Basculer Ne pas décharger onglets"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Basculer dans le menu contextuel de l’onglet"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Commandes — Raccourci"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Paramètres — Raccourci"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Onglets déchargés"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Pourquoi HiberTab ne le fait pas lui-même"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab décharge les onglets avec le mécanisme intégré de mise au rebut du navigateur."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox ne fournit pas aux WebExtensions d’API officielle sûre pour styliser des onglets individuels dans la barre d’onglets du navigateur."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "L’apparence des onglets déchargés doit donc être configurée via le fichier de thème personnalisé userChrome.css du navigateur, et non via l’extension."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Comment activer userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Ouvrez <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Recherchez <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> et définissez la valeur sur <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Ouvrez <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Trouvez <code>Profile Folder</code> / <code>Dossier de profil</code> et ouvrez ce dossier."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Créez un dossier nommé <code>chrome</code> dans le dossier de profil s’il n’existe pas."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Créez un fichier nommé <code>userChrome.css</code> dans le dossier <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Collez l’exemple CSS ci-dessous."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Redémarrez complètement Firefox ou LibreWolf."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Chemins macOS typiques"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Chemins typiques vers userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Le plus sûr reste d’ouvrir le vrai dossier de profil depuis about:support, car les noms de profil diffèrent selon les installations."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "Exemple CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "L’effet sur le favicon s’applique uniquement à l’image du favicon. Il n’applique pas de filtres à tout l’onglet."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "Exemple CSS pour les onglets déchargés"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Comment désactiver les effets inutiles"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Tous les blocs CSS sont indépendants. Vous n’êtes pas obligé de tous les utiliser."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Pour désactiver un bloc, placez <code>/*</code> avant celui-ci et <code>*/</code> après. Pour le réactiver, supprimez ces deux marqueurs de commentaire."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "N’activez pas en même temps le bloc favicon en niveaux de gris normal et le bloc optionnel niveaux de gris + inversion. Choisissez un seul style de favicon."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Performances"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Cet effet devrait être peu coûteux, car le filtre se limite à la petite image du favicon."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "L’ordre le moins coûteux est : styliser le texte, ajouter le repère de lune optionnel près du favicon, puis appliquer les niveaux de gris uniquement au favicon. Il vaut mieux garder l’inversion complète comme option."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Évitez le flou, les animations, les grandes ombres et les filtres sur tout l’onglet. Ils sont plus coûteux et inutiles ici."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Si vous gardez des centaines d’onglets ouverts et voulez la configuration la plus légère, conservez seulement les blocs de style du texte et du favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Limitation importante"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css est une personnalisation du profil du navigateur, pas une partie de HiberTab. Les mises à jour de Firefox ou LibreWolf peuvent modifier les sélecteurs internes des onglets, le CSS pourra donc nécessiter des ajustements plus tard."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Vitesse de chargement des onglets"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Rapide"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lente"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab peut charger automatiquement les onglets déchargés dans la fenêtre active après un court délai. Le réglage de vitesse de chargement s’applique au chargement automatique de la fenêtre active et à la commande manuelle : le mode rapide envoie rapidement des commandes de rechargement par lots, tandis que le mode lent démarre les onglets plus prudemment et peut être annulé avant le démarrage des onglets restants."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab peut protéger les onglets épinglés, les onglets avec audio, les onglets de la fenêtre active, les onglets récemment utilisés, les onglets protégés manuellement et les onglets privés lorsque l’accès aux fenêtres privées est autorisé. Les onglets protégés par le navigateur sont toujours respectés dans les modes automatique et doux."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Les commandes manuelles peuvent décharger ou charger des onglets dans la fenêtre actuelle, dans d’autres fenêtres ou dans toutes les fenêtres. Les commandes audio peuvent décharger les onglets audibles, couper le son des onglets audibles ou réactiver les onglets muets dans la fenêtre actuelle. Les raccourcis peuvent lancer des commandes et modifier certains réglages sans ouvrir le popup."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Le popup contient les onglets Commandes et Paramètres pour les actions rapides et les options fréquentes. La page complète des paramètres contient Paramètres, Raccourcis, Chargement initial, Onglets déchargés et Informations. L’entrée HiberTab dans le menu contextuel des onglets du navigateur peut être affichée ou masquée, et la page des onglets déchargés explique comment les styliser avec userChrome.css."
+  }
+}

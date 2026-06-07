@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Mit kell bekapcsolni az about:config alatt"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Nyissa meg <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Keresse meg a <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> beállítást, és állítsa <code>true</code> értékre, ha azt szeretné, hogy a rögzített lapok is igény szerint álljanak vissza."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Keresse meg a <code>browser.sessionstore.restore_on_demand</code> beállítást, és állítsa <code>true</code> értékre."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Nem sikerült Némítás hangot lejátszó lapok: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Némítás hangot lejátszó lapok: $changed$, sikertelen: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Némítás hangot lejátszó lapok: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatikus felszabadítás a memóriából idő alapján"
+  },
+  "autoDiscardSection": {
+    "message": "Automatikus felszabadítás a memóriából"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Betöltés lapok a fókuszban lévő ablakban"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Böngésző inaktivitási ideje kirakás előtt"
+  },
+  "checkPeriodMinutes": {
+    "message": "Lapellenőrzés gyakorisága"
+  },
+  "checkTabsSection": {
+    "message": "Lapellenőrzés"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Mégse Lapok betöltése ebben az ablakban"
+  },
+  "contextClearAllProtections": {
+    "message": "Memóriából való felszabadítás elleni védelem törlése minden lapról"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Összes inaktív lap felszabadítása a memóriából"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Összes inaktív nem védett lap felszabadítása a memóriából"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Kirakás inaktív lapok ebben az ablakban"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Inaktív lapok felszabadítása a memóriából más ablakokban"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Kirakás inaktív nem védett lapok ebben az ablakban"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Kirakás hangot lejátszó lapok ebben az ablakban"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Kirakás inaktív nem védett lapok más ablakokban"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Betöltés összes lap ebben az ablakban"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Némítás hangot lejátszó lapok ebben az ablakban"
+  },
+  "contextSettingTurnOff": {
+    "message": "Kikapcsolás"
+  },
+  "contextSettingTurnOn": {
+    "message": "Bekapcsolás"
+  },
+  "contextSettings": {
+    "message": "Beállítások…"
+  },
+  "contextToggleTabProtection": {
+    "message": "A lap védelmének váltása"
+  },
+  "currentTabProtection": {
+    "message": "Ne ürítse ki ezt a lapot a memóriából"
+  },
+  "currentTabUnprotection": {
+    "message": "Engedélyezze ennek a lapnak a kiürítését"
+  },
+  "discardAfterMinutes": {
+    "message": "Lap memóriában tartásának ideje"
+  },
+  "discardProtectionSection": {
+    "message": "Védelem lapkirakás ellen"
+  },
+  "discardedCount": {
+    "message": "Felszabadítva a memóriából: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Kész"
+  },
+  "errorDetails": {
+    "message": "Hiba. A részletek a kiegészítő konzoljában találhatók."
+  },
+  "extensionDescription": {
+    "message": "Fejlett lap-hibernálás Firefoxhoz, adatvédelem-első kialakítással."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Általános információ"
+  },
+  "generalInfoParagraph1": {
+    "message": "Fejlett lap-hibernálás Firefoxhoz, adatvédelem-első kialakítással."
+  },
+  "generalInfoParagraph2": {
+    "message": "A kiegészítő a böngésző beépített mechanizmusát használja a lapok memóriából való felszabadítására: a lap nem záródik be, a lapsávon marad, és újratöltődik, amikor visszatér rá."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Az időalapú automatikus felszabadítás a memóriából azokat a lapokat szabadítja fel, amelyek hosszabb ideje inaktívak, mint a kiválasztott memóriában tartási idő."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "A tényleges felszabadítás a következő automatikus lapellenőrzéskor történik."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "A lapvédelem megakadályozza az adott lap automatikus és kézi kiürítését az aktuális böngészőmunkamenet során."
+  },
+  "howItWorksHeading": {
+    "message": "Fő módok"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "A memóriában lévő lapok korlátja megszámolja a jelenleg betöltött lapokat, és felszabadítja a régi inaktív lapokat a memóriából, ha a betöltött lapok száma meghaladja a kiválasztott korlátot."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "A lapellenőrzés gyakorisága az időalapú automatikus felszabadításra és a betöltött lapok korlátjára is hat."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "A rövidebb intervallum gyorsabb reakciót ad; a hosszabb intervallum ritkábban futtat háttérellenőrzést."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Ha a böngésző engedélyezi a kiegészítő futását privát ablakokban, megjelenik a „Ne szabadítsa fel a privát lapokat a memóriából” beállítás."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Ha a privát ablakokhoz való hozzáférés nem engedélyezett, a kiegészítő nem látja és nem kezeli a privát lapokat, és elrejti ezt a beállítást a felületen."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Az aktív és védett lapok beleszámítanak a korlátba, de nem szabadulnak fel a memóriából."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "A védelmi szabályok elsőbbséget élveznek a betöltött lapok korlátjával szemben. Ha a védett betöltött lapok száma nagyobb a kiválasztott korlátnál, több lap maradhat betöltve, mint a korlát értéke."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Ez a védelem megmarad a kiegészítő módjainak be- vagy kikapcsolásakor, de a böngésző újraindításakor alaphelyzetbe áll."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Az ablak- és fókusz alapú kirakás minimalizált ablakokból, illetve a kiválasztott böngésző-inaktivitási idő után rakhatja ki az inaktív lapokat."
+  },
+  "infoMessagePrefix": {
+    "message": "Információ:"
+  },
+  "infoTab": {
+    "message": "Információ"
+  },
+  "interfaceSection": {
+    "message": "Felület"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "A kiegészítő nem tudja felszabadítani egy ablak aktív lapját a memóriából. Ha több ablak van nyitva, minden ablaknak saját aktív lapja van, és az betöltve maradhat."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Ha egy lapot a böngésző vagy más kiegészítő automatikus memóriából való felszabadítás ellen védettként jelölt meg, a HiberTab automatikus és lágy módokban mindig kihagyja."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Erre nincs külön beállítás: ez a technikai jelzés lapvédelemként kezelendő. A szigorú kézi parancs továbbra is a felhasználó kifejezett kényszerített művelete."
+  },
+  "limitationsHeading": {
+    "message": "Korlátozások"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "A kiegészítő nem olvassa az oldalak tartalmát és nem vizsgál űrlapmezőket: ha a böngésző megtagadja egy lap memóriából való felszabadítását, a kiegészítő csak a lap technikai azonosítóját jegyzi meg, és nem próbálkozik újra, amíg vissza nem tér a lapra, be nem zárja vagy újra nem indítja a böngészőt."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "A kiegészítő nem megabájtban korlátozza a memóriát. Ehelyett érthető szabályokkal működik: lap memóriában tartási ideje és betöltött lapok korlátja."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "A kiegészítő nem jelenít meg címekkel vagy nevekkel ellátott védett laplistát, mert nem olvas URL-eket vagy lapcímeket."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Ehelyett megjeleníti a védett lapok számát, és parancsokat ad egy lap védelmére vagy az összes lap védelmének törlésére."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Egyes lapok megtagadhatják a memóriából való felszabadítást, ha a böngésző úgy ítéli meg, hogy nem biztonságos felszabadítani őket, például beforeunload, mentetlen adatok vagy különleges oldalviselkedés miatt."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Ez a minimalizált vagy nem fókuszban lévő ablakokra is vonatkozik: a HiberTab ott kirakhat inaktív lapokat, de a böngésző nem engedi az adott ablak aktív lapjának kirakását."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Lapbetöltés megszakítva — elindítva: $started$, sikertelen: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Lapbetöltés megszakítva — elindítva: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Nem sikerült Lapok betöltése: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Lapok betöltése — elindítva: $started$, sikertelen: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Lapok betöltése — elindítva: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Ha a parancs egy lap helyi menüjéből fut, az a lap is betöltve marad, amelyről a menü megnyílt."
+  },
+  "manualDiscardHeading": {
+    "message": "Kézi vezérlés"
+  },
+  "manualHardParagraph": {
+    "message": "Az „Összes inaktív lap felszabadítása a memóriából” parancs szigorú kézi parancs: felszabadíthatja a rögzített lapokat, a hangot lejátszó lapokat és a böngésző által automatikus felszabadítás ellen védettnek jelölt lapokat, ha a böngésző engedi."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Ennek ellenére nem érinti az aktív lapokat, a már memóriából felszabadított lapokat, a privát lapokat, ha a privát felszabadítás ki van kapcsolva, a kézzel védett lapokat vagy azokat a lapokat, amelyeket a böngésző korábban már megtagadott felszabadítani."
+  },
+  "manualSoftParagraph": {
+    "message": "Az „Összes inaktív nem védett lap felszabadítása a memóriából” parancs lágy kézi parancs: emellett figyelembe veszi a „Védelem memóriából való felszabadítás ellen” beállításokat, és mindig kihagyja a böngésző vagy más kiegészítő által automatikus felszabadítás ellen védettnek jelölt lapokat."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Betöltött lapok korlátja"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Memóriában lévő lapok korlátja"
+  },
+  "noAudibleTabsFound": {
+    "message": "Nem található hangot lejátszó lap"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Ebben az ablakban nincs lapbetöltés"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Nem található kirakott lap"
+  },
+  "offShort": {
+    "message": "Ki"
+  },
+  "openFullSettings": {
+    "message": "Teljes beállítások megnyitása"
+  },
+  "openOptions": {
+    "message": "Beállítások"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — beállítások"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — beállítások",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "A beállítások mentése sikertelen. A részletek a kiegészítő konzoljában találhatók."
+  },
+  "optionsSubtitle": {
+    "message": "Fejlett lap-hibernálás Firefoxhoz, adatvédelem-első kialakítással."
+  },
+  "popupCommandsTab": {
+    "message": "Parancsok"
+  },
+  "popupStatusLoading": {
+    "message": "Állapot betöltése…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Kirakás összes lap"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Kirakás összes nem védett lap"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Kirakás lapok ebben az ablakban"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Kirakás lapok más ablakokban"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Kirakás összes nem védett lap ebben az ablakban"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Kirakás hangot lejátszó lapok ebben az ablakban"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Kirakás összes nem védett lap más ablakokban"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Felugró szakaszok"
+  },
+  "privacyHeading": {
+    "message": "Adatvédelem"
+  },
+  "privacyNoAllSites": {
+    "message": "Nincs jogosultság minden webhely elérésére."
+  },
+  "privacyNoContent": {
+    "message": "Nincs hozzáférés oldal tartalmához vagy webhelyadatokhoz."
+  },
+  "privacyNoContentScripts": {
+    "message": "Nincsenek tartalomszkriptek és oldalba injektált kód."
+  },
+  "privacyNoHistory": {
+    "message": "Nincs hozzáférés a böngészési előzményekhez."
+  },
+  "privacyNoUrls": {
+    "message": "Nincs hozzáférés URL-ekhez, lapcímekhez vagy webhelyikonokhoz."
+  },
+  "privacyParagraph1": {
+    "message": "A kiegészítő csak a minimális jogosultságokat használja időzítőkhöz, helyi menükhöz és beállítások tárolásához."
+  },
+  "privacyParagraph2": {
+    "message": "A lapok technikai állapotával dolgozik, és csak beállításokat, ideiglenes lapazonosítókat és a lapok memóriából való felszabadításához és védelméhez szükséges időbélyegeket tárol."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Ne ürítse ki a nemrég használt lapokat"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Betöltve tartandó legutóbbi lapok száma"
+  },
+  "protectionCleared": {
+    "message": "Védelem törölve"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Ajánlott about:config beállítások"
+  },
+  "resetDefaults": {
+    "message": "Alapértékek visszaállítása"
+  },
+  "settingsTab": {
+    "message": "Beállítások"
+  },
+  "showInContextMenu": {
+    "message": "Megjelenítés a lap helyi menüjében"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Ne szabadítsa fel a memóriából az aktív ablak lapjait"
+  },
+  "skipAudibleTabs": {
+    "message": "Ne szabadítsa fel a hangot lejátszó lapokat a memóriából"
+  },
+  "skipPinnedTabs": {
+    "message": "Ne szabadítsa fel a rögzített lapokat a memóriából"
+  },
+  "skipPrivateTabs": {
+    "message": "Ne szabadítsa fel a privát lapokat a memóriából"
+  },
+  "startupHeading": {
+    "message": "Inaktív lapok betöltésének kikapcsolása a böngésző indításakor"
+  },
+  "startupIntroParagraph1": {
+    "message": "Ha a böngésző indításkor sok ablakot és lapot állít vissza, a böngésző saját beállításaiban kikapcsolhatja az inaktív lapok betöltését indításkor."
+  },
+  "startupIntroParagraph2": {
+    "message": "Ilyenkor a háttérben lévő inaktív lapok a lapsávon maradnak, de nem töltik be a tartalmukat, amíg ki nem választja őket."
+  },
+  "startupLoadingTab": {
+    "message": "Indítási betöltés"
+  },
+  "startupRulesHeading": {
+    "message": "Hogyan működik ez a kiegészítő szabályaival"
+  },
+  "startupRulesParagraph1": {
+    "message": "A „Védelem memóriából való felszabadítás ellen” beállítások továbbra is működnek az automatikus és a lágy kézi felszabadításhoz a böngésző indítása után."
+  },
+  "startupRulesParagraph2": {
+    "message": "Nem helyettesítik az igény szerinti lap-visszaállítást, hanem kiegészítik azt a böngésző normál használata közben."
+  },
+  "startupRulesParagraph3": {
+    "message": "Ha a böngésző indításkor mégis elkezdi betölteni az inaktív lapokat, ellenőrizze ezt a két <code>about:config</code> beállítást és a böngésző előző munkamenet visszaállítására vonatkozó beállításait."
+  },
+  "statsDisabled": {
+    "message": "Automatikus felszabadítás a memóriából: ki, Korlát: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Betöltve $loaded$, Felszabadítva $unloaded$, Védett $protected$, Korlát: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Lapok ellenőrzése"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "A lapbetöltés már fut"
+  },
+  "tabLoadingCanceled": {
+    "message": "Lapbetöltés megszakítva"
+  },
+  "tabLoadingSection": {
+    "message": "Lapok betöltése"
+  },
+  "tabUnloadingSection": {
+    "message": "Inaktív lapok kirakása"
+  },
+  "tabs100Label": {
+    "message": "100 lap"
+  },
+  "tabs10Label": {
+    "message": "10 lap"
+  },
+  "tabs150Label": {
+    "message": "150 lap"
+  },
+  "tabs15Label": {
+    "message": "15 lap"
+  },
+  "tabs200Label": {
+    "message": "200 lap"
+  },
+  "tabs20Label": {
+    "message": "20 lap"
+  },
+  "tabs300Label": {
+    "message": "300 lap"
+  },
+  "tabs30Label": {
+    "message": "30 lap"
+  },
+  "tabs400Label": {
+    "message": "400 lap"
+  },
+  "tabs40Label": {
+    "message": "40 lap"
+  },
+  "tabs500Label": {
+    "message": "500 lap"
+  },
+  "tabs50Label": {
+    "message": "50 lap"
+  },
+  "tabs600Label": {
+    "message": "600 lap"
+  },
+  "tabs60Label": {
+    "message": "60 lap"
+  },
+  "tabs700Label": {
+    "message": "700 lap"
+  },
+  "tabs70Label": {
+    "message": "70 lap"
+  },
+  "tabs80Label": {
+    "message": "80 lap"
+  },
+  "tabs90Label": {
+    "message": "90 lap"
+  },
+  "tabsCount": {
+    "message": "$count$ lap",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Beállítási szakaszok"
+  },
+  "time10Label": {
+    "message": "10 perc"
+  },
+  "time10Menu": {
+    "message": "10 perc"
+  },
+  "time15Label": {
+    "message": "15 perc"
+  },
+  "time15Menu": {
+    "message": "15 perc"
+  },
+  "time1Label": {
+    "message": "1 perc"
+  },
+  "time1Menu": {
+    "message": "1 perc"
+  },
+  "time20Label": {
+    "message": "20 perc"
+  },
+  "time20Menu": {
+    "message": "20 perc"
+  },
+  "time2Label": {
+    "message": "2 perc"
+  },
+  "time2Menu": {
+    "message": "2 perc"
+  },
+  "time30Label": {
+    "message": "30 perc"
+  },
+  "time30Menu": {
+    "message": "30 perc"
+  },
+  "time5Label": {
+    "message": "5 perc"
+  },
+  "time5Menu": {
+    "message": "5 perc"
+  },
+  "time60Label": {
+    "message": "60 perc"
+  },
+  "time60Menu": {
+    "message": "60 perc"
+  },
+  "timeHalfLabel": {
+    "message": "0,5 perc"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 perc"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Kirakás inaktív lapok minimalizált ablakokban"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Kirakás inaktív lapok amikor a böngésző nincs fókuszban"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Miért nem tudja a kiegészítő ezt önállóan átkapcsolni"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Ezek a beállítások a böngésző belső munkamenet-visszaállítási beállításaihoz tartoznak."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Egy szokásos WebExtension nem módosíthatja szabadon az <code>about:config</code> értékeit, és nem avatkozhat be a böngésző munkamenet-visszaállító mechanizmusának indulása előtt."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Ezért a HiberTab nem jelenít meg olyan kapcsolót, amely valójában nem tudná módosítani ezt a beállítást."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "A betöltés előtti valódi védelmet kézzel kell bekapcsolni a böngésző beállításaiban. A böngésző indítása után a kiegészítő továbbra is a saját szabályai szerint kezeli a lapok memóriából való felszabadítását."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Ablak- és fókusz alapú kirakás"
+  },
+  "windowTabsProtection": {
+    "message": "Ne rakja ki lapok ebben az ablakban"
+  },
+  "windowTabsUnprotection": {
+    "message": "Kirakás engedélyezése lapok ebben az ablakban"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Némítás feloldása némított lapok ebben az ablakban"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Nem sikerült Némítás feloldása némított lapok: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Némítás feloldása némított lapok: $changed$, sikertelen: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Némítás feloldása némított lapok: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Ebben az ablakban nem található némított lap"
+  },
+  "hotkeysTab": {
+    "message": "Gyorsbillentyűk"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Név"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Gyorsbillentyű"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Nincs beállítva"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "A gyorsbillentyű-beállítások nem érhetők el ebben a böngészőben."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Kirakás összes lap"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Kirakás összes nem védett lap"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Kirakás inaktív lapok a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Kirakás inaktív nem védett lapok a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Kirakás hangot lejátszó lapok a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Kirakás inaktív lapok más ablakokban"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Kirakás inaktív nem védett lapok más ablakokban"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Betöltés összes lap a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Mégse Lapok betöltése a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Némítás hangot lejátszó lapok a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Némítás feloldása némított lapok a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "A lap kiürítés elleni védelmének váltása"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Váltás Védelem lapkirakás ellen a fókuszban lévő ablakban"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Törlés Védelem lapkirakás ellen"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Nyissa meg HiberTab Beállítások"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Műveletek"
+  },
+  "hotkeysChange": {
+    "message": "Módosítás"
+  },
+  "hotkeysClear": {
+    "message": "Törlés"
+  },
+  "hotkeysCancel": {
+    "message": "Mégse"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Nyomjon meg egy új gyorsbillentyűt…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Gyorsbillentyű mentve."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Gyorsbillentyű törölve."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "A gyorsbillentyűk szerkesztése nem érhető el ebben a böngészőben."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Nem sikerült menteni a gyorsbillentyűt. Próbáljon másikat."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Nyomjon meg egy Ctrl, Alt vagy Command + másik billentyű kombinációt."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "A gyorsbillentyű módosítása megszakítva."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Parancsok"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Beállítások"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Váltás Kirakás inaktív lapok minimalizált ablakokban"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Váltás Betöltés lapok a fókuszban lévő ablakban"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Váltás Ne rakja ki lapok"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Váltás Ne rakja ki hangot lejátszó lapok"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Váltás Ne rakja ki lapok az aktív ablakban"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Váltás Ne rakja ki lapok"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Váltás a lap helyi menüjében"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Parancsok — Gyorsbillentyű"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Beállítások — Gyorsbillentyű"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Kiürített lapok"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Miért nem maga végzi ezt a HiberTab"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "A HiberTab a böngésző beépített eldobási mechanizmusán keresztül üríti ki a lapokat."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "A Firefox nem ad a WebExtensions számára biztonságos hivatalos API-t az egyes lapok böngésző lapsávban történő stílusozásához."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Ezért a kiürített lapok megjelenését a böngésző egyéni userChrome.css témafájlján keresztül kell beállítani, nem a bővítményen keresztül."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "A userChrome.css engedélyezése"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Nyissa meg <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Keresse meg a <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> beállítást, és állítsa <code>true</code> értékre."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Nyissa meg <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Keresse meg a <code>Profile Folder</code> / <code>Profilmappa</code> elemet, és nyissa meg azt a mappát."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Hozzon létre egy <code>chrome</code> nevű mappát a profilmappában, ha még nem létezik."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Hozzon létre egy <code>userChrome.css</code> nevű fájlt a <code>chrome</code> mappában."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Illessze be az alábbi CSS-példát."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Indítsa újra teljesen a Firefoxot vagy a LibreWolfot."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Tipikus macOS elérési utak"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Tipikus userChrome.css elérési utak"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "A legbiztonságosabb továbbra is a valódi profilmappa megnyitása az about:support oldalról, mert a profilnevek minden telepítésnél eltérnek."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS-példa"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "A favicon-effektus csak a favicon képre kerül alkalmazásra. Nem alkalmaz szűrőket az egész lapra."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-példa kiürített lapokhoz"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "A nem szükséges effektusok kikapcsolása"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Minden CSS-blokk független. Nem kell mindet használnia."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Egy blokk kikapcsolásához tegye elé a <code>/*</code>, utána pedig a <code>*/</code> jelölést. Az újbóli engedélyezéshez távolítsa el ezt a két kommentjelölőt."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Ne engedélyezze egyszerre a normál szürkeárnyalatos favicon-blokkot és az opcionális szürkeárnyalat + invertálás favicon-blokkot. Válasszon egy favicon-stílust."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Teljesítmény"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Ennek az effektusnak olcsónak kell lennie, mert a szűrő a kis favicon képre korlátozódik."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Az alacsonyabb költségű sorrend: szöveg stílusozása, az opcionális holdjel hozzáadása a favicon mellé, majd szürkeárnyalat alkalmazása csak a faviconra. A teljes invertálást érdemes opcionálisan hagyni."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Kerülje az elmosást, animációkat, nagy árnyékokat és az egész lapra alkalmazott szűrőket. Ezek drágábbak, és itt nincs rájuk szükség."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Ha több száz lapot tart nyitva, és a legkönnyebb beállítást szeretné, csak a szövegstílus és a favicon-stílus blokkokat tartsa meg."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Fontos korlátozás"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "A userChrome.css a böngészőprofil testreszabása, nem a HiberTab része. A Firefox vagy LibreWolf frissítései megváltoztathatják a belső lapválasztókat, ezért a CSS később módosítást igényelhet."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Lapbetöltési sebesség"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Gyors"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Lassú"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "A HiberTab rövid késleltetés után automatikusan betöltheti a kirakott lapokat a fókuszban lévő ablakban. A lapbetöltési sebesség beállítása az automatikus fókuszált ablakos betöltésre és a kézi betöltési parancsra is vonatkozik: a gyors mód gyorsan, kötegekben küldi az újratöltési parancsokat, míg a lassú mód óvatosabban indítja a lapokat, és megszakítható, mielőtt a fennmaradó lapok elindulnának."
+  },
+  "infoProtectionParagraph": {
+    "message": "A HiberTab megvédheti a rögzített lapokat, a hangot lejátszó lapokat, az aktív ablak lapjait, a nemrég használt lapokat, a kézzel védett lapokat és a privát lapokat, ha a privát ablakokhoz való hozzáférés engedélyezett. A böngésző által védett lapokat az automatikus és kímélő módok mindig tiszteletben tartják."
+  },
+  "infoManualControlsParagraph": {
+    "message": "A kézi vezérlők lapokat rakhatnak ki vagy tölthetnek be az aktuális ablakban, más ablakokban vagy az összes ablakban. A hangparancsok kirakhatják a hangos lapokat, elnémíthatják őket, vagy visszakapcsolhatják a hangot az aktuális ablak némított lapjain. A gyorsbillentyűk parancsokat futtathatnak és kiválasztott beállításokat kapcsolhatnak a felugró ablak megnyitása nélkül."
+  },
+  "infoInterfaceParagraph": {
+    "message": "A felugró ablak Parancsok és Beállítások lapokat tartalmaz a gyors műveletekhez és a gyakran használt opciókhoz. A teljes beállítási oldal tartalmazza a Beállítások, Gyorsbillentyűk, Indításkori betöltés, Kirakott lapok nézete és Információ lapokat. A HiberTab bejegyzés megjeleníthető vagy elrejthető a böngésző lapjainak helyi menüjében, a kirakott lapok nézete pedig elmagyarázza, hogyan formázhatók ezek userChrome.css segítségével."
+  }
+}

@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Hva som skal aktiveres i about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Åpne <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Finn <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> og sett verdien til <code>true</code> hvis du vil at festede faner også skal gjenopprettes ved behov."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Finn <code>browser.sessionstore.restore_on_demand</code> og sett verdien til <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Kunne ikke Demp faner med lyd: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Demp faner med lyd: $changed$, mislyktes: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Demp faner med lyd: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automatisk frigjøring fra minnet etter tid"
+  },
+  "autoDiscardSection": {
+    "message": "Automatisk frigjøring fra minnet"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Last inn faner i fokusert vindu"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Nettleserens inaktivitetstid før utlasting"
+  },
+  "checkPeriodMinutes": {
+    "message": "Frekvens for fanekontroll"
+  },
+  "checkTabsSection": {
+    "message": "Fanekontroll"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Avbryt Faneinnlasting i dette vinduet"
+  },
+  "contextClearAllProtections": {
+    "message": "Fjern beskyttelse mot frigjøring fra minnet fra alle faner"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Frigjør alle inaktive faner fra minnet"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Frigjør alle inaktive ubeskyttede faner fra minnet"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Last ut inaktive faner i dette vinduet"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Frigjør inaktive faner i andre vinduer fra minnet"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Last ut inaktive ubeskyttede faner i dette vinduet"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Last ut faner med lyd i dette vinduet"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Last ut inaktive ubeskyttede faner i andre vinduer"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Last inn alle faner i dette vinduet"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Demp faner med lyd i dette vinduet"
+  },
+  "contextSettingTurnOff": {
+    "message": "Slå av"
+  },
+  "contextSettingTurnOn": {
+    "message": "Slå på"
+  },
+  "contextSettings": {
+    "message": "Innstillinger…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Slå beskyttelse for denne fanen av/på"
+  },
+  "currentTabProtection": {
+    "message": "Ikke frigjør denne fanen fra minnet"
+  },
+  "currentTabUnprotection": {
+    "message": "Tillat frigjøring av denne fanen fra minnet"
+  },
+  "discardAfterMinutes": {
+    "message": "Tid for å beholde en fane i minnet"
+  },
+  "discardProtectionSection": {
+    "message": "Beskyttelse mot faneutlasting"
+  },
+  "discardedCount": {
+    "message": "Frigjort fra minnet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Ferdig"
+  },
+  "errorDetails": {
+    "message": "Feil. Detaljer finnes i utvidelseskonsollen."
+  },
+  "extensionDescription": {
+    "message": "Avansert fanehibernering for Firefox med personvern først i designet."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Generell informasjon"
+  },
+  "generalInfoParagraph1": {
+    "message": "Avansert fanehibernering for Firefox med personvern først i designet."
+  },
+  "generalInfoParagraph2": {
+    "message": "Utvidelsen bruker nettleserens innebygde mekanisme for å frigjøre faner fra minnet: en fane lukkes ikke, den blir liggende på fanelinjen og lastes inn igjen når du går tilbake til den."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Automatisk frigjøring fra minnet etter tid frigjør faner fra minnet når de har vært inaktive lenger enn den valgte perioden."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Den faktiske frigjøringen fra minnet skjer ved neste automatiske fanekontroll."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Fanebeskyttelse hindrer automatisk og manuell frigjøring av den aktuelle fanen fra minnet i den gjeldende nettleserøkten."
+  },
+  "howItWorksHeading": {
+    "message": "Hovedmoduser"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Grensen for faner i minnet teller faner som er lastet inn nå, og frigjør gamle inaktive faner fra minnet hvis antallet innlastede faner overstiger den valgte grensen."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Frekvensen for fanekontroll påvirker både automatisk frigjøring fra minnet etter tid og grensen for innlastede faner."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Et kortere intervall gjør at utvidelsen reagerer raskere; et lengre intervall kjører bakgrunnskontroller sjeldnere."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Hvis nettleseren lar utvidelsen kjøre i private vinduer, vises innstillingen «Ikke frigjør private faner fra minnet»."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Hvis tilgang til private vinduer ikke er tillatt, kan ikke utvidelsen se eller administrere private faner og skjuler denne innstillingen i grensesnittet."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Aktive og beskyttede faner teller med i grensen, men frigjøres ikke fra minnet."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Beskyttelsesregler har prioritet over grensen for innlastede faner. Hvis antallet beskyttede innlastede faner er høyere enn den valgte grensen, kan flere faner forbli innlastet enn grenseverdien."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Denne beskyttelsen beholdes når utvidelsesmoduser aktiveres eller deaktiveres, men tilbakestilles når nettleseren startes på nytt."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Utlasting etter vindu og fokus kan laste ut inaktive faner fra minimerte vinduer og etter at nettleseren ikke har vært i fokus i valgt inaktiv tid."
+  },
+  "infoMessagePrefix": {
+    "message": "Informasjon:"
+  },
+  "infoTab": {
+    "message": "Informasjon"
+  },
+  "interfaceSection": {
+    "message": "Grensesnitt"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Utvidelsen kan ikke frigjøre den aktive fanen i et vindu fra minnet. Hvis flere vinduer er åpne, har hvert vindu sin egen aktive fane, og den kan forbli innlastet."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Hvis en fane er merket av nettleseren eller en annen utvidelse som beskyttet mot automatisk frigjøring fra minnet, hopper HiberTab alltid over den i automatiske og myke moduser."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Det finnes ingen separat innstilling for dette: dette tekniske merket behandles som fanebeskyttelse. Den harde manuelle kommandoen forblir en eksplisitt tvungen handling fra brukeren."
+  },
+  "limitationsHeading": {
+    "message": "Begrensninger"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Utvidelsen leser ikke sideinnhold og undersøker ikke skjemafelt: hvis nettleseren nekter å frigjøre en fane fra minnet, husker utvidelsen bare den tekniske fane-ID-en og prøver ikke igjen før du går tilbake til fanen, lukker den eller starter nettleseren på nytt."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Utvidelsen begrenser ikke minne i megabyte. I stedet arbeider den med forståelige regler: tid for å beholde en fane i minnet og grense for innlastede faner."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Utvidelsen viser ikke en liste over beskyttede faner med adresser eller titler fordi den ikke leser URL-er eller fanetitler."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "I stedet viser den antallet beskyttede faner og gir kommandoer for å beskytte en fane eller fjerne beskyttelsen fra alle faner."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Noen faner kan nekte å bli frigjort fra minnet hvis nettleseren mener at det ikke er trygt, for eksempel på grunn av beforeunload, ulagrede data eller spesiell sideatferd."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Dette gjelder også minimerte eller ufokuserte vinduer: HiberTab kan laste ut inaktive faner der, men nettleseren tillater ikke å laste ut den aktive fanen i det vinduet."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Faneinnlasting avbrutt — startet: $started$, mislyktes: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Faneinnlasting avbrutt — startet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Kunne ikke Faneinnlasting: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Faneinnlasting — startet: $started$, mislyktes: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Faneinnlasting — startet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Hvis kommandoen kjøres fra kontekstmenyen til en fane, forblir også fanen som åpnet menyen innlastet."
+  },
+  "manualDiscardHeading": {
+    "message": "Manuelle kontroller"
+  },
+  "manualHardParagraph": {
+    "message": "Kommandoen «Frigjør alle inaktive faner fra minnet» er en hard manuell kommando: den kan frigjøre festede faner, faner med lyd og faner som nettleseren har merket som beskyttet mot automatisk frigjøring fra minnet, hvis nettleseren tillater det."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Likevel berører den ikke aktive faner, faner som allerede er frigjort fra minnet, private faner når privat frigjøring er deaktivert, manuelt beskyttede faner eller faner som nettleseren allerede har nektet å frigjøre fra minnet."
+  },
+  "manualSoftParagraph": {
+    "message": "Kommandoen «Frigjør alle inaktive ubeskyttede faner fra minnet» er en skånsom manuell kommando: den respekterer også innstillingene for «Beskyttelse mot frigjøring fra minnet» og hopper alltid over faner som nettleseren eller en annen utvidelse har merket som beskyttet mot automatisk frigjøring fra minnet."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Grense for innlastede faner"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Grense for faner i minnet"
+  },
+  "noAudibleTabsFound": {
+    "message": "Ingen faner med lyd funnet"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Ingen faneinnlasting i dette vinduet"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Ingen utlastede faner funnet"
+  },
+  "offShort": {
+    "message": "Av"
+  },
+  "openFullSettings": {
+    "message": "Åpne fullstendige innstillinger"
+  },
+  "openOptions": {
+    "message": "Innstillinger"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — innstillinger"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — innstillinger",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Kunne ikke lagre innstillingene. Detaljer finnes i utvidelseskonsollen."
+  },
+  "optionsSubtitle": {
+    "message": "Avansert fanehibernering for Firefox med personvern først i designet."
+  },
+  "popupCommandsTab": {
+    "message": "Kommandoer"
+  },
+  "popupStatusLoading": {
+    "message": "Laster status…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Last ut alle faner"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Last ut alle ubeskyttede faner"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Last ut faner i dette vinduet"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Last ut faner i andre vinduer"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Last ut alle ubeskyttede faner i dette vinduet"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Last ut faner med lyd i dette vinduet"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Last ut alle ubeskyttede faner i andre vinduer"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Popup-seksjoner"
+  },
+  "privacyHeading": {
+    "message": "Personvern"
+  },
+  "privacyNoAllSites": {
+    "message": "Ingen tillatelse til å få tilgang til alle nettsteder."
+  },
+  "privacyNoContent": {
+    "message": "Ingen tilgang til sideinnhold eller nettstedsdata."
+  },
+  "privacyNoContentScripts": {
+    "message": "Ingen content scripts og ingen kode som injiseres i sider."
+  },
+  "privacyNoHistory": {
+    "message": "Ingen tilgang til nettleserhistorikk."
+  },
+  "privacyNoUrls": {
+    "message": "Ingen tilgang til URL-er, fanetitler eller nettstedikoner."
+  },
+  "privacyParagraph1": {
+    "message": "Utvidelsen bruker bare minimale tillatelser til tidtakere, kontekstmenyer og lagring av innstillinger."
+  },
+  "privacyParagraph2": {
+    "message": "Den arbeider med fanenes tekniske tilstand og lagrer bare innstillinger, midlertidige fane-ID-er og tidsstempler som trengs for å frigjøre faner fra minnet og beskytte dem."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Ikke last ut nylig brukte faner"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Antall nylige faner som holdes lastet"
+  },
+  "protectionCleared": {
+    "message": "Beskyttelse fjernet"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Anbefalte about:config-innstillinger"
+  },
+  "resetDefaults": {
+    "message": "Tilbakestill til standard"
+  },
+  "settingsTab": {
+    "message": "Innstillinger"
+  },
+  "showInContextMenu": {
+    "message": "Vis i fanens kontekstmeny"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Ikke frigjør faner i det aktive vinduet fra minnet"
+  },
+  "skipAudibleTabs": {
+    "message": "Ikke frigjør faner med lyd fra minnet"
+  },
+  "skipPinnedTabs": {
+    "message": "Ikke frigjør festede faner fra minnet"
+  },
+  "skipPrivateTabs": {
+    "message": "Ikke frigjør private faner fra minnet"
+  },
+  "startupHeading": {
+    "message": "Deaktiver lasting av inaktive faner når nettleseren starter"
+  },
+  "startupIntroParagraph1": {
+    "message": "Hvis nettleseren gjenoppretter mange vinduer og faner ved oppstart, kan du deaktivere lasting av inaktive faner ved oppstart i nettleserens egne innstillinger."
+  },
+  "startupIntroParagraph2": {
+    "message": "Da blir inaktive bakgrunnsfaner liggende på fanelinjen, men de laster ikke inn innholdet før du velger dem."
+  },
+  "startupLoadingTab": {
+    "message": "Startlasting"
+  },
+  "startupRulesHeading": {
+    "message": "Hvordan dette fungerer med utvidelsens regler"
+  },
+  "startupRulesParagraph1": {
+    "message": "Innstillingene for «Beskyttelse mot frigjøring fra minnet» fungerer fortsatt for automatisk og skånsom manuell frigjøring fra minnet etter at nettleseren har startet."
+  },
+  "startupRulesParagraph2": {
+    "message": "De erstatter ikke fanegjenoppretting ved behov, men utfyller den under vanlig nettleserbruk."
+  },
+  "startupRulesParagraph3": {
+    "message": "Hvis nettleseren likevel begynner å laste inaktive faner ved oppstart, kontroller disse to <code>about:config</code>-preferansene og nettleserens innstillinger for å gjenopprette forrige økt."
+  },
+  "statsDisabled": {
+    "message": "Automatisk frigjøring fra minnet: av, Grense: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Innlastet $loaded$, Frigjort fra minnet $unloaded$, Beskyttet $protected$, Grense: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Fanekontroll"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Faneinnlasting kjører allerede"
+  },
+  "tabLoadingCanceled": {
+    "message": "Faneinnlasting avbrutt"
+  },
+  "tabLoadingSection": {
+    "message": "Faneinnlasting"
+  },
+  "tabUnloadingSection": {
+    "message": "Utlasting av inaktive faner"
+  },
+  "tabs100Label": {
+    "message": "100 faner"
+  },
+  "tabs10Label": {
+    "message": "10 faner"
+  },
+  "tabs150Label": {
+    "message": "150 faner"
+  },
+  "tabs15Label": {
+    "message": "15 faner"
+  },
+  "tabs200Label": {
+    "message": "200 faner"
+  },
+  "tabs20Label": {
+    "message": "20 faner"
+  },
+  "tabs300Label": {
+    "message": "300 faner"
+  },
+  "tabs30Label": {
+    "message": "30 faner"
+  },
+  "tabs400Label": {
+    "message": "400 faner"
+  },
+  "tabs40Label": {
+    "message": "40 faner"
+  },
+  "tabs500Label": {
+    "message": "500 faner"
+  },
+  "tabs50Label": {
+    "message": "50 faner"
+  },
+  "tabs600Label": {
+    "message": "600 faner"
+  },
+  "tabs60Label": {
+    "message": "60 faner"
+  },
+  "tabs700Label": {
+    "message": "700 faner"
+  },
+  "tabs70Label": {
+    "message": "70 faner"
+  },
+  "tabs80Label": {
+    "message": "80 faner"
+  },
+  "tabs90Label": {
+    "message": "90 faner"
+  },
+  "tabsCount": {
+    "message": "$count$ faner",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Innstillingsseksjoner"
+  },
+  "time10Label": {
+    "message": "10 minutter"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minutter"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minutt"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minutter"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minutter"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minutter"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minutter"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minutter"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minutter"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Last ut inaktive faner i minimerte vinduer"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Last ut inaktive faner når nettleseren ikke er i fokus"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Hvorfor utvidelsen ikke kan endre dette selv"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Disse preferansene hører til nettleserens interne innstillinger for øktgjenoppretting."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "En vanlig WebExtension kan ikke fritt endre verdier i <code>about:config</code> og kan ikke gripe inn før nettleserens mekanisme for øktgjenoppretting starter."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Derfor viser ikke HiberTab en bryter som uansett ikke kunne endre denne innstillingen."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Den virkelige beskyttelsen før lasting må aktiveres manuelt i nettleserinnstillingene. Etter at nettleseren har startet, fortsetter utvidelsen å håndtere frigjøring av faner fra minnet etter sine egne regler."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Utlasting etter vindu og fokus"
+  },
+  "windowTabsProtection": {
+    "message": "Ikke last ut faner i dette vinduet"
+  },
+  "windowTabsUnprotection": {
+    "message": "Tillat utlasting av faner i dette vinduet"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Opphev demping av dempede faner i dette vinduet"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Kunne ikke Opphev demping av dempede faner: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Opphev demping av dempede faner: $changed$, mislyktes: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Opphev demping av dempede faner: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Ingen dempede faner funnet i dette vinduet"
+  },
+  "hotkeysTab": {
+    "message": "Hurtigtaster"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Navn"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Snarvei"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Ikke satt"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Snarveisinnstillinger er ikke tilgjengelige i denne nettleseren."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Last ut alle faner"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Last ut alle ubeskyttede faner"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Last ut inaktive faner i fokusert vindu"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Last ut inaktive ubeskyttede faner i fokusert vindu"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Last ut faner med lyd i fokusert vindu"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Last ut inaktive faner i andre vinduer"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Last ut inaktive ubeskyttede faner i andre vinduer"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Last inn alle faner i fokusert vindu"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Avbryt Faneinnlasting i fokusert vindu"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Demp faner med lyd i fokusert vindu"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Opphev demping av dempede faner i fokusert vindu"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Slå av/på beskyttelse mot frigjøring for denne fanen"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Bytt Beskyttelse mot faneutlasting i fokusert vindu"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Tøm Beskyttelse mot faneutlasting"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Åpne HiberTab Innstillinger"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Handlinger"
+  },
+  "hotkeysChange": {
+    "message": "Endre"
+  },
+  "hotkeysClear": {
+    "message": "Tøm"
+  },
+  "hotkeysCancel": {
+    "message": "Avbryt"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Trykk en ny snarvei…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Snarvei lagret."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Snarvei tømt."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Redigering av snarveier er ikke tilgjengelig i denne nettleseren."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Kunne ikke lagre snarvei. Prøv en annen."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Trykk en snarvei med Ctrl, Alt eller Command pluss en annen tast."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Endring av snarvei avbrutt."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Kommandoer"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Innstillinger"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Bytt Last ut inaktive faner i minimerte vinduer"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Bytt Last inn faner i fokusert vindu"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Bytt Ikke last ut faner"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Bytt Ikke last ut faner med lyd"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Bytt Ikke last ut faner i aktivt vindu"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Bytt Ikke last ut faner"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Bytt i fanens kontekstmeny"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Kommandoer — Snarvei"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Innstillinger — Snarvei"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Avlastede faner"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Hvorfor HiberTab ikke gjør dette selv"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab laster ut faner via nettleserens innebygde forkastingsmekanisme."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox gir ikke WebExtensions et trygt offisielt API for å style enkeltfaner i nettleserens fanelinje."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Derfor må utseendet til utlastede faner konfigureres via nettleserens egendefinerte theme-fil userChrome.css, ikke via utvidelsen."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "Slik aktiverer du userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Åpne <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Finn <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> og sett verdien til <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Åpne <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Finn <code>Profile Folder</code> / <code>Profilmappe</code> og åpne den mappen."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Opprett en mappe som heter <code>chrome</code> i profilmappen hvis den ikke finnes."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Opprett en fil som heter <code>userChrome.css</code> i <code>chrome</code>-mappen."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Lim inn CSS-eksempelet nedenfor."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Start Firefox eller LibreWolf helt på nytt."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Typiske macOS-stier"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Typiske stier til userChrome.css"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Den tryggeste måten er fortsatt å åpne den faktiske profilmappen fra about:support, fordi profilnavn er ulike i hver installasjon."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS-eksempel"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Favicon-effekten brukes bare på favicon-bildet. Den bruker ikke filtereffekter på hele fanen."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-eksempel for utlastede faner"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Slik slår du av effekter du ikke trenger"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Alle CSS-blokker er uavhengige. Du trenger ikke bruke alle."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "For å slå av en blokk, sett <code>/*</code> foran den og <code>*/</code> etter den. For å slå den på igjen, fjern disse to kommentarmarkørene."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Ikke aktiver den vanlige gråtone-faviconblokken og den valgfrie gråtone + invertering-faviconblokken samtidig. Velg én favicon-stil."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Ytelse"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Denne effekten bør være rimelig fordi filteret er begrenset til det lille favicon-bildet."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Rekkefølgen med lavest kostnad er: style tekst, legg til det valgfrie månesymbolet ved siden av faviconet, og bruk gråtoner bare på faviconet. Full invertering bør helst være valgfritt."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Unngå uskarphet, animasjoner, store skygger og filtre på hele fanen. De er mer kostbare og trengs ikke her."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Hvis du har hundrevis av faner åpne og vil ha lettest mulig oppsett, behold bare blokkene for tekststil og favicon-stil."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Viktig begrensning"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css er en tilpasning av nettleserprofilen, ikke en del av HiberTab. Firefox- eller LibreWolf-oppdateringer kan endre interne fanevelgere, så CSS kan måtte justeres senere."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Fanelastingshastighet"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Rask"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Langsom"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab kan automatisk laste inn avlastede faner i vinduet som har fokus etter en kort forsinkelse. Innstillingen for fanenes lastehastighet gjelder både automatisk innlasting i fokusert vindu og manuell lastekommando: rask modus sender omlastingskommandoer raskt i puljer, mens langsom modus starter faner mer forsiktig og kan avbrytes før de gjenværende fanene startes."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab kan beskytte festede faner, faner med lyd, faner i det aktive vinduet, nylig brukte faner, manuelt beskyttede faner og private faner når tilgang til private vinduer er tillatt. Faner som er beskyttet av nettleseren, respekteres alltid i automatiske og myke moduser."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Manuelle kontroller kan avlaste eller laste inn faner i gjeldende vindu, andre vinduer eller alle vinduer. Lydkommandoer kan avlaste hørbare faner, dempe hørbare faner eller slå på lyd igjen for dempede faner i gjeldende vindu. Hurtigtaster kan kjøre kommandoer og bytte valgte innstillinger uten å åpne popupen."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Popupen har fanene Kommandoer og Innstillinger for raske handlinger og ofte brukte alternativer. Den fullstendige innstillingssiden inneholder fanene Innstillinger, Hurtigtaster, Oppstartslasting, Visning av avlastede faner og Informasjon. HiberTab-oppføringen i nettleserens fanekontekstmeny kan vises eller skjules, og siden for visning av avlastede faner forklarer hvordan de kan styles med userChrome.css."
+  }
+}

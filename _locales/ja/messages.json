@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "about:config で有効にする項目"
+  },
+  "aboutConfigStepOpen": {
+    "message": "開く <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "ピン留めされたタブも必要時に復元したい場合は、<code>browser.sessionstore.restore_pinned_tabs_on_demand</code> を見つけ、値を <code>true</code> に設定します。"
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "<code>browser.sessionstore.restore_on_demand</code> を見つけ、値を <code>true</code> に設定します。"
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "できませんでした 音声再生中のタブをミュート: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "音声再生中のタブをミュート: $changed$, 失敗: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "音声再生中のタブをミュート: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "時間による自動アンロード"
+  },
+  "autoDiscardSection": {
+    "message": "自動アンロード"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "フォーカス中のウィンドウのタブを読み込み"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "解放までのブラウザー非アクティブ時間"
+  },
+  "checkPeriodMinutes": {
+    "message": "タブのチェック頻度"
+  },
+  "checkTabsSection": {
+    "message": "タブのチェック"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "このウィンドウのタブの読み込みをキャンセル"
+  },
+  "contextClearAllProtections": {
+    "message": "すべてのタブのアンロード保護を解除"
+  },
+  "contextDiscardAllInactive": {
+    "message": "すべての非アクティブなタブをアンロード"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "すべての非アクティブな保護されていないタブをアンロード"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "このウィンドウの非アクティブなタブを解放"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "他のウィンドウの非アクティブなタブをアンロード"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "このウィンドウの保護されていない非アクティブなタブを解放"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "このウィンドウの音声再生中のタブを解放"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "他のウィンドウの保護されていない非アクティブなタブを解放"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "このウィンドウのすべてのタブを読み込み"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "このウィンドウの音声再生中のタブをミュート"
+  },
+  "contextSettingTurnOff": {
+    "message": "オフにする"
+  },
+  "contextSettingTurnOn": {
+    "message": "オンにする"
+  },
+  "contextSettings": {
+    "message": "設定…"
+  },
+  "contextToggleTabProtection": {
+    "message": "このタブの保護を切り替え"
+  },
+  "currentTabProtection": {
+    "message": "このタブをアンロードしない"
+  },
+  "currentTabUnprotection": {
+    "message": "このタブのアンロードを許可"
+  },
+  "discardAfterMinutes": {
+    "message": "タブをメモリに保持する時間"
+  },
+  "discardProtectionSection": {
+    "message": "タブ解放の保護"
+  },
+  "discardedCount": {
+    "message": "アンロード済み: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "完了"
+  },
+  "errorDetails": {
+    "message": "エラー。詳細は拡張機能のコンソールにあります。"
+  },
+  "extensionDescription": {
+    "message": "プライバシー第一の設計による Firefox 向けの高度なタブ休止機能。"
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "一般情報"
+  },
+  "generalInfoParagraph1": {
+    "message": "プライバシー第一の設計による Firefox 向けの高度なタブ休止機能。"
+  },
+  "generalInfoParagraph2": {
+    "message": "この拡張機能はブラウザー内蔵のタブアンロード機構を使用します。タブは閉じられず、タブバーに残り、戻ったときに再読み込みされます。"
+  },
+  "howItWorksAutoParagraph": {
+    "message": "時間による自動アンロードは、選択したメモリ保持時間より長く非アクティブだったタブをアンロードします。"
+  },
+  "howItWorksCheckParagraph": {
+    "message": "実際のアンロードは、次回の自動タブチェック時に行われます。"
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "タブ保護は、現在のブラウザーセッション中に、そのタブが自動または手動でアンロードされるのを防ぎます。"
+  },
+  "howItWorksHeading": {
+    "message": "主なモード"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "メモリ内タブ数の制限は、現在読み込まれているタブを数え、読み込み済みタブ数が選択した制限を超えた場合、古い非アクティブなタブをアンロードします。"
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "タブのチェック頻度は、時間による自動アンロードと読み込み済みタブ数の制限の両方に影響します。"
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "短い間隔では拡張機能の反応が速くなり、長い間隔ではバックグラウンドチェックの頻度が下がります。"
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "ブラウザーが拡張機能のプライベートウィンドウでの実行を許可している場合、「プライベートタブをアンロードしない」設定が表示されます。"
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "プライベートウィンドウへのアクセスが許可されていない場合、拡張機能はプライベートタブを表示または管理できず、この設定をインターフェイスから隠します。"
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "アクティブなタブと保護されたタブは制限数には含まれますが、アンロードされません。"
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "保護ルールは読み込み済みタブ数の制限より優先されます。保護された読み込み済みタブの数が選択した制限より多い場合、制限値より多くのタブが読み込まれたままになることがあります。"
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "この保護は拡張機能のモードを有効または無効にしても保持されますが、ブラウザーの再起動でリセットされます。"
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "ウィンドウとフォーカスによる解放は、最小化されたウィンドウの非アクティブなタブや、選択した時間ブラウザーにフォーカスがなかった後の非アクティブなタブを解放できます。"
+  },
+  "infoMessagePrefix": {
+    "message": "情報:"
+  },
+  "infoTab": {
+    "message": "情報"
+  },
+  "interfaceSection": {
+    "message": "インターフェイス"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "拡張機能はウィンドウのアクティブなタブをアンロードできません。複数のウィンドウが開いている場合、各ウィンドウにはそれぞれアクティブなタブがあり、そのタブは読み込まれたままになることがあります。"
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "タブがブラウザーまたは他の拡張機能によって自動アンロードから保護されているとマークされている場合、HiberTab は自動モードとソフトモードで常にそのタブをスキップします。"
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "これに対する個別の設定はありません。この技術的なフラグはタブ保護として扱われます。強い手動コマンドは、ユーザーによる明示的な強制操作として残ります。"
+  },
+  "limitationsHeading": {
+    "message": "制限事項"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "拡張機能はページ内容を読まず、フォームフィールドも調べません。ブラウザーがタブのアンロードを拒否した場合、拡張機能はそのタブの技術的な識別子だけを記憶し、そのタブに戻る、閉じる、またはブラウザーを再起動するまで再試行しません。"
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "拡張機能はメモリをメガバイト単位で制限しません。代わりに、タブをメモリに保持する時間と読み込み済みタブ数の制限という分かりやすいルールで動作します。"
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "拡張機能は URL やタブタイトルを読まないため、アドレスやタイトル付きの保護タブ一覧を表示しません。"
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "その代わりに、保護されたタブの数を表示し、タブを保護するコマンドやすべてのタブから保護を解除するコマンドを提供します。"
+  },
+  "limitationsRejectedParagraph": {
+    "message": "一部のタブは、beforeunload、未保存データ、特殊なページ動作などにより、ブラウザーが安全にアンロードできないと判断した場合、アンロードを拒否することがあります。"
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "これは最小化されたウィンドウやフォーカスされていないウィンドウにも適用されます。HiberTab はそこで非アクティブなタブを解放できますが、ブラウザーはそのウィンドウのアクティブなタブの解放を許可しません。"
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "タブの読み込みをキャンセルしました — 開始: $started$, 失敗: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "タブの読み込みをキャンセルしました — 開始: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "できませんでした タブの読み込み: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "タブの読み込み — 開始: $started$, 失敗: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "タブの読み込み — 開始: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "タブのコンテキストメニューからコマンドを実行した場合、そのメニューを開いたタブも読み込み済みのままになります。"
+  },
+  "manualDiscardHeading": {
+    "message": "手動操作"
+  },
+  "manualHardParagraph": {
+    "message": "「すべての非アクティブなタブをアンロード」コマンドは強い手動アンロードコマンドです。ブラウザーが許可する場合、ピン留めタブ、音声再生中のタブ、ブラウザーによって自動アンロードから保護されているとマークされたタブもアンロードできます。"
+  },
+  "manualHardSkipsParagraph": {
+    "message": "ただし、アクティブなタブ、すでにアンロードされたタブ、プライベートアンロードが無効な場合のプライベートタブ、手動で保護されたタブ、ブラウザーがすでにアンロードを拒否したタブには触れません。"
+  },
+  "manualSoftParagraph": {
+    "message": "「すべての非アクティブな保護されていないタブをアンロード」コマンドはソフトな手動アンロードコマンドです。「アンロードからの保護」設定も考慮し、ブラウザーまたは他の拡張機能によって自動アンロードから保護されているとマークされたタブを常にスキップします。"
+  },
+  "maxLoadedTabsLimit": {
+    "message": "読み込み済みタブ数の制限"
+  },
+  "memoryTabsLimitSection": {
+    "message": "メモリ内タブ数の制限"
+  },
+  "noAudibleTabsFound": {
+    "message": "音声再生中のタブが見つかりません"
+  },
+  "noTabLoadingInWindow": {
+    "message": "このウィンドウではタブを読み込んでいません"
+  },
+  "noUnloadedTabsFound": {
+    "message": "解放済みタブが見つかりません"
+  },
+  "offShort": {
+    "message": "オフ"
+  },
+  "openFullSettings": {
+    "message": "完全な設定を開く"
+  },
+  "openOptions": {
+    "message": "設定"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — 設定"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — 設定",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "設定を保存できませんでした。詳細は拡張機能のコンソールにあります。"
+  },
+  "optionsSubtitle": {
+    "message": "プライバシー第一の設計による Firefox 向けの高度なタブ休止機能。"
+  },
+  "popupCommandsTab": {
+    "message": "コマンド"
+  },
+  "popupStatusLoading": {
+    "message": "状態を読み込み中…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "すべてのタブを解放"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "保護されていないすべてのタブを解放"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "このウィンドウのタブを解放"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "他のウィンドウのタブを解放"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "このウィンドウの保護されていないすべてのタブを解放"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "このウィンドウの音声再生中のタブを解放"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "他のウィンドウの保護されていないすべてのタブを解放"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "ポップアップのセクション"
+  },
+  "privacyHeading": {
+    "message": "プライバシー"
+  },
+  "privacyNoAllSites": {
+    "message": "すべてのサイトにアクセスする権限はありません。"
+  },
+  "privacyNoContent": {
+    "message": "ページ内容やサイトデータにアクセスしません。"
+  },
+  "privacyNoContentScripts": {
+    "message": "コンテンツスクリプトやページへ注入されるコードはありません。"
+  },
+  "privacyNoHistory": {
+    "message": "ブラウザー履歴にアクセスしません。"
+  },
+  "privacyNoUrls": {
+    "message": "URL、タブのタイトル、サイトアイコンにアクセスしません。"
+  },
+  "privacyParagraph1": {
+    "message": "この拡張機能は、タイマー、コンテキストメニュー、設定保存に必要な最小限の権限だけを使用します。"
+  },
+  "privacyParagraph2": {
+    "message": "タブの技術的な状態だけを扱い、設定、一時的なタブ識別子、タブのアンロードと保護に必要なタイムスタンプのみを保存します。"
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "最近使用したタブをアンロードしない"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "読み込み済みに保つ最近のタブ数"
+  },
+  "protectionCleared": {
+    "message": "保護を解除しました"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "推奨される about:config 設定"
+  },
+  "resetDefaults": {
+    "message": "既定値に戻す"
+  },
+  "settingsTab": {
+    "message": "設定"
+  },
+  "showInContextMenu": {
+    "message": "タブのコンテキストメニューに表示"
+  },
+  "skipActiveWindowTabs": {
+    "message": "アクティブなウィンドウのタブをメモリから解放しない"
+  },
+  "skipAudibleTabs": {
+    "message": "音声再生中のタブをアンロードしない"
+  },
+  "skipPinnedTabs": {
+    "message": "ピン留めされたタブをアンロードしない"
+  },
+  "skipPrivateTabs": {
+    "message": "プライベートタブをアンロードしない"
+  },
+  "startupHeading": {
+    "message": "ブラウザー起動時に非アクティブなタブの読み込みを無効にする"
+  },
+  "startupIntroParagraph1": {
+    "message": "ブラウザー起動時に多数のウィンドウとタブを復元する場合、ブラウザー本体の設定で非アクティブなタブの読み込みを無効にできます。"
+  },
+  "startupIntroParagraph2": {
+    "message": "その場合、バックグラウンドの非アクティブなタブはタブバーに残りますが、選択するまで内容は読み込まれません。"
+  },
+  "startupLoadingTab": {
+    "message": "起動時読み込み"
+  },
+  "startupRulesHeading": {
+    "message": "拡張機能のルールとの関係"
+  },
+  "startupRulesParagraph1": {
+    "message": "「アンロードからの保護」の設定は、ブラウザー起動後の自動アンロードとソフトな手動アンロードに引き続き適用されます。"
+  },
+  "startupRulesParagraph2": {
+    "message": "これは必要時のタブ復元を置き換えるものではなく、通常のブラウザー使用中に補完するものです。"
+  },
+  "startupRulesParagraph3": {
+    "message": "それでもブラウザーが起動時に非アクティブなタブを読み込み始める場合は、これら 2 つの <code>about:config</code> 設定と、ブラウザーの前回セッション復元設定を確認してください。"
+  },
+  "statsDisabled": {
+    "message": "自動アンロード: オフ、制限: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "読み込み済み $loaded$、アンロード済み $unloaded$、保護 $protected$、制限: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "タブの確認"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "タブの読み込みはすでに実行中です"
+  },
+  "tabLoadingCanceled": {
+    "message": "タブの読み込みをキャンセルしました"
+  },
+  "tabLoadingSection": {
+    "message": "タブの読み込み"
+  },
+  "tabUnloadingSection": {
+    "message": "非アクティブなタブの解放"
+  },
+  "tabs100Label": {
+    "message": "100 個のタブ"
+  },
+  "tabs10Label": {
+    "message": "10 個のタブ"
+  },
+  "tabs150Label": {
+    "message": "150 個のタブ"
+  },
+  "tabs15Label": {
+    "message": "15 個のタブ"
+  },
+  "tabs200Label": {
+    "message": "200 個のタブ"
+  },
+  "tabs20Label": {
+    "message": "20 個のタブ"
+  },
+  "tabs300Label": {
+    "message": "300 個のタブ"
+  },
+  "tabs30Label": {
+    "message": "30 個のタブ"
+  },
+  "tabs400Label": {
+    "message": "400 タブ"
+  },
+  "tabs40Label": {
+    "message": "40 個のタブ"
+  },
+  "tabs500Label": {
+    "message": "500 タブ"
+  },
+  "tabs50Label": {
+    "message": "50 個のタブ"
+  },
+  "tabs600Label": {
+    "message": "600 タブ"
+  },
+  "tabs60Label": {
+    "message": "60 個のタブ"
+  },
+  "tabs700Label": {
+    "message": "700 タブ"
+  },
+  "tabs70Label": {
+    "message": "70 個のタブ"
+  },
+  "tabs80Label": {
+    "message": "80 個のタブ"
+  },
+  "tabs90Label": {
+    "message": "90 個のタブ"
+  },
+  "tabsCount": {
+    "message": "$count$ 個のタブ",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "設定セクション"
+  },
+  "time10Label": {
+    "message": "10 分"
+  },
+  "time10Menu": {
+    "message": "10 分"
+  },
+  "time15Label": {
+    "message": "15 分"
+  },
+  "time15Menu": {
+    "message": "15 分"
+  },
+  "time1Label": {
+    "message": "1 分"
+  },
+  "time1Menu": {
+    "message": "1 分"
+  },
+  "time20Label": {
+    "message": "20 分"
+  },
+  "time20Menu": {
+    "message": "20 分"
+  },
+  "time2Label": {
+    "message": "2 分"
+  },
+  "time2Menu": {
+    "message": "2 分"
+  },
+  "time30Label": {
+    "message": "30 分"
+  },
+  "time30Menu": {
+    "message": "30 分"
+  },
+  "time5Label": {
+    "message": "5 分"
+  },
+  "time5Menu": {
+    "message": "5 分"
+  },
+  "time60Label": {
+    "message": "60 分"
+  },
+  "time60Menu": {
+    "message": "60 分"
+  },
+  "timeHalfLabel": {
+    "message": "0.5 分"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 分"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "最小化されたウィンドウの非アクティブなタブを解放"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "ブラウザーにフォーカスがないときの非アクティブなタブを解放"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "拡張機能だけで切り替えられない理由"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "これらの設定は、ブラウザー内部のセッション復元設定に属します。"
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "通常の WebExtension は <code>about:config</code> の値を自由に変更できず、ブラウザーのセッション復元機構が開始する前に介入することもできません。"
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "そのため、HiberTab は実際にはこの設定を変更できないスイッチを表示しません。"
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "読み込み前の本当の保護は、ブラウザー設定で手動で有効にする必要があります。ブラウザー起動後は、拡張機能が独自のルールに従ってタブのアンロードを管理し続けます。"
+  },
+  "windowFocusUnloadSection": {
+    "message": "ウィンドウとフォーカスによる解放"
+  },
+  "windowTabsProtection": {
+    "message": "このウィンドウのタブを解放しない"
+  },
+  "windowTabsUnprotection": {
+    "message": "このウィンドウのタブを解放を許可"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "このウィンドウのミュート中のタブをミュート解除"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "できませんでした ミュート中のタブをミュート解除: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "ミュート中のタブをミュート解除: $changed$, 失敗: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "ミュート中のタブをミュート解除: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "このウィンドウにミュート中のタブはありません"
+  },
+  "hotkeysTab": {
+    "message": "ホットキー"
+  },
+  "hotkeysCommandColumn": {
+    "message": "名前"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "ショートカット"
+  },
+  "hotkeysNoShortcut": {
+    "message": "未設定"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "このブラウザーではショートカット設定を利用できません。"
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "すべてのタブを解放"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "保護されていないすべてのタブを解放"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "フォーカス中のウィンドウの非アクティブなタブを解放"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "フォーカス中のウィンドウの保護されていない非アクティブなタブを解放"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "フォーカス中のウィンドウの音声再生中のタブを解放"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "他のウィンドウの非アクティブなタブを解放"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "他のウィンドウの保護されていない非アクティブなタブを解放"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "フォーカス中のウィンドウのすべてのタブを読み込み"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "フォーカス中のウィンドウのタブの読み込みをキャンセル"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "フォーカス中のウィンドウの音声再生中のタブをミュート"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "フォーカス中のウィンドウのミュート中のタブをミュート解除"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "このタブのアンロード保護を切り替える"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "フォーカス中のウィンドウのタブ解放の保護を切り替え"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "タブ解放の保護をクリア"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "開く HiberTab 設定"
+  },
+  "hotkeysActionsColumn": {
+    "message": "操作"
+  },
+  "hotkeysChange": {
+    "message": "変更"
+  },
+  "hotkeysClear": {
+    "message": "クリア"
+  },
+  "hotkeysCancel": {
+    "message": "キャンセル"
+  },
+  "hotkeysPressShortcut": {
+    "message": "新しいショートカットを押してください…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "ショートカットを保存しました。"
+  },
+  "hotkeysShortcutCleared": {
+    "message": "ショートカットをクリアしました。"
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "このブラウザーではショートカット編集を利用できません。"
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "ショートカットを保存できませんでした。別のショートカットを試してください。"
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Ctrl、Alt、または Command と別のキーを組み合わせたショートカットを押してください。"
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "ショートカットの変更をキャンセルしました。"
+  },
+  "hotkeysCommandsGroup": {
+    "message": "コマンド"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "設定"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "最小化されたウィンドウの非アクティブなタブを解放を切り替え"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "フォーカス中のウィンドウのタブを読み込みを切り替え"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "タブを解放しないを切り替え"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "音声再生中のタブを解放しないを切り替え"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "アクティブなウィンドウのタブを解放しないを切り替え"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "タブを解放しないを切り替え"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "タブのコンテキストメニューを切り替え"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "コマンド — ショートカット"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "設定 — ショートカット"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "未読み込みタブ"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "HiberTab がこれを自動で行わない理由"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab は、ブラウザー内蔵の破棄メカニズムを使ってタブをアンロードします。"
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox は、ブラウザーのタブバー内の個別タブを安全にスタイル変更するための公式 API を WebExtensions に提供していません。"
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "そのため、アンロード済みタブの見た目は拡張機能ではなく、ブラウザーのカスタムテーマファイル userChrome.css で設定する必要があります。"
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "userChrome.css を有効にする方法"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "開く <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "<code>toolkit.legacyUserProfileCustomizations.stylesheets</code> を探し、値を <code>true</code> に設定します。"
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "開く <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "<code>Profile Folder</code> / <code>プロファイルフォルダー</code> を探して、そのフォルダーを開きます。"
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "プロファイルフォルダー内に <code>chrome</code> という名前のフォルダーがなければ作成します。"
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "<code>chrome</code> フォルダー内に <code>userChrome.css</code> という名前のファイルを作成します。"
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "下の CSS 例を貼り付けます。"
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Firefox または LibreWolf を完全に再起動します。"
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "macOS の一般的なパス"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "userChrome.css の一般的なパス"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "プロファイル名はインストールごとに異なるため、about:support から実際のプロファイルフォルダーを開く方法が最も安全です。"
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS の例"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "favicon の効果は favicon 画像だけに適用されます。タブ全体にフィルター効果は適用しません。"
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "アンロード済みタブ用の CSS 例"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "不要な効果を無効にする方法"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "すべての CSS ブロックは独立しています。すべてを使う必要はありません。"
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "ブロックを無効にするには、その前に <code>/*</code>、後ろに <code>*/</code> を置きます。再度有効にするには、この 2 つのコメント記号を削除します。"
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "通常のグレースケール favicon ブロックと、オプションのグレースケール + 反転 favicon ブロックを同時に有効にしないでください。favicon スタイルは 1 つだけ選んでください。"
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "パフォーマンス"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "この効果は小さな favicon 画像に限定されるため、負荷は低いはずです。"
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "負荷が低い順序は、テキストのスタイル設定、favicon の横へのオプションの月マーク追加、favicon のみにグレースケール適用です。完全な反転はオプションのままにするのが無難です。"
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "ぼかし、アニメーション、大きな影、タブ全体へのフィルターは避けてください。これらは重く、この用途には不要です。"
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "数百のタブを開いたままにしていて最も軽い設定にしたい場合は、テキストスタイルと favicon スタイルのブロックだけを残してください。"
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "重要な制限"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css はブラウザープロファイルのカスタマイズであり、HiberTab の一部ではありません。Firefox または LibreWolf の更新で内部のタブセレクターが変わる可能性があるため、後で CSS の調整が必要になる場合があります。"
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "タブの読み込み速度"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "高速"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "低速"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab は、短い待機時間のあと、フォーカス中のウィンドウでアンロード済みのタブを自動的に読み込めます。タブ読み込み速度の設定は、フォーカス中ウィンドウの自動読み込みと手動読み込みコマンドの両方に適用されます。高速モードは再読み込みコマンドをまとめてすばやく送信し、低速モードはより慎重にタブを開始し、残りのタブが開始される前にキャンセルできます。"
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab は、ピン留めされたタブ、音声のあるタブ、アクティブなウィンドウ内のタブ、最近使用したタブ、手動で保護したタブ、プライベートウィンドウへのアクセスが許可されている場合のプライベートタブを保護できます。ブラウザーによって保護されたタブは、自動モードおよびソフトモードで常に尊重されます。"
+  },
+  "infoManualControlsParagraph": {
+    "message": "手動操作では、現在のウィンドウ、他のウィンドウ、またはすべてのウィンドウのタブをアンロードまたは読み込むことができます。音声コマンドでは、音声のあるタブをアンロードしたり、ミュートしたり、現在のウィンドウのミュート済みタブのミュートを解除したりできます。ホットキーは、ポップアップを開かずにコマンドを実行し、選択した設定を切り替えられます。"
+  },
+  "infoInterfaceParagraph": {
+    "message": "ポップアップには、すばやい操作とよく使うオプションのための「コマンド」と「設定」タブがあります。完全な設定ページには、「設定」「ホットキー」「起動時の読み込み」「アンロード済みタブの表示」「情報」タブがあります。ブラウザーのタブコンテキストメニューにある HiberTab の項目は表示または非表示にでき、アンロード済みタブの表示ページでは userChrome.css でスタイルを設定する方法を説明しています。"
+  }
+}

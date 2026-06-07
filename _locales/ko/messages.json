@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "about:config에서 활성화할 항목"
+  },
+  "aboutConfigStepOpen": {
+    "message": "열기 <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "고정된 탭도 필요할 때 복원하려면 <code>browser.sessionstore.restore_pinned_tabs_on_demand</code>를 찾아 값을 <code>true</code>로 설정합니다."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "<code>browser.sessionstore.restore_on_demand</code>를 찾아 값을 <code>true</code>로 설정합니다."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "할 수 없음 소리가 나는 탭 음소거: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "소리가 나는 탭 음소거: $changed$, 실패: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "소리가 나는 탭 음소거: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "시간 기준 자동 언로드"
+  },
+  "autoDiscardSection": {
+    "message": "자동 언로드"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "포커스된 창의 탭 로드"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "언로드 전 브라우저 비활성 시간"
+  },
+  "checkPeriodMinutes": {
+    "message": "탭 확인 빈도"
+  },
+  "checkTabsSection": {
+    "message": "탭 확인"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "이 창의 탭 로드 취소"
+  },
+  "contextClearAllProtections": {
+    "message": "모든 탭의 언로드 보호 해제"
+  },
+  "contextDiscardAllInactive": {
+    "message": "모든 비활성 탭 언로드"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "모든 비활성 미보호 탭 언로드"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "이 창의 비활성 탭 언로드"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "다른 창의 비활성 탭 언로드"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "이 창의 보호되지 않은 비활성 탭 언로드"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "이 창의 소리가 나는 탭 언로드"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "다른 창의 보호되지 않은 비활성 탭 언로드"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "이 창의 모든 탭 로드"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "이 창의 소리가 나는 탭 음소거"
+  },
+  "contextSettingTurnOff": {
+    "message": "끄기"
+  },
+  "contextSettingTurnOn": {
+    "message": "켜기"
+  },
+  "contextSettings": {
+    "message": "설정…"
+  },
+  "contextToggleTabProtection": {
+    "message": "이 탭의 보호 전환"
+  },
+  "currentTabProtection": {
+    "message": "이 탭을 언로드하지 않음"
+  },
+  "currentTabUnprotection": {
+    "message": "이 탭 언로드 허용"
+  },
+  "discardAfterMinutes": {
+    "message": "탭을 메모리에 유지할 시간"
+  },
+  "discardProtectionSection": {
+    "message": "탭 언로드 보호"
+  },
+  "discardedCount": {
+    "message": "언로드됨: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "완료"
+  },
+  "errorDetails": {
+    "message": "오류. 자세한 내용은 확장 기능 콘솔에 있습니다."
+  },
+  "extensionDescription": {
+    "message": "개인정보 보호 우선 설계를 갖춘 Firefox용 고급 탭 최대 절전 기능."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "일반 정보"
+  },
+  "generalInfoParagraph1": {
+    "message": "개인정보 보호 우선 설계를 갖춘 Firefox용 고급 탭 최대 절전 기능."
+  },
+  "generalInfoParagraph2": {
+    "message": "확장 기능은 브라우저에 내장된 탭 언로드 메커니즘을 사용합니다. 탭은 닫히지 않고 탭 막대에 남아 있으며, 다시 돌아오면 다시 로드됩니다."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "시간 기준 자동 언로드는 선택한 메모리 유지 시간보다 오래 비활성 상태였던 탭을 언로드합니다."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "실제 언로드는 다음 자동 탭 확인 시 수행됩니다."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "탭 보호는 현재 브라우저 세션 동안 해당 탭이 자동 또는 수동으로 언로드되는 것을 방지합니다."
+  },
+  "howItWorksHeading": {
+    "message": "주요 모드"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "메모리 내 탭 제한은 현재 로드된 탭을 계산하고, 로드된 탭 수가 선택한 제한을 초과하면 오래된 비활성 탭을 언로드합니다."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "탭 확인 빈도는 시간 기준 자동 언로드와 로드된 탭 제한 모두에 영향을 줍니다."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "간격이 짧을수록 확장 기능이 더 빠르게 반응하고, 간격이 길수록 백그라운드 확인이 덜 자주 실행됩니다."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "브라우저가 확장 기능의 사생활 보호 창 실행을 허용하면 “사생활 보호 탭을 언로드하지 않음” 설정이 표시됩니다."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "사생활 보호 창 접근이 허용되지 않은 경우, 확장 기능은 사생활 보호 탭을 보거나 관리할 수 없으며 인터페이스에서 이 설정을 숨깁니다."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "활성 탭과 보호된 탭은 제한 계산에 포함되지만 언로드되지 않습니다."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "보호 규칙은 로드된 탭 제한보다 우선합니다. 보호된 로드된 탭 수가 선택한 제한보다 많으면 제한값보다 더 많은 탭이 로드된 상태로 남을 수 있습니다."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "이 보호는 확장 기능 모드를 켜거나 꺼도 유지되지만, 브라우저를 다시 시작하면 초기화됩니다."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "창 및 포커스 언로드는 최소화된 창의 비활성 탭과 선택한 비활성 시간 동안 브라우저가 포커스되지 않은 뒤의 비활성 탭을 언로드할 수 있습니다."
+  },
+  "infoMessagePrefix": {
+    "message": "정보:"
+  },
+  "infoTab": {
+    "message": "정보"
+  },
+  "interfaceSection": {
+    "message": "인터페이스"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "확장 기능은 창의 활성 탭을 언로드할 수 없습니다. 여러 창이 열려 있으면 각 창에는 고유한 활성 탭이 있으며, 그 탭은 로드된 상태로 남을 수 있습니다."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "탭이 브라우저나 다른 확장 기능에 의해 자동 언로드로부터 보호된 것으로 표시되어 있으면, HiberTab은 자동 및 부드러운 모드에서 항상 해당 탭을 건너뜁니다."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "이를 위한 별도 설정은 없습니다. 이 기술적 플래그는 탭 보호로 처리됩니다. 강한 수동 명령은 사용자의 명시적인 강제 작업으로 유지됩니다."
+  },
+  "limitationsHeading": {
+    "message": "제한 사항"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "확장 기능은 페이지 내용을 읽거나 양식 필드를 검사하지 않습니다. 브라우저가 탭 언로드를 거부하면, 확장 기능은 기술적인 탭 식별자만 기억하고 사용자가 해당 탭으로 돌아가거나 탭을 닫거나 브라우저를 다시 시작할 때까지 다시 시도하지 않습니다."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "확장 기능은 메모리를 메가바이트 단위로 제한하지 않습니다. 대신 탭을 메모리에 유지할 시간과 로드된 탭 제한이라는 이해하기 쉬운 규칙으로 작동합니다."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "확장 기능은 URL이나 탭 제목을 읽지 않기 때문에 주소나 제목이 포함된 보호된 탭 목록을 표시하지 않습니다."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "대신 보호된 탭 수를 표시하고 탭을 보호하거나 모든 탭에서 보호를 해제하는 명령을 제공합니다."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "일부 탭은 beforeunload, 저장되지 않은 데이터 또는 특수한 페이지 동작 때문에 브라우저가 안전하게 언로드할 수 없다고 판단하면 언로드를 거부할 수 있습니다."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "이는 최소화되었거나 포커스되지 않은 창에도 적용됩니다. HiberTab은 그곳의 비활성 탭을 언로드할 수 있지만, 브라우저는 해당 창의 활성 탭 언로드를 허용하지 않습니다."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "탭 로드가 취소되었습니다 — 시작됨: $started$, 실패: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "탭 로드가 취소되었습니다 — 시작됨: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "할 수 없음 탭 로드: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "탭 로드 — 시작됨: $started$, 실패: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "탭 로드 — 시작됨: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "명령이 탭 컨텍스트 메뉴에서 실행된 경우, 그 메뉴를 연 탭도 로드된 상태로 유지됩니다."
+  },
+  "manualDiscardHeading": {
+    "message": "수동 제어"
+  },
+  "manualHardParagraph": {
+    "message": "“모든 비활성 탭 언로드” 명령은 강한 수동 언로드 명령입니다. 브라우저가 허용하는 경우 고정된 탭, 오디오가 있는 탭, 브라우저가 자동 언로드로부터 보호된 것으로 표시한 탭도 언로드할 수 있습니다."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "그래도 활성 탭, 이미 언로드된 탭, 사생활 보호 언로드가 비활성화된 경우의 사생활 보호 탭, 수동으로 보호된 탭 또는 브라우저가 이미 언로드를 거부한 탭은 건드리지 않습니다."
+  },
+  "manualSoftParagraph": {
+    "message": "“모든 비활성 미보호 탭 언로드” 명령은 부드러운 수동 언로드 명령입니다. 또한 “언로드 보호” 설정을 존중하고, 브라우저나 다른 확장 기능이 자동 언로드로부터 보호된 것으로 표시한 탭을 항상 건너뜁니다."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "로드된 탭 제한"
+  },
+  "memoryTabsLimitSection": {
+    "message": "메모리 내 탭 제한"
+  },
+  "noAudibleTabsFound": {
+    "message": "소리가 나는 탭을 찾을 수 없음"
+  },
+  "noTabLoadingInWindow": {
+    "message": "이 창에서 탭 로드가 없음"
+  },
+  "noUnloadedTabsFound": {
+    "message": "언로드된 탭을 찾을 수 없음"
+  },
+  "offShort": {
+    "message": "꺼짐"
+  },
+  "openFullSettings": {
+    "message": "전체 설정 열기"
+  },
+  "openOptions": {
+    "message": "설정"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — 설정"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — 설정",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "설정을 저장할 수 없습니다. 자세한 내용은 확장 기능 콘솔에 있습니다."
+  },
+  "optionsSubtitle": {
+    "message": "개인정보 보호 우선 설계를 갖춘 Firefox용 고급 탭 최대 절전 기능."
+  },
+  "popupCommandsTab": {
+    "message": "명령"
+  },
+  "popupStatusLoading": {
+    "message": "상태 로드 중…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "모든 탭 언로드"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "보호되지 않은 모든 탭 언로드"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "이 창의 탭 언로드"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "다른 창의 탭 언로드"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "이 창의 보호되지 않은 모든 탭 언로드"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "이 창의 소리가 나는 탭 언로드"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "다른 창의 보호되지 않은 모든 탭 언로드"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "팝업 섹션"
+  },
+  "privacyHeading": {
+    "message": "개인정보 보호"
+  },
+  "privacyNoAllSites": {
+    "message": "모든 웹사이트에 접근할 권한이 없습니다."
+  },
+  "privacyNoContent": {
+    "message": "페이지 내용이나 웹사이트 데이터에 접근하지 않습니다."
+  },
+  "privacyNoContentScripts": {
+    "message": "콘텐츠 스크립트나 페이지에 삽입되는 코드가 없습니다."
+  },
+  "privacyNoHistory": {
+    "message": "브라우저 기록에 접근하지 않습니다."
+  },
+  "privacyNoUrls": {
+    "message": "URL, 탭 제목 또는 사이트 아이콘에 접근하지 않습니다."
+  },
+  "privacyParagraph1": {
+    "message": "확장 기능은 타이머, 컨텍스트 메뉴 및 설정 저장에 필요한 최소 권한만 사용합니다."
+  },
+  "privacyParagraph2": {
+    "message": "기술적인 탭 상태만 다루며, 탭 언로드와 보호에 필요한 설정, 임시 탭 식별자 및 타임스탬프만 저장합니다."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "최근에 사용한 탭을 언로드하지 않음"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "로드 상태로 유지할 최근 탭 수"
+  },
+  "protectionCleared": {
+    "message": "보호 해제됨"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "권장 about:config 설정"
+  },
+  "resetDefaults": {
+    "message": "기본값으로 재설정"
+  },
+  "settingsTab": {
+    "message": "설정"
+  },
+  "showInContextMenu": {
+    "message": "탭 컨텍스트 메뉴에 표시"
+  },
+  "skipActiveWindowTabs": {
+    "message": "활성 창의 탭을 메모리에서 해제하지 않기"
+  },
+  "skipAudibleTabs": {
+    "message": "오디오가 재생 중인 탭을 언로드하지 않음"
+  },
+  "skipPinnedTabs": {
+    "message": "고정된 탭을 언로드하지 않음"
+  },
+  "skipPrivateTabs": {
+    "message": "사생활 보호 탭을 언로드하지 않음"
+  },
+  "startupHeading": {
+    "message": "브라우저 시작 시 비활성 탭 로드 비활성화"
+  },
+  "startupIntroParagraph1": {
+    "message": "브라우저가 시작 시 많은 창과 탭을 복원하는 경우, 브라우저 자체 설정을 사용해 시작 시 비활성 탭 로드를 비활성화할 수 있습니다."
+  },
+  "startupIntroParagraph2": {
+    "message": "그러면 백그라운드의 비활성 탭은 탭 막대에 남아 있지만 사용자가 선택하기 전까지 내용이 로드되지 않습니다."
+  },
+  "startupLoadingTab": {
+    "message": "시작 로드"
+  },
+  "startupRulesHeading": {
+    "message": "이 기능이 확장 기능 규칙과 함께 작동하는 방식"
+  },
+  "startupRulesParagraph1": {
+    "message": "“언로드 보호” 설정은 브라우저가 시작된 후 자동 언로드와 부드러운 수동 언로드에 계속 적용됩니다."
+  },
+  "startupRulesParagraph2": {
+    "message": "이는 필요 시 탭 복원을 대체하지 않고, 일반적인 브라우저 사용 중에 보완합니다."
+  },
+  "startupRulesParagraph3": {
+    "message": "브라우저가 시작 시 여전히 비활성 탭을 로드한다면, 이 두 <code>about:config</code> 환경설정과 브라우저의 이전 세션 복원 설정을 확인하십시오."
+  },
+  "statsDisabled": {
+    "message": "자동 언로드: 꺼짐, 제한: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "로드됨 $loaded$, 언로드됨 $unloaded$, 보호됨 $protected$, 제한: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "탭 확인"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "탭 로드가 이미 실행 중입니다"
+  },
+  "tabLoadingCanceled": {
+    "message": "탭 로드가 취소되었습니다"
+  },
+  "tabLoadingSection": {
+    "message": "탭 로드"
+  },
+  "tabUnloadingSection": {
+    "message": "비활성 탭 언로드"
+  },
+  "tabs100Label": {
+    "message": "100개 탭"
+  },
+  "tabs10Label": {
+    "message": "10개 탭"
+  },
+  "tabs150Label": {
+    "message": "150개 탭"
+  },
+  "tabs15Label": {
+    "message": "15개 탭"
+  },
+  "tabs200Label": {
+    "message": "200개 탭"
+  },
+  "tabs20Label": {
+    "message": "20개 탭"
+  },
+  "tabs300Label": {
+    "message": "300개 탭"
+  },
+  "tabs30Label": {
+    "message": "30개 탭"
+  },
+  "tabs400Label": {
+    "message": "400 탭"
+  },
+  "tabs40Label": {
+    "message": "40개 탭"
+  },
+  "tabs500Label": {
+    "message": "500 탭"
+  },
+  "tabs50Label": {
+    "message": "50개 탭"
+  },
+  "tabs600Label": {
+    "message": "600 탭"
+  },
+  "tabs60Label": {
+    "message": "60개 탭"
+  },
+  "tabs700Label": {
+    "message": "700 탭"
+  },
+  "tabs70Label": {
+    "message": "70개 탭"
+  },
+  "tabs80Label": {
+    "message": "80개 탭"
+  },
+  "tabs90Label": {
+    "message": "90개 탭"
+  },
+  "tabsCount": {
+    "message": "$count$개 탭",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "설정 섹션"
+  },
+  "time10Label": {
+    "message": "10 분"
+  },
+  "time10Menu": {
+    "message": "10 분"
+  },
+  "time15Label": {
+    "message": "15 분"
+  },
+  "time15Menu": {
+    "message": "15 분"
+  },
+  "time1Label": {
+    "message": "1 분"
+  },
+  "time1Menu": {
+    "message": "1 분"
+  },
+  "time20Label": {
+    "message": "20 분"
+  },
+  "time20Menu": {
+    "message": "20 분"
+  },
+  "time2Label": {
+    "message": "2 분"
+  },
+  "time2Menu": {
+    "message": "2 분"
+  },
+  "time30Label": {
+    "message": "30 분"
+  },
+  "time30Menu": {
+    "message": "30 분"
+  },
+  "time5Label": {
+    "message": "5 분"
+  },
+  "time5Menu": {
+    "message": "5 분"
+  },
+  "time60Label": {
+    "message": "60 분"
+  },
+  "time60Menu": {
+    "message": "60 분"
+  },
+  "timeHalfLabel": {
+    "message": "0.5분"
+  },
+  "timeHalfMenu": {
+    "message": "0.5분"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "최소화된 창의 비활성 탭 언로드"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "브라우저에 포커스가 없을 때의 비활성 탭 언로드"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "확장 기능이 이를 직접 전환할 수 없는 이유"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "이 환경설정은 브라우저 내부의 세션 복원 설정에 속합니다."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "일반 WebExtension은 <code>about:config</code> 값을 자유롭게 변경할 수 없으며, 브라우저 세션 복원 메커니즘이 시작되기 전에 개입할 수도 없습니다."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "그래서 HiberTab은 실제로 이 설정을 변경할 수 없는 스위치를 표시하지 않습니다."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "로드 전의 실제 보호는 브라우저 설정에서 수동으로 활성화해야 합니다. 브라우저가 시작된 후에는 확장 기능이 자체 규칙에 따라 탭 언로드를 계속 관리합니다."
+  },
+  "windowFocusUnloadSection": {
+    "message": "창 및 포커스 언로드"
+  },
+  "windowTabsProtection": {
+    "message": "이 창의 탭 언로드하지 않음"
+  },
+  "windowTabsUnprotection": {
+    "message": "이 창의 탭 언로드 허용"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "이 창의 음소거된 탭 음소거 해제"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "할 수 없음 음소거된 탭 음소거 해제: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "음소거된 탭 음소거 해제: $changed$, 실패: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "음소거된 탭 음소거 해제: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "이 창에 음소거된 탭이 없음"
+  },
+  "hotkeysTab": {
+    "message": "단축키"
+  },
+  "hotkeysCommandColumn": {
+    "message": "이름"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "단축키"
+  },
+  "hotkeysNoShortcut": {
+    "message": "설정 안 됨"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "이 브라우저에서는 단축키 설정을 사용할 수 없습니다."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "모든 탭 언로드"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "보호되지 않은 모든 탭 언로드"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "포커스된 창의 비활성 탭 언로드"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "포커스된 창의 보호되지 않은 비활성 탭 언로드"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "포커스된 창의 소리가 나는 탭 언로드"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "다른 창의 비활성 탭 언로드"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "다른 창의 보호되지 않은 비활성 탭 언로드"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "포커스된 창의 모든 탭 로드"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "포커스된 창의 탭 로드 취소"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "포커스된 창의 소리가 나는 탭 음소거"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "포커스된 창의 음소거된 탭 음소거 해제"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "이 탭의 언로드 보호 전환"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "포커스된 창의 탭 언로드 보호 전환"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "탭 언로드 보호 지우기"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "열기 HiberTab 설정"
+  },
+  "hotkeysActionsColumn": {
+    "message": "동작"
+  },
+  "hotkeysChange": {
+    "message": "변경"
+  },
+  "hotkeysClear": {
+    "message": "지우기"
+  },
+  "hotkeysCancel": {
+    "message": "취소"
+  },
+  "hotkeysPressShortcut": {
+    "message": "새 단축키를 누르세요…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "단축키가 저장되었습니다."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "단축키가 지워졌습니다."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "이 브라우저에서는 단축키 편집을 사용할 수 없습니다."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "단축키를 저장할 수 없습니다. 다른 단축키를 시도하세요."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Ctrl, Alt 또는 Command와 다른 키를 함께 누르세요."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "단축키 변경이 취소되었습니다."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "명령"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "설정"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "최소화된 창의 비활성 탭 언로드 전환"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "포커스된 창의 탭 로드 전환"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "탭 언로드하지 않음 전환"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "소리가 나는 탭 언로드하지 않음 전환"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "활성 창의 탭 언로드하지 않음 전환"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "탭 언로드하지 않음 전환"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "탭 컨텍스트 메뉴 전환"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "명령 — 단축키"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "설정 — 단축키"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "언로드 탭 보기"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "HiberTab가 이 작업을 직접 하지 않는 이유"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab는 브라우저에 내장된 discard 메커니즘을 통해 탭을 언로드합니다."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox는 브라우저 탭 표시줄의 개별 탭을 스타일링하기 위한 안전한 공식 API를 WebExtensions에 제공하지 않습니다."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "따라서 언로드된 탭의 모양은 확장 기능이 아니라 브라우저의 사용자 지정 테마 파일 userChrome.css를 통해 설정해야 합니다."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "userChrome.css 활성화 방법"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "열기 <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "<code>toolkit.legacyUserProfileCustomizations.stylesheets</code>를 찾아 값을 <code>true</code>로 설정합니다."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "열기 <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "<code>Profile Folder</code> / <code>프로필 폴더</code>를 찾아 해당 폴더를 엽니다."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "프로필 폴더 안에 <code>chrome</code>이라는 폴더가 없으면 만듭니다."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "<code>chrome</code> 폴더 안에 <code>userChrome.css</code>라는 파일을 만듭니다."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "아래 CSS 예제를 붙여 넣습니다."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Firefox 또는 LibreWolf를 완전히 다시 시작합니다."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "일반적인 macOS 경로"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "일반적인 userChrome.css 경로"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "프로필 이름은 설치마다 다르므로 about:support에서 실제 프로필 폴더를 여는 것이 가장 안전합니다."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS 예제"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "favicon 효과는 favicon 이미지에만 적용됩니다. 탭 전체에는 필터 효과를 적용하지 않습니다."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "언로드된 탭용 CSS 예제"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "필요 없는 효과를 비활성화하는 방법"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "모든 CSS 블록은 독립적입니다. 모두 사용할 필요는 없습니다."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "블록을 비활성화하려면 앞에 <code>/*</code>, 뒤에 <code>*/</code>를 넣습니다. 다시 활성화하려면 이 두 주석 표시를 제거합니다."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "일반 grayscale favicon 블록과 선택 사항인 grayscale + invert favicon 블록을 동시에 활성화하지 마세요. favicon 스타일 하나를 선택하세요."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "성능"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "필터가 작은 favicon 이미지로 제한되므로 이 효과는 비용이 낮아야 합니다."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "비용이 낮은 순서는 텍스트 스타일 지정, favicon 옆에 선택적 달 표시 추가, favicon에만 grayscale 적용입니다. 전체 invert는 선택 사항으로 두는 것이 좋습니다."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "blur, 애니메이션, 큰 그림자, 탭 전체 필터는 피하세요. 더 비싸고 여기서는 필요하지 않습니다."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "수백 개의 탭을 열어 두고 가장 가벼운 설정을 원한다면 텍스트 스타일과 favicon 스타일 블록만 유지하세요."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "중요한 제한"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css는 브라우저 프로필 사용자 지정이며 HiberTab의 일부가 아닙니다. Firefox 또는 LibreWolf 업데이트로 내부 탭 선택자가 변경될 수 있으므로 나중에 CSS 조정이 필요할 수 있습니다."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "탭 로딩 속도"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "빠름"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "느림"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab은 짧은 지연 후 포커스된 창에서 언로드된 탭을 자동으로 로드할 수 있습니다. 탭 로딩 속도 설정은 포커스된 창의 자동 로딩과 수동 로드 명령 모두에 적용됩니다. 빠른 모드는 새로고침 명령을 배치로 빠르게 보내고, 느린 모드는 탭을 더 조심스럽게 시작하며 남은 탭이 시작되기 전에 취소할 수 있습니다."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab은 고정된 탭, 오디오가 있는 탭, 활성 창의 탭, 최근 사용한 탭, 수동으로 보호한 탭, 개인 창 접근이 허용된 경우 개인 탭을 보호할 수 있습니다. 브라우저가 보호한 탭은 자동 모드와 소프트 모드에서 항상 존중됩니다."
+  },
+  "infoManualControlsParagraph": {
+    "message": "수동 제어는 현재 창, 다른 창 또는 모든 창의 탭을 언로드하거나 로드할 수 있습니다. 오디오 명령은 소리가 나는 탭을 언로드하거나 음소거하거나 현재 창의 음소거된 탭을 다시 켤 수 있습니다. 단축키는 팝업을 열지 않고 명령을 실행하고 선택한 설정을 전환할 수 있습니다."
+  },
+  "infoInterfaceParagraph": {
+    "message": "팝업에는 빠른 작업과 자주 사용하는 옵션을 위한 명령 및 설정 탭이 있습니다. 전체 설정 페이지에는 설정, 단축키, 시작 시 로딩, 언로드된 탭 보기, 정보 탭이 있습니다. 브라우저 탭 컨텍스트 메뉴의 HiberTab 항목은 표시하거나 숨길 수 있으며, 언로드된 탭 보기 페이지는 userChrome.css로 스타일을 지정하는 방법을 설명합니다."
+  }
+}

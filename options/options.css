@@ -1,0 +1,491 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: Canvas;
+  color: CanvasText;
+}
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+
+.hero {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.version-label {
+  color: color-mix(in srgb, CanvasText 58%, Canvas 42%);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.hero p {
+  margin: 4px 0 0;
+  color: color-mix(in srgb, CanvasText 65%, Canvas 35%);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 0;
+  margin-bottom: 16px;
+  border-bottom: 1px solid color-mix(in srgb, CanvasText 18%, Canvas 82%);
+}
+
+.tab-button {
+  position: relative;
+  border: 0;
+  background: transparent;
+  color: color-mix(in srgb, CanvasText 75%, Canvas 25%);
+  padding: 9px 14px;
+  cursor: pointer;
+}
+
+.tab-button.active {
+  color: CanvasText;
+}
+
+.tab-button.active::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.card {
+  border: 1px solid color-mix(in srgb, CanvasText 18%, Canvas 82%);
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 16px;
+  background: color-mix(in srgb, CanvasText 4%, Canvas 96%);
+}
+
+.card:first-child {
+  margin-top: 0;
+}
+
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.card h3 {
+  margin: 16px 0 8px;
+  font-size: 14px;
+}
+
+.card h3:first-of-type {
+  margin-top: 0;
+}
+
+.settings-card .check-row,
+.settings-card .field-row {
+  min-height: 24px;
+}
+
+.settings-card .check-row > span,
+.settings-card .field-row > span,
+.settings-card .field-row > label {
+  color: color-mix(in srgb, CanvasText 78%, Canvas 22%);
+  font-weight: 400;
+}
+
+.info-card h3 {
+  margin: 18px 0 10px;
+  font-size: 16px;
+}
+
+.info-card h3:first-of-type {
+  margin-top: 0;
+}
+
+.info-card h3:not(:first-of-type) {
+  border-top: 1px solid color-mix(in srgb, CanvasText 14%, Canvas 86%);
+  padding-top: 18px;
+}
+
+.disabled-row {
+  opacity: 0.55;
+}
+
+.hidden-row {
+  display: none !important;
+}
+
+.check-row,
+.field-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 34px;
+  font-size: 14px;
+}
+
+.field-row {
+  justify-content: space-between;
+}
+
+select,
+input,
+button {
+  font: inherit;
+  font-size: 14px;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  -moz-appearance: none;
+  display: inline-grid;
+  place-content: center;
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  border: 1px solid color-mix(in srgb, CanvasText 35%, Canvas 65%);
+  border-radius: 5px;
+  background: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none;
+  color: CanvasText;
+}
+
+input[type="checkbox"]::after {
+  content: "";
+  width: 7px;
+  height: 4px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg) scale(0);
+  transform-origin: center;
+  margin-top: -2px;
+}
+
+input[type="checkbox"]:checked {
+  border-color: color-mix(in srgb, CanvasText 92%, Canvas 8%);
+  background: color-mix(in srgb, CanvasText 92%, Canvas 8%) !important;
+  background-color: color-mix(in srgb, CanvasText 92%, Canvas 8%) !important;
+  color: Canvas;
+}
+
+input[type="checkbox"]:checked::after {
+  transform: rotate(-45deg) scale(1);
+}
+
+
+input[type="checkbox"]:disabled {
+  color: color-mix(in srgb, CanvasText 48%, Canvas 52%);
+  opacity: 1;
+  cursor: default;
+}
+
+input[type="checkbox"]:checked:disabled {
+  border-color: color-mix(in srgb, CanvasText 48%, Canvas 52%);
+  background: color-mix(in srgb, CanvasText 48%, Canvas 52%) !important;
+  background-color: color-mix(in srgb, CanvasText 48%, Canvas 52%) !important;
+  color: Canvas;
+}
+
+select,
+.number-stepper input {
+  width: 128px;
+  min-width: 128px;
+  height: 22px;
+  box-sizing: border-box;
+  border: 1px solid color-mix(in srgb, CanvasText 25%, Canvas 75%);
+  border-radius: 6px;
+  background: Canvas;
+  color: CanvasText;
+}
+
+select {
+  padding: 0 30px 0 8px;
+}
+
+select:disabled,
+.number-stepper input:disabled {
+  background: none !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: color-mix(in srgb, CanvasText 48%, Canvas 52%);
+  opacity: 1;
+}
+
+.number-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.number-stepper input {
+  padding: 0 8px;
+  text-align: left;
+  appearance: textfield;
+}
+
+.number-stepper input::-webkit-outer-spin-button,
+.number-stepper input::-webkit-inner-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+
+button {
+  border: 1px solid color-mix(in srgb, CanvasText 25%, Canvas 75%);
+  border-radius: 8px;
+  background: color-mix(in srgb, CanvasText 7%, Canvas 93%);
+  color: CanvasText;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+
+.muted {
+  margin: 0 0 14px;
+  line-height: 1.45;
+  color: color-mix(in srgb, CanvasText 68%, Canvas 32%);
+}
+
+.muted.last {
+  margin-bottom: 0;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+
+#status {
+  color: color-mix(in srgb, CanvasText 65%, Canvas 35%);
+  font-size: 13px;
+}
+
+.info-list {
+  padding-left: 20px;
+}
+
+.info-list li {
+  margin: 0 0 6px;
+}
+
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 0.95em;
+}
+
+.code-block {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 12px;
+  border: 1px solid color-mix(in srgb, CanvasText 14%, Canvas 86%);
+  border-radius: 10px;
+  background: color-mix(in srgb, CanvasText 5%, Canvas 95%);
+  color: color-mix(in srgb, CanvasText 78%, Canvas 22%);
+  overflow-x: auto;
+}
+
+.code-block code {
+  white-space: nowrap;
+}
+
+
+.code-block pre,
+pre.code-block {
+  white-space: pre;
+}
+
+.css-code-block {
+  display: block;
+  max-height: none;
+  line-height: 1.45;
+  overflow: visible;
+}
+
+.css-code-block code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+
+
+.setting-pair-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 34px;
+  font-size: 14px;
+}
+
+.setting-pair-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.setting-pair-check > span {
+  color: color-mix(in srgb, CanvasText 78%, Canvas 22%);
+  font-weight: 400;
+}
+
+.setting-pair-row select,
+.setting-pair-row .number-stepper {
+  flex: 0 0 auto;
+}
+
+
+
+.hotkeys-card {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.hotkeys-card h2 {
+  margin: 0 0 10px;
+}
+
+.hotkeys-section + .hotkeys-section {
+  margin-top: 18px;
+}
+
+.hotkeys-table {
+  --hotkeys-shortcut-column: 150px;
+  --hotkeys-actions-column: 210px;
+  --hotkeys-action-button-width: 90px;
+  display: grid;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 0;
+  border: 1px solid color-mix(in srgb, CanvasText 14%, Canvas 86%);
+  border-radius: 10px;
+  overflow: hidden;
+  background: color-mix(in srgb, CanvasText 5%, Canvas 95%);
+}
+
+.hotkeys-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--hotkeys-shortcut-column) var(--hotkeys-actions-column);
+  gap: 0;
+  align-items: stretch;
+  min-height: 34px;
+  padding: 0;
+  border-top: 1px solid color-mix(in srgb, CanvasText 10%, Canvas 90%);
+  font-size: 14px;
+}
+
+.hotkeys-row > * {
+  min-width: 0;
+  padding: 7px 12px;
+}
+
+.hotkeys-row.capturing {
+  background: color-mix(in srgb, CanvasText 5%, Canvas 95%);
+}
+
+.hotkeys-row:first-child {
+  border-top: 0;
+}
+
+.hotkeys-header {
+  color: color-mix(in srgb, CanvasText 66%, Canvas 34%);
+  font-size: 12px;
+  font-weight: 650;
+  background: color-mix(in srgb, CanvasText 5%, Canvas 95%);
+  border-bottom: 1px solid color-mix(in srgb, CanvasText 16%, Canvas 84%);
+}
+
+.hotkeys-header > span {
+  display: flex;
+  align-items: center;
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+
+
+.hotkeys-shortcut {
+  justify-self: stretch;
+  max-width: 100%;
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: color-mix(in srgb, CanvasText 78%, Canvas 22%);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 13px;
+}
+
+.hotkeys-shortcut.empty {
+  color: color-mix(in srgb, CanvasText 52%, Canvas 48%);
+  font-family: inherit;
+}
+
+.hotkeys-actions {
+  display: inline-flex;
+  justify-content: flex-start;
+  justify-self: stretch;
+  gap: 6px;
+}
+
+.hotkeys-action-button {
+  box-sizing: border-box;
+  inline-size: var(--hotkeys-action-button-width);
+  padding: 4px 8px;
+  border-radius: 7px;
+  font-size: 12px;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hotkeys-action-button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.hotkeys-footer {
+  flex-wrap: wrap;
+}
+
+#hotkeysStatus {
+  color: color-mix(in srgb, CanvasText 65%, Canvas 35%);
+  font-size: 13px;
+}

@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "ما يجب تفعيله في about:config"
+  },
+  "aboutConfigStepOpen": {
+    "message": "افتح <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "ابحث عن <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> واضبط القيمة على <code>true</code> إذا كنت تريد استعادة علامات التبويب المثبّتة عند الطلب أيضًا."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "ابحث عن <code>browser.sessionstore.restore_on_demand</code> واضبط القيمة على <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "تعذّر كتم علامات التبويب ذات الصوت: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "كتم علامات التبويب ذات الصوت: $changed$, فشل: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "كتم علامات التبويب ذات الصوت: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "التفريغ التلقائي حسب الوقت"
+  },
+  "autoDiscardSection": {
+    "message": "التفريغ التلقائي"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "تحميل علامات تبويب في النافذة المركّزة"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "مدة عدم نشاط المتصفح قبل الإفراغ"
+  },
+  "checkPeriodMinutes": {
+    "message": "تكرار فحص علامات التبويب"
+  },
+  "checkTabsSection": {
+    "message": "فحص علامات التبويب"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "إلغاء تحميل علامات التبويب في هذه النافذة"
+  },
+  "contextClearAllProtections": {
+    "message": "إزالة الحماية من التفريغ من كل علامات التبويب"
+  },
+  "contextDiscardAllInactive": {
+    "message": "تفريغ كل علامات التبويب غير النشطة"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "تفريغ كل علامات التبويب غير النشطة غير المحمية"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "إفراغ علامات التبويب غير النشطة في هذه النافذة"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "تفريغ علامات التبويب غير النشطة في النوافذ الأخرى"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "إفراغ علامات التبويب غير النشطة غير المحمية في هذه النافذة"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "إفراغ علامات التبويب ذات الصوت في هذه النافذة"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "إفراغ علامات التبويب غير النشطة غير المحمية في النوافذ الأخرى"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "تحميل كل علامات التبويب في هذه النافذة"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "كتم علامات التبويب ذات الصوت في هذه النافذة"
+  },
+  "contextSettingTurnOff": {
+    "message": "إيقاف"
+  },
+  "contextSettingTurnOn": {
+    "message": "تشغيل"
+  },
+  "contextSettings": {
+    "message": "الإعدادات…"
+  },
+  "contextToggleTabProtection": {
+    "message": "تبديل حماية علامة التبويب هذه"
+  },
+  "currentTabProtection": {
+    "message": "عدم تفريغ علامة التبويب هذه"
+  },
+  "currentTabUnprotection": {
+    "message": "السماح بتفريغ علامة التبويب هذه"
+  },
+  "discardAfterMinutes": {
+    "message": "مدة إبقاء علامة التبويب في الذاكرة"
+  },
+  "discardProtectionSection": {
+    "message": "حماية من إفراغ علامات التبويب"
+  },
+  "discardedCount": {
+    "message": "تم تفريغ: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "تم"
+  },
+  "errorDetails": {
+    "message": "خطأ. التفاصيل موجودة في وحدة تحكم الامتداد."
+  },
+  "extensionDescription": {
+    "message": "إسبات متقدم لعلامات التبويب في Firefox بتصميم يضع الخصوصية أولاً."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "معلومات عامة"
+  },
+  "generalInfoParagraph1": {
+    "message": "إسبات متقدم لعلامات التبويب في Firefox بتصميم يضع الخصوصية أولاً."
+  },
+  "generalInfoParagraph2": {
+    "message": "يستخدم الامتداد آلية المتصفح المدمجة لتفريغ علامات التبويب: لا يتم إغلاق علامة التبويب، بل تبقى على شريط علامات التبويب ويتم تحميلها من جديد عند الرجوع إليها."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "التفريغ التلقائي حسب الوقت يفرّغ علامات التبويب التي بقيت غير نشطة لفترة أطول من المدة المحددة لإبقائها في الذاكرة."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "يحدث التفريغ الفعلي عند أقرب فحص تلقائي لعلامات التبويب."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "تمنع حماية علامة تبويب تفريغ تلك العلامة تلقائيًا ويدويًا أثناء جلسة المتصفح الحالية."
+  },
+  "howItWorksHeading": {
+    "message": "الأوضاع الرئيسية"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "يقوم حد علامات التبويب في الذاكرة بعدّ علامات التبويب المحمّلة حاليًا ويفرّغ علامات التبويب غير النشطة القديمة إذا تجاوز عدد علامات التبويب المحمّلة الحد المحدد."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "يؤثر تكرار فحص علامات التبويب في التفريغ التلقائي حسب الوقت وفي حد علامات التبويب المحمّلة."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "الفاصل الأقصر يجعل الامتداد يستجيب بسرعة أكبر؛ والفاصل الأطول يجعل فحوص الخلفية تعمل بمعدل أقل."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "إذا سمح المتصفح للامتداد بالعمل في النوافذ الخاصة، فسيظهر إعداد «عدم تفريغ علامات التبويب الخاصة»."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "إذا لم يُسمح بالوصول إلى النوافذ الخاصة، فلن يستطيع الامتداد رؤية علامات التبويب الخاصة أو إدارتها، وسيخفي هذا الإعداد من الواجهة."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "يتم احتساب علامات التبويب النشطة والمحمية ضمن الحد، لكنها لا تُفرّغ."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "قواعد الحماية لها أولوية على حدّ الألسنة المحمّلة. إذا كان عدد الألسنة المحمّلة المحمية أكبر من الحد المحدد، فقد يبقى عدد من الألسنة محمّلًا أكبر من قيمة الحد."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "تبقى هذه الحماية عند تفعيل أو تعطيل أوضاع الامتداد، لكنها تُعاد ضبطها عند إعادة تشغيل المتصفح."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "يمكن لإفراغ النوافذ والتركيز إفراغ علامات التبويب غير النشطة من النوافذ المصغّرة وبعد أن لا يكون المتصفح في التركيز للمدة المحددة."
+  },
+  "infoMessagePrefix": {
+    "message": "معلومة:"
+  },
+  "infoTab": {
+    "message": "المعلومات"
+  },
+  "interfaceSection": {
+    "message": "الواجهة"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "لا يستطيع الامتداد تفريغ علامة التبويب النشطة في نافذة. إذا كانت عدة نوافذ مفتوحة، فلكل نافذة علامة تبويب نشطة خاصة بها وقد تبقى محمّلة."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "إذا كانت علامة تبويب معلّمة من المتصفح أو امتداد آخر على أنها محمية من التفريغ التلقائي، فإن HiberTab يتجاوزها دائمًا في الأوضاع التلقائية واللطيفة."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "لا يوجد إعداد منفصل لذلك: تُعامل هذه العلامة التقنية كحماية لعلامة التبويب. ويبقى الأمر اليدوي الصارم إجراءً إجباريًا صريحًا من المستخدم."
+  },
+  "limitationsHeading": {
+    "message": "القيود"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "لا يقرأ الامتداد محتوى الصفحات ولا يفحص حقول النماذج: إذا رفض المتصفح تفريغ علامة تبويب، يتذكر الامتداد فقط المعرّف التقني لعلامة التبويب ولا يعيد المحاولة حتى تعود إلى تلك العلامة أو تغلقها أو تعيد تشغيل المتصفح."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "لا يحد الامتداد الذاكرة بالميغابايت. بدلاً من ذلك، يعمل عبر قواعد مفهومة: مدة إبقاء علامة التبويب في الذاكرة وحد علامات التبويب المحمّلة."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "لا يعرض الامتداد قائمة بعلامات التبويب المحمية مع العناوين أو الأسماء، لأنه لا يقرأ عناوين URL أو عناوين علامات التبويب."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "بدلاً من ذلك، يعرض عدد علامات التبويب المحمية ويوفر أوامر لحماية علامة تبويب أو مسح الحماية من جميع علامات التبويب."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "قد ترفض بعض علامات التبويب التفريغ إذا اعتبر المتصفح أن تفريغها غير آمن، مثلًا بسبب beforeunload أو بيانات غير محفوظة أو سلوك خاص للصفحة."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "ينطبق هذا أيضًا على النوافذ المصغّرة أو غير المركّزة: يمكن لـ HiberTab إفراغ علامات التبويب غير النشطة هناك، لكن المتصفح لا يسمح بإفراغ علامة التبويب النشطة في تلك النافذة."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "تم إلغاء تحميل علامات التبويب — بدأ: $started$, فشل: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "تم إلغاء تحميل علامات التبويب — بدأ: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "تعذّر تحميل علامات التبويب: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "تحميل علامات التبويب — بدأ: $started$, فشل: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "تحميل علامات التبويب — بدأ: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "إذا تم تشغيل الأمر من قائمة سياق علامة تبويب، فستبقى علامة التبويب التي فتحت القائمة محمّلة أيضًا."
+  },
+  "manualDiscardHeading": {
+    "message": "التحكم اليدوي"
+  },
+  "manualHardParagraph": {
+    "message": "أمر «تفريغ كل علامات التبويب غير النشطة» هو أمر تفريغ يدوي صارم: يمكنه تفريغ علامات التبويب المثبّتة وذات الصوت والمعلّمة من المتصفح على أنها محمية من التفريغ التلقائي إذا سمح المتصفح بذلك."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "ومع ذلك، لا يلمس علامات التبويب النشطة، أو علامات التبويب التي تم تفريغها بالفعل، أو علامات التبويب الخاصة عندما يكون تفريغها معطلاً، أو علامات التبويب المحمية يدويًا، أو علامات التبويب التي رفض المتصفح تفريغها سابقًا."
+  },
+  "manualSoftParagraph": {
+    "message": "أمر «تفريغ كل علامات التبويب غير النشطة غير المحمية» هو أمر تفريغ يدوي لطيف: يراعي أيضًا إعدادات «الحماية من التفريغ» ويتجاوز دائمًا علامات التبويب التي علّمها المتصفح أو امتداد آخر على أنها محمية من التفريغ التلقائي."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "حد علامات التبويب المحمّلة"
+  },
+  "memoryTabsLimitSection": {
+    "message": "حد علامات التبويب في الذاكرة"
+  },
+  "noAudibleTabsFound": {
+    "message": "لم يتم العثور على علامات تبويب ذات صوت"
+  },
+  "noTabLoadingInWindow": {
+    "message": "لا يوجد تحميل علامات تبويب في هذه النافذة"
+  },
+  "noUnloadedTabsFound": {
+    "message": "لم يتم العثور على علامات تبويب مفرغة"
+  },
+  "offShort": {
+    "message": "إيقاف"
+  },
+  "openFullSettings": {
+    "message": "فتح الإعدادات الكاملة"
+  },
+  "openOptions": {
+    "message": "الإعدادات"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — الإعدادات"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — الإعدادات",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "تعذر حفظ الإعدادات. التفاصيل موجودة في وحدة تحكم الامتداد."
+  },
+  "optionsSubtitle": {
+    "message": "إسبات متقدم لعلامات التبويب في Firefox بتصميم يضع الخصوصية أولاً."
+  },
+  "popupCommandsTab": {
+    "message": "الأوامر"
+  },
+  "popupStatusLoading": {
+    "message": "جارٍ تحميل الحالة…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "إفراغ كل علامات التبويب"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "إفراغ كل علامات التبويب غير المحمية"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "إفراغ علامات تبويب في هذه النافذة"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "إفراغ علامات تبويب في النوافذ الأخرى"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "إفراغ كل علامات التبويب غير المحمية في هذه النافذة"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "إفراغ علامات التبويب ذات الصوت في هذه النافذة"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "إفراغ كل علامات التبويب غير المحمية في النوافذ الأخرى"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "أقسام النافذة المنبثقة"
+  },
+  "privacyHeading": {
+    "message": "الخصوصية"
+  },
+  "privacyNoAllSites": {
+    "message": "لا توجد صلاحية للوصول إلى جميع المواقع."
+  },
+  "privacyNoContent": {
+    "message": "لا وصول إلى محتوى الصفحات أو بيانات المواقع."
+  },
+  "privacyNoContentScripts": {
+    "message": "لا توجد scripts محتوى ولا كود يتم حقنه في الصفحات."
+  },
+  "privacyNoHistory": {
+    "message": "لا وصول إلى سجل المتصفح."
+  },
+  "privacyNoUrls": {
+    "message": "لا وصول إلى عناوين URL أو عناوين علامات التبويب أو أيقونات المواقع."
+  },
+  "privacyParagraph1": {
+    "message": "يستخدم الامتداد الحد الأدنى فقط من الصلاحيات للمؤقتات وقوائم السياق وتخزين الإعدادات."
+  },
+  "privacyParagraph2": {
+    "message": "يعمل الامتداد مع الحالة التقنية لعلامات التبويب، ولا يخزن إلا الإعدادات ومعرّفات علامات التبويب المؤقتة والطوابع الزمنية اللازمة لتفريغ علامات التبويب وحمايتها."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "لا تفرغ الألسنة المستخدمة مؤخرًا"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "عدد الألسنة الحديثة التي تبقى محملة"
+  },
+  "protectionCleared": {
+    "message": "تمت إزالة الحماية"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "إعدادات about:config الموصى بها"
+  },
+  "resetDefaults": {
+    "message": "إعادة التعيين إلى الافتراضي"
+  },
+  "settingsTab": {
+    "message": "الإعدادات"
+  },
+  "showInContextMenu": {
+    "message": "إظهار في قائمة سياق علامة التبويب"
+  },
+  "skipActiveWindowTabs": {
+    "message": "عدم تحرير ألسنة النافذة النشطة من الذاكرة"
+  },
+  "skipAudibleTabs": {
+    "message": "عدم تفريغ علامات التبويب ذات الصوت"
+  },
+  "skipPinnedTabs": {
+    "message": "عدم تفريغ علامات التبويب المثبّتة"
+  },
+  "skipPrivateTabs": {
+    "message": "عدم تفريغ علامات التبويب الخاصة"
+  },
+  "startupHeading": {
+    "message": "تعطيل تحميل علامات التبويب غير النشطة عند بدء المتصفح"
+  },
+  "startupIntroParagraph1": {
+    "message": "إذا كان المتصفح يستعيد العديد من النوافذ وعلامات التبويب عند البدء، فيمكنك تعطيل تحميل علامات التبويب غير النشطة عند البدء من إعدادات المتصفح نفسه."
+  },
+  "startupIntroParagraph2": {
+    "message": "عندها تبقى علامات التبويب غير النشطة في الخلفية على شريط علامات التبويب، لكنها لا تحمّل محتواها حتى تحددها."
+  },
+  "startupLoadingTab": {
+    "message": "تحميل البدء"
+  },
+  "startupRulesHeading": {
+    "message": "كيف يعمل ذلك مع قواعد الامتداد"
+  },
+  "startupRulesParagraph1": {
+    "message": "تظل إعدادات «الحماية من التفريغ» تعمل للتفريغ التلقائي والتفريغ اليدوي اللطيف بعد بدء المتصفح."
+  },
+  "startupRulesParagraph2": {
+    "message": "هي لا تستبدل استعادة علامات التبويب عند الطلب، بل تكملها أثناء الاستخدام العادي للمتصفح."
+  },
+  "startupRulesParagraph3": {
+    "message": "إذا استمر المتصفح في تحميل علامات التبويب غير النشطة عند البدء، فتحقق من هذين التفضيلين في <code>about:config</code> ومن إعدادات استعادة الجلسة السابقة في المتصفح نفسه."
+  },
+  "statsDisabled": {
+    "message": "التفريغ التلقائي: إيقاف، الحد: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "محمّلة $loaded$، مفرّغة $unloaded$، محمية $protected$، الحد: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "فحص علامات التبويب"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "تحميل علامات التبويب قيد التشغيل بالفعل"
+  },
+  "tabLoadingCanceled": {
+    "message": "تم إلغاء تحميل علامات التبويب"
+  },
+  "tabLoadingSection": {
+    "message": "تحميل علامات التبويب"
+  },
+  "tabUnloadingSection": {
+    "message": "إفراغ علامات التبويب غير النشطة"
+  },
+  "tabs100Label": {
+    "message": "100 علامة تبويب"
+  },
+  "tabs10Label": {
+    "message": "10 علامات تبويب"
+  },
+  "tabs150Label": {
+    "message": "150 علامة تبويب"
+  },
+  "tabs15Label": {
+    "message": "15 علامة تبويب"
+  },
+  "tabs200Label": {
+    "message": "200 علامة تبويب"
+  },
+  "tabs20Label": {
+    "message": "20 علامة تبويب"
+  },
+  "tabs300Label": {
+    "message": "300 علامة تبويب"
+  },
+  "tabs30Label": {
+    "message": "30 علامة تبويب"
+  },
+  "tabs400Label": {
+    "message": "400 علامة تبويب"
+  },
+  "tabs40Label": {
+    "message": "40 علامة تبويب"
+  },
+  "tabs500Label": {
+    "message": "500 علامة تبويب"
+  },
+  "tabs50Label": {
+    "message": "50 علامة تبويب"
+  },
+  "tabs600Label": {
+    "message": "600 علامة تبويب"
+  },
+  "tabs60Label": {
+    "message": "60 علامة تبويب"
+  },
+  "tabs700Label": {
+    "message": "700 علامة تبويب"
+  },
+  "tabs70Label": {
+    "message": "70 علامة تبويب"
+  },
+  "tabs80Label": {
+    "message": "80 علامة تبويب"
+  },
+  "tabs90Label": {
+    "message": "90 علامة تبويب"
+  },
+  "tabsCount": {
+    "message": "$count$ علامة تبويب",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "أقسام الإعدادات"
+  },
+  "time10Label": {
+    "message": "10 دقائق"
+  },
+  "time10Menu": {
+    "message": "10 د"
+  },
+  "time15Label": {
+    "message": "15 دقائق"
+  },
+  "time15Menu": {
+    "message": "15 د"
+  },
+  "time1Label": {
+    "message": "1 دقيقة"
+  },
+  "time1Menu": {
+    "message": "1 د"
+  },
+  "time20Label": {
+    "message": "20 دقائق"
+  },
+  "time20Menu": {
+    "message": "20 د"
+  },
+  "time2Label": {
+    "message": "2 دقائق"
+  },
+  "time2Menu": {
+    "message": "2 د"
+  },
+  "time30Label": {
+    "message": "30 دقائق"
+  },
+  "time30Menu": {
+    "message": "30 د"
+  },
+  "time5Label": {
+    "message": "5 دقائق"
+  },
+  "time5Menu": {
+    "message": "5 د"
+  },
+  "time60Label": {
+    "message": "60 دقائق"
+  },
+  "time60Menu": {
+    "message": "60 د"
+  },
+  "timeHalfLabel": {
+    "message": "0.5 دقيقة"
+  },
+  "timeHalfMenu": {
+    "message": "0.5 د"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "إفراغ علامات التبويب غير النشطة في النوافذ المصغّرة"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "إفراغ علامات التبويب غير النشطة عندما لا يكون المتصفح في التركيز"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "لماذا لا يستطيع الامتداد تبديل هذا بنفسه"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "هذه التفضيلات جزء من إعدادات استعادة الجلسة الداخلية في المتصفح."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "لا يستطيع امتداد WebExtension عادي تغيير قيم <code>about:config</code> بحرية، ولا يستطيع التدخل قبل بدء آلية استعادة الجلسة في المتصفح."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "لذلك لا يعرض HiberTab مفتاح تبديل لن يستطيع فعليًا تغيير هذا الإعداد."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "يجب تفعيل الحماية الحقيقية قبل التحميل يدويًا في إعدادات المتصفح. بعد بدء المتصفح، سيواصل الامتداد إدارة تفريغ علامات التبويب وفق قواعده الخاصة."
+  },
+  "windowFocusUnloadSection": {
+    "message": "إفراغ النوافذ والتركيز"
+  },
+  "windowTabsProtection": {
+    "message": "لا تفرغ علامات تبويب في هذه النافذة"
+  },
+  "windowTabsUnprotection": {
+    "message": "السماح بإفراغ علامات تبويب في هذه النافذة"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "إلغاء كتم علامات التبويب المكتومة في هذه النافذة"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "تعذّر إلغاء كتم علامات التبويب المكتومة: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "إلغاء كتم علامات التبويب المكتومة: $changed$, فشل: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "إلغاء كتم علامات التبويب المكتومة: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "لم يتم العثور على علامات تبويب مكتومة في هذه النافذة"
+  },
+  "hotkeysTab": {
+    "message": "مفاتيح الاختصار"
+  },
+  "hotkeysCommandColumn": {
+    "message": "الاسم"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "الاختصار"
+  },
+  "hotkeysNoShortcut": {
+    "message": "غير مضبوط"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "إعدادات الاختصارات غير متاحة في هذا المتصفح."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "إفراغ كل علامات التبويب"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "إفراغ كل علامات التبويب غير المحمية"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "إفراغ علامات التبويب غير النشطة في النافذة المركّزة"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "إفراغ علامات التبويب غير النشطة غير المحمية في النافذة المركّزة"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "إفراغ علامات التبويب ذات الصوت في النافذة المركّزة"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "إفراغ علامات التبويب غير النشطة في النوافذ الأخرى"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "إفراغ علامات التبويب غير النشطة غير المحمية في النوافذ الأخرى"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "تحميل كل علامات التبويب في النافذة المركّزة"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "إلغاء تحميل علامات التبويب في النافذة المركّزة"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "كتم علامات التبويب ذات الصوت في النافذة المركّزة"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "إلغاء كتم علامات التبويب المكتومة في النافذة المركّزة"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "تبديل الحماية من التفريغ لعلامة التبويب هذه"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "تبديل حماية من إفراغ علامات التبويب في النافذة المركّزة"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "مسح حماية من إفراغ علامات التبويب"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "افتح HiberTab الإعدادات"
+  },
+  "hotkeysActionsColumn": {
+    "message": "الإجراءات"
+  },
+  "hotkeysChange": {
+    "message": "تغيير"
+  },
+  "hotkeysClear": {
+    "message": "مسح"
+  },
+  "hotkeysCancel": {
+    "message": "إلغاء"
+  },
+  "hotkeysPressShortcut": {
+    "message": "اضغط اختصارًا جديدًا…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "تم حفظ الاختصار."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "تم مسح الاختصار."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "تحرير الاختصارات غير متاح في هذا المتصفح."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "تعذّر حفظ الاختصار. جرّب اختصارًا آخر."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "اضغط اختصارًا مع Ctrl أو Alt أو Command بالإضافة إلى مفتاح آخر."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "تم إلغاء تغيير الاختصار."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "الأوامر"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "الإعدادات"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "تبديل إفراغ علامات التبويب غير النشطة في النوافذ المصغّرة"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "تبديل تحميل علامات تبويب في النافذة المركّزة"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "تبديل لا تفرغ علامات تبويب"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "تبديل لا تفرغ علامات التبويب ذات الصوت"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "تبديل لا تفرغ علامات تبويب في النافذة النشطة"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "تبديل لا تفرغ علامات تبويب"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "تبديل في قائمة علامة التبويب"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "الأوامر — الاختصار"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "الإعدادات — الاختصار"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "الألسنة المُفرغة"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "لماذا لا يفعل HiberTab ذلك بنفسه"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "يفرّغ HiberTab علامات التبويب عبر آلية التفريغ المدمجة في المتصفح."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "لا يوفّر Firefox لواجهات WebExtensions واجهة API رسمية وآمنة لتنسيق علامات تبويب فردية في شريط علامات التبويب في المتصفح."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "لذلك يجب ضبط مظهر علامات التبويب المفرّغة من خلال ملف السمة المخصص userChrome.css في المتصفح، وليس من خلال الإضافة."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "كيفية تفعيل userChrome.css"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "افتح <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "ابحث عن <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> واضبط القيمة على <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "افتح <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "ابحث عن <code>Profile Folder</code> / <code>مجلد الملف الشخصي</code> وافتح ذلك المجلد."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "أنشئ مجلدًا باسم <code>chrome</code> داخل مجلد الملف الشخصي إذا لم يكن موجودًا."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "أنشئ ملفًا باسم <code>userChrome.css</code> داخل مجلد <code>chrome</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "الصق مثال CSS أدناه."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "أعد تشغيل Firefox أو LibreWolf بالكامل."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "مسارات macOS المعتادة"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "مسارات userChrome.css المعتادة"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "الطريقة الأكثر أمانًا هي فتح مجلد الملف الشخصي الحقيقي من about:support، لأن أسماء الملفات الشخصية تختلف في كل تثبيت."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "مثال CSS"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "يُطبّق تأثير favicon على صورة favicon فقط. ولا يطبّق تأثيرات الفلترة على علامة التبويب كلها."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "مثال CSS لعلامات التبويب المفرّغة"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "كيفية تعطيل التأثيرات التي لا تحتاجها"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "كل كتل CSS مستقلة. لست مضطرًا لاستخدامها كلها."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "لتعطيل كتلة، ضع <code>/*</code> قبلها و<code>*/</code> بعدها. ولتفعيلها مرة أخرى، احذف علامتي التعليق هاتين."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "لا تفعّل كتلة favicon العادية بتدرج الرمادي وكتلة favicon الاختيارية بتدرج الرمادي + العكس في الوقت نفسه. اختر نمط favicon واحدًا."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "الأداء"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "ينبغي أن يكون هذا التأثير خفيفًا لأن الفلتر يقتصر على صورة favicon الصغيرة."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "الترتيب الأقل تكلفة هو: تنسيق النص، إضافة علامة القمر الاختيارية بجانب favicon، وتطبيق تدرج الرمادي على favicon فقط. من الأفضل إبقاء العكس الكامل اختياريًا."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "تجنّب blur والرسوم المتحركة والظلال الكبيرة والفلاتر على علامة التبويب كلها. فهي أعلى تكلفة وليست ضرورية هنا."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "إذا كنت تُبقي مئات علامات التبويب مفتوحة وتريد أخف إعداد، فاترك فقط كتلتي نمط النص ونمط favicon."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "قيد مهم"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css هو تخصيص لملف تعريف المتصفح، وليس جزءًا من HiberTab. قد تغيّر تحديثات Firefox أو LibreWolf محددات علامات التبويب الداخلية، لذلك قد يحتاج CSS إلى تعديل لاحقًا."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "سرعة تحميل الألسنة"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "سريع"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "بطيء"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "يمكن لـ HiberTab تحميل علامات التبويب غير المحمّلة تلقائيًا في النافذة ذات التركيز بعد مهلة قصيرة. ينطبق إعداد سرعة تحميل علامات التبويب على التحميل التلقائي للنافذة ذات التركيز وعلى أمر التحميل اليدوي: يرسل الوضع السريع أوامر إعادة التحميل على دفعات بسرعة، بينما يبدأ الوضع البطيء علامات التبويب بحذر أكبر ويمكن إلغاؤه قبل بدء علامات التبويب المتبقية."
+  },
+  "infoProtectionParagraph": {
+    "message": "يمكن لـ HiberTab حماية علامات التبويب المثبّتة، وعلامات التبويب التي تحتوي على صوت، وعلامات التبويب في النافذة النشطة، وعلامات التبويب المستخدمة مؤخرًا، وعلامات التبويب المحمية يدويًا، وعلامات التبويب الخاصة عند السماح بالوصول إلى النوافذ الخاصة. تتم دائمًا مراعاة علامات التبويب التي يحميها المتصفح في الأوضاع التلقائية واللينة."
+  },
+  "infoManualControlsParagraph": {
+    "message": "يمكن لعناصر التحكم اليدوية تفريغ علامات التبويب أو تحميلها في النافذة الحالية أو النوافذ الأخرى أو جميع النوافذ. يمكن لأوامر الصوت تفريغ علامات التبويب المسموعة أو كتمها أو إلغاء كتم علامات التبويب المكتومة في النافذة الحالية. يمكن للاختصارات تشغيل الأوامر وتبديل إعدادات محددة من دون فتح النافذة المنبثقة."
+  },
+  "infoInterfaceParagraph": {
+    "message": "تحتوي النافذة المنبثقة على تبويبي الأوامر والإعدادات للإجراءات السريعة والخيارات الشائعة. تحتوي صفحة الإعدادات الكاملة على تبويبات الإعدادات والاختصارات والتحميل عند بدء التشغيل ومظهر علامات التبويب غير المحمّلة والمعلومات. يمكن إظهار إدخال HiberTab أو إخفاؤه في قائمة سياق تبويب المتصفح، وتوضح صفحة مظهر علامات التبويب غير المحمّلة كيفية تنسيقها عبر userChrome.css."
+  }
+}

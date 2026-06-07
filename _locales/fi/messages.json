@@ -1,0 +1,924 @@
+{
+  "aboutConfigHeading": {
+    "message": "Mitä ottaa käyttöön about:configissa"
+  },
+  "aboutConfigStepOpen": {
+    "message": "Avaa <code>about:config</code>."
+  },
+  "aboutConfigStepPinnedOnDemand": {
+    "message": "Etsi <code>browser.sessionstore.restore_pinned_tabs_on_demand</code> ja aseta arvoksi <code>true</code>, jos haluat myös kiinnitettyjen välilehtien palautuvan pyynnöstä."
+  },
+  "aboutConfigStepRestoreOnDemand": {
+    "message": "Etsi <code>browser.sessionstore.restore_on_demand</code> ja aseta arvoksi <code>true</code>."
+  },
+  "audibleTabsMuteFailedCount": {
+    "message": "Ei voitu Mykistä ääntä toistavat välilehdet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "audibleTabsMutedAndFailedCount": {
+    "message": "Mykistä ääntä toistavat välilehdet: $changed$, epäonnistui: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "audibleTabsMutedCount": {
+    "message": "Mykistä ääntä toistavat välilehdet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "autoDiscardByTime": {
+    "message": "Automaattinen vapauttaminen muistista ajan perusteella"
+  },
+  "autoDiscardSection": {
+    "message": "Automaattinen vapauttaminen muistista"
+  },
+  "autoLoadFocusedWindowTabs": {
+    "message": "Lataa välilehdet kohdistetussa ikkunassa"
+  },
+  "browserInactiveUnloadAfterMinutes": {
+    "message": "Selaimen passiivisuusaika ennen muistista poistoa"
+  },
+  "checkPeriodMinutes": {
+    "message": "Välilehtien tarkistustiheys"
+  },
+  "checkTabsSection": {
+    "message": "Välilehtien tarkistus"
+  },
+  "contextCancelTabLoadingInWindow": {
+    "message": "Peruuta Välilehtien lataus tässä ikkunassa"
+  },
+  "contextClearAllProtections": {
+    "message": "Poista muistista vapauttamisen suojaus kaikista välilehdistä"
+  },
+  "contextDiscardAllInactive": {
+    "message": "Vapauta muistista kaikki passiiviset välilehdet"
+  },
+  "contextDiscardAllUnprotectedInactive": {
+    "message": "Vapauta muistista kaikki passiiviset suojaamattomat välilehdet"
+  },
+  "contextDiscardInactiveInWindow": {
+    "message": "Poista muistista passiiviset välilehdet tässä ikkunassa"
+  },
+  "contextDiscardOtherWindows": {
+    "message": "Vapauta muistista muiden ikkunoiden passiiviset välilehdet"
+  },
+  "contextDiscardUnprotectedInactiveInWindow": {
+    "message": "Poista muistista passiiviset suojaamattomat välilehdet tässä ikkunassa"
+  },
+  "contextDiscardAudibleTabsInWindow": {
+    "message": "Poista muistista ääntä toistavat välilehdet tässä ikkunassa"
+  },
+  "contextDiscardUnprotectedOtherWindows": {
+    "message": "Poista muistista passiiviset suojaamattomat välilehdet muissa ikkunoissa"
+  },
+  "contextLoadAllTabsInWindow": {
+    "message": "Lataa kaikki välilehdet tässä ikkunassa"
+  },
+  "contextMuteAudibleTabsInWindow": {
+    "message": "Mykistä ääntä toistavat välilehdet tässä ikkunassa"
+  },
+  "contextSettingTurnOff": {
+    "message": "Poista käytöstä"
+  },
+  "contextSettingTurnOn": {
+    "message": "Ota käyttöön"
+  },
+  "contextSettings": {
+    "message": "Asetukset…"
+  },
+  "contextToggleTabProtection": {
+    "message": "Vaihda tämän välilehden suojausta"
+  },
+  "currentTabProtection": {
+    "message": "Älä vapauta tätä välilehteä muistista"
+  },
+  "currentTabUnprotection": {
+    "message": "Salli tämän välilehden vapauttaminen muistista"
+  },
+  "discardAfterMinutes": {
+    "message": "Aika, jonka välilehti pidetään muistissa"
+  },
+  "discardProtectionSection": {
+    "message": "Suojaus välilehtien muistista poistolta"
+  },
+  "discardedCount": {
+    "message": "Vapautettu muistista: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "errorDetails": {
+    "message": "Virhe. Lisätiedot ovat laajennuksen konsolissa."
+  },
+  "extensionDescription": {
+    "message": "Edistynyt välilehtien lepotila Firefoxille yksityisyys edellä suunniteltuna."
+  },
+  "extensionName": {
+    "message": "HiberTab"
+  },
+  "generalInfoHeading": {
+    "message": "Yleiset tiedot"
+  },
+  "generalInfoParagraph1": {
+    "message": "Edistynyt välilehtien lepotila Firefoxille yksityisyys edellä suunniteltuna."
+  },
+  "generalInfoParagraph2": {
+    "message": "Laajennus käyttää selaimen sisäänrakennettua mekanismia välilehtien vapauttamiseen muistista: välilehteä ei suljeta, vaan se pysyy välilehtipalkissa ja latautuu uudelleen, kun palaat siihen."
+  },
+  "howItWorksAutoParagraph": {
+    "message": "Aikaan perustuva automaattinen vapauttaminen muistista vapauttaa muistista välilehdet, jotka ovat olleet passiivisia pidempään kuin valittu aika."
+  },
+  "howItWorksCheckParagraph": {
+    "message": "Varsinainen muistista vapauttaminen tapahtuu seuraavassa automaattisessa välilehtien tarkistuksessa."
+  },
+  "howItWorksCurrentProtectionParagraph": {
+    "message": "Välilehden suojaus estää kyseisen välilehden automaattisen ja manuaalisen vapauttamisen muistista nykyisen selainistunnon aikana."
+  },
+  "howItWorksHeading": {
+    "message": "Päätilat"
+  },
+  "howItWorksLimitParagraph": {
+    "message": "Muistissa olevien välilehtien raja laskee tällä hetkellä ladatut välilehdet ja vapauttaa muistista vanhoja passiivisia välilehtiä, jos ladattujen välilehtien määrä ylittää valitun rajan."
+  },
+  "howItWorksPeriodParagraph": {
+    "message": "Välilehtien tarkistustiheys vaikuttaa sekä aikaan perustuvaan automaattiseen muistista vapauttamiseen että ladattujen välilehtien rajaan."
+  },
+  "howItWorksPeriodTradeoffParagraph": {
+    "message": "Lyhyempi väli saa laajennuksen reagoimaan nopeammin; pidempi väli suorittaa taustatarkistuksia harvemmin."
+  },
+  "howItWorksPrivateAllowedParagraph": {
+    "message": "Jos selain sallii laajennuksen toimia yksityisissä ikkunoissa, näkyviin tulee asetus “Älä vapauta yksityisiä välilehtiä muistista”."
+  },
+  "howItWorksPrivateDeniedParagraph": {
+    "message": "Jos pääsy yksityisiin ikkunoihin ei ole sallittu, laajennus ei voi nähdä tai hallita yksityisiä välilehtiä ja piilottaa tämän asetuksen käyttöliittymästä."
+  },
+  "howItWorksProtectedParagraph": {
+    "message": "Aktiiviset ja suojatut välilehdet lasketaan mukaan rajaan, mutta niitä ei vapauteta muistista."
+  },
+  "howItWorksProtectionPriorityParagraph": {
+    "message": "Suojaussäännöt ovat etusijalla ladattujen välilehtien rajaan nähden. Jos suojattuja ladattuja välilehtiä on enemmän kuin valittu raja, ladattuna voi pysyä enemmän välilehtiä kuin raja-arvo."
+  },
+  "howItWorksSessionProtectionParagraph": {
+    "message": "Tämä suojaus säilyy, kun laajennuksen tiloja otetaan käyttöön tai poistetaan käytöstä, mutta se nollautuu selaimen uudelleenkäynnistyksessä."
+  },
+  "howItWorksWindowFocusUnloadParagraph": {
+    "message": "Ikkuna- ja kohdistuspoisto voi poistaa passiivisia välilehtiä muistista pienennetyistä ikkunoista ja sen jälkeen, kun selain ei ole ollut kohdistettuna valittuun aikaan."
+  },
+  "infoMessagePrefix": {
+    "message": "Tieto:"
+  },
+  "infoTab": {
+    "message": "Tiedot"
+  },
+  "interfaceSection": {
+    "message": "Käyttöliittymä"
+  },
+  "limitationsActiveTabParagraph": {
+    "message": "Laajennus ei voi vapauttaa muistista ikkunan aktiivista välilehteä. Jos useita ikkunoita on auki, jokaisella ikkunalla on oma aktiivinen välilehtensä, ja se voi jäädä ladatuksi."
+  },
+  "limitationsAutoDiscardableParagraph": {
+    "message": "Jos selain tai toinen laajennus on merkinnyt välilehden suojatuksi automaattiselta muistista vapauttamiselta, HiberTab ohittaa sen aina automaattisissa ja pehmeissä tiloissa."
+  },
+  "limitationsAutoDiscardableSettingParagraph": {
+    "message": "Tälle ei ole erillistä asetusta: tätä teknistä merkintää käsitellään välilehden suojauksena. Tiukka manuaalinen komento pysyy käyttäjän nimenomaisena pakotettuna toimintona."
+  },
+  "limitationsHeading": {
+    "message": "Rajoitukset"
+  },
+  "limitationsNoContentParagraph": {
+    "message": "Laajennus ei lue sivujen sisältöä eikä tarkista lomakekenttiä: jos selain kieltäytyy vapauttamasta välilehteä muistista, laajennus muistaa vain välilehden teknisen tunnisteen eikä yritä uudelleen ennen kuin palaat kyseiseen välilehteen, suljet sen tai käynnistät selaimen uudelleen."
+  },
+  "limitationsNoMegabytesParagraph": {
+    "message": "Laajennus ei rajoita muistia megatavuina. Sen sijaan se toimii ymmärrettävillä säännöillä: aika, jonka välilehti pidetään muistissa, ja ladattujen välilehtien raja."
+  },
+  "limitationsNoProtectedListParagraph": {
+    "message": "Laajennus ei näytä suojattujen välilehtien luetteloa osoitteineen tai otsikoineen, koska se ei lue URL-osoitteita tai välilehtien otsikoita."
+  },
+  "limitationsProtectedCountParagraph": {
+    "message": "Sen sijaan se näyttää suojattujen välilehtien määrän ja tarjoaa komennot välilehden suojaamiseen tai suojauksen poistamiseen kaikista välilehdistä."
+  },
+  "limitationsRejectedParagraph": {
+    "message": "Jotkin välilehdet voivat kieltäytyä vapauttamisesta muistista, jos selain katsoo, ettei se ole turvallista, esimerkiksi beforeunloadin, tallentamattomien tietojen tai sivun erityisen käyttäytymisen vuoksi."
+  },
+  "limitationsWindowActiveTabsParagraph": {
+    "message": "Tämä koskee myös pienennettyjä tai kohdistamattomia ikkunoita: HiberTab voi poistaa niissä passiivisia välilehtiä muistista, mutta selain ei salli kyseisen ikkunan aktiivisen välilehden poistamista."
+  },
+  "loadingCanceledStartedAndFailedCount": {
+    "message": "Välilehtien lataus peruttu — aloitettu: $started$, epäonnistui: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingCanceledStartedCount": {
+    "message": "Välilehtien lataus peruttu — aloitettu: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingFailedCount": {
+    "message": "Ei voitu Välilehtien lataus: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedAndFailedCount": {
+    "message": "Välilehtien lataus — aloitettu: $started$, epäonnistui: $failed$",
+    "placeholders": {
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      },
+      "started": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "loadingStartedCount": {
+    "message": "Välilehtien lataus — aloitettu: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "7"
+      }
+    }
+  },
+  "manualClickedTabParagraph": {
+    "message": "Jos komento suoritetaan välilehden kontekstivalikosta, myös valikon avannut välilehti pysyy ladattuna."
+  },
+  "manualDiscardHeading": {
+    "message": "Manuaaliset hallinnat"
+  },
+  "manualHardParagraph": {
+    "message": "Komento “Vapauta muistista kaikki passiiviset välilehdet” on tiukka manuaalinen komento: se voi vapauttaa muistista kiinnitetyt välilehdet, ääntä toistavat välilehdet ja selaimen automaattiselta muistista vapauttamiselta suojatuiksi merkitsemät välilehdet, jos selain sallii sen."
+  },
+  "manualHardSkipsParagraph": {
+    "message": "Se ei silti koske aktiivisiin välilehtiin, jo muistista vapautettuihin välilehtiin, yksityisiin välilehtiin kun yksityinen muistista vapauttaminen on pois käytöstä, käsin suojattuihin välilehtiin tai välilehtiin, joiden vapauttamisen muistista selain on jo hylännyt."
+  },
+  "manualSoftParagraph": {
+    "message": "Komento “Vapauta muistista kaikki passiiviset suojaamattomat välilehdet” on suojausasetuksia noudattava manuaalinen komento: se noudattaa lisäksi “Suojaus muistista vapauttamiselta” -asetuksia ja ohittaa aina välilehdet, jotka selain tai toinen laajennus on merkinnyt suojatuiksi automaattiselta muistista vapauttamiselta."
+  },
+  "maxLoadedTabsLimit": {
+    "message": "Ladattujen välilehtien raja"
+  },
+  "memoryTabsLimitSection": {
+    "message": "Muistissa olevien välilehtien raja"
+  },
+  "noAudibleTabsFound": {
+    "message": "Ääntä toistavia välilehtiä ei löytynyt"
+  },
+  "noTabLoadingInWindow": {
+    "message": "Tässä ikkunassa ei ole välilehtien latausta"
+  },
+  "noUnloadedTabsFound": {
+    "message": "Muistista poistettuja välilehtiä ei löytynyt"
+  },
+  "offShort": {
+    "message": "Pois"
+  },
+  "openFullSettings": {
+    "message": "Avaa täydet asetukset"
+  },
+  "openOptions": {
+    "message": "Asetukset"
+  },
+  "optionsDocumentTitle": {
+    "message": "HiberTab — asetukset"
+  },
+  "optionsDocumentTitleWithVersion": {
+    "message": "HiberTab $version$ — asetukset",
+    "placeholders": {
+      "version": {
+        "content": "$1",
+        "example": "0.5.43"
+      }
+    }
+  },
+  "optionsMainTitle": {
+    "message": "HiberTab"
+  },
+  "optionsSaveError": {
+    "message": "Asetuksia ei voitu tallentaa. Lisätiedot ovat laajennuksen konsolissa."
+  },
+  "optionsSubtitle": {
+    "message": "Edistynyt välilehtien lepotila Firefoxille yksityisyys edellä suunniteltuna."
+  },
+  "popupCommandsTab": {
+    "message": "Komennot"
+  },
+  "popupStatusLoading": {
+    "message": "Ladataan tilaa…"
+  },
+  "popupDiscardAllInactive": {
+    "message": "Poista muistista kaikki välilehdet"
+  },
+  "popupDiscardAllUnprotectedInactive": {
+    "message": "Poista muistista kaikki suojaamattomat välilehdet"
+  },
+  "popupDiscardInactiveInWindow": {
+    "message": "Poista muistista välilehdet tässä ikkunassa"
+  },
+  "popupDiscardOtherWindows": {
+    "message": "Poista muistista välilehdet muissa ikkunoissa"
+  },
+  "popupDiscardUnprotectedInactiveInWindow": {
+    "message": "Poista muistista kaikki suojaamattomat välilehdet tässä ikkunassa"
+  },
+  "popupDiscardAudibleTabsInWindow": {
+    "message": "Poista muistista ääntä toistavat välilehdet tässä ikkunassa"
+  },
+  "popupDiscardUnprotectedOtherWindows": {
+    "message": "Poista muistista kaikki suojaamattomat välilehdet muissa ikkunoissa"
+  },
+  "popupTabsNavigationLabel": {
+    "message": "Ponnahdusikkunan osiot"
+  },
+  "privacyHeading": {
+    "message": "Tietosuoja"
+  },
+  "privacyNoAllSites": {
+    "message": "Ei lupaa käyttää kaikkia sivustoja."
+  },
+  "privacyNoContent": {
+    "message": "Ei pääsyä sivujen sisältöön tai sivustojen tietoihin."
+  },
+  "privacyNoContentScripts": {
+    "message": "Ei sisältöskriptejä eikä sivuille injektoitua koodia."
+  },
+  "privacyNoHistory": {
+    "message": "Ei pääsyä selaushistoriaan."
+  },
+  "privacyNoUrls": {
+    "message": "Ei pääsyä URL-osoitteisiin, välilehtien otsikoihin tai sivustokuvakkeisiin."
+  },
+  "privacyParagraph1": {
+    "message": "Laajennus käyttää vain vähimmäisoikeuksia ajastimiin, kontekstivalikoihin ja asetusten tallennukseen."
+  },
+  "privacyParagraph2": {
+    "message": "Se käsittelee välilehtien teknistä tilaa ja tallentaa vain asetukset, väliaikaiset välilehtitunnisteet ja aikaleimat, joita tarvitaan välilehtien vapauttamiseen muistista ja niiden suojaamiseen."
+  },
+  "protectRecentlyUsedTabs": {
+    "message": "Älä pura äskettäin käytettyjä välilehtiä"
+  },
+  "protectedRecentlyUsedTabs": {
+    "message": "Ladattuna pidettävien viimeaikaisten välilehtien määrä"
+  },
+  "protectionCleared": {
+    "message": "Suojaus poistettu"
+  },
+  "recommendedAboutConfigSettingsLabel": {
+    "message": "Suositellut about:config-asetukset"
+  },
+  "resetDefaults": {
+    "message": "Palauta oletukset"
+  },
+  "settingsTab": {
+    "message": "Asetukset"
+  },
+  "showInContextMenu": {
+    "message": "Näytä välilehden kontekstivalikossa"
+  },
+  "skipActiveWindowTabs": {
+    "message": "Älä vapauta aktiivisen ikkunan välilehtiä muistista"
+  },
+  "skipAudibleTabs": {
+    "message": "Älä vapauta ääntä toistavia välilehtiä muistista"
+  },
+  "skipPinnedTabs": {
+    "message": "Älä vapauta kiinnitettyjä välilehtiä muistista"
+  },
+  "skipPrivateTabs": {
+    "message": "Älä vapauta yksityisiä välilehtiä muistista"
+  },
+  "startupHeading": {
+    "message": "Poista passiivisten välilehtien lataus käytöstä selaimen käynnistyessä"
+  },
+  "startupIntroParagraph1": {
+    "message": "Jos selain palauttaa käynnistyksessä paljon ikkunoita ja välilehtiä, voit poistaa passiivisten välilehtien latauksen käynnistyksessä käytöstä selaimen omista asetuksista."
+  },
+  "startupIntroParagraph2": {
+    "message": "Tällöin taustalla olevat passiiviset välilehdet pysyvät välilehtipalkissa, mutta eivät lataa sisältöään ennen kuin valitset ne."
+  },
+  "startupLoadingTab": {
+    "message": "Käynnistyslataus"
+  },
+  "startupRulesHeading": {
+    "message": "Miten tämä toimii laajennuksen sääntöjen kanssa"
+  },
+  "startupRulesParagraph1": {
+    "message": "Muistista vapauttamisen suojausasetukset toimivat edelleen automaattisessa ja suojausasetuksia noudattavassa manuaalisessa muistista vapauttamisessa selaimen käynnistyksen jälkeen."
+  },
+  "startupRulesParagraph2": {
+    "message": "Ne eivät korvaa välilehtien palautusta pyynnöstä, vaan täydentävät sitä selaimen normaalissa käytössä."
+  },
+  "startupRulesParagraph3": {
+    "message": "Jos selain silti alkaa ladata passiivisia välilehtiä käynnistyessä, tarkista nämä kaksi <code>about:config</code>-asetusta ja selaimen edellisen istunnon palautusasetukset."
+  },
+  "statsDisabled": {
+    "message": "Automaattinen vapauttaminen muistista: pois, Raja: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$1",
+        "example": "Off"
+      }
+    }
+  },
+  "statsEnabled": {
+    "message": "Ladattu $loaded$, Vapautettu muistista $unloaded$, Suojattu $protected$, Raja: $limit$",
+    "placeholders": {
+      "limit": {
+        "content": "$4",
+        "example": "15"
+      },
+      "loaded": {
+        "content": "$1",
+        "example": "12"
+      },
+      "protected": {
+        "content": "$3",
+        "example": "2"
+      },
+      "unloaded": {
+        "content": "$2",
+        "example": "8"
+      }
+    }
+  },
+  "tabCheckingSection": {
+    "message": "Välilehtien tarkistus"
+  },
+  "tabLoadingAlreadyRunning": {
+    "message": "Välilehtien lataus on jo käynnissä"
+  },
+  "tabLoadingCanceled": {
+    "message": "Välilehtien lataus peruttu"
+  },
+  "tabLoadingSection": {
+    "message": "Välilehtien lataus"
+  },
+  "tabUnloadingSection": {
+    "message": "Passiivisten välilehtien muistista poisto"
+  },
+  "tabs100Label": {
+    "message": "100 välilehteä"
+  },
+  "tabs10Label": {
+    "message": "10 välilehteä"
+  },
+  "tabs150Label": {
+    "message": "150 välilehteä"
+  },
+  "tabs15Label": {
+    "message": "15 välilehteä"
+  },
+  "tabs200Label": {
+    "message": "200 välilehteä"
+  },
+  "tabs20Label": {
+    "message": "20 välilehteä"
+  },
+  "tabs300Label": {
+    "message": "300 välilehteä"
+  },
+  "tabs30Label": {
+    "message": "30 välilehteä"
+  },
+  "tabs400Label": {
+    "message": "400 välilehteä"
+  },
+  "tabs40Label": {
+    "message": "40 välilehteä"
+  },
+  "tabs500Label": {
+    "message": "500 välilehteä"
+  },
+  "tabs50Label": {
+    "message": "50 välilehteä"
+  },
+  "tabs600Label": {
+    "message": "600 välilehteä"
+  },
+  "tabs60Label": {
+    "message": "60 välilehteä"
+  },
+  "tabs700Label": {
+    "message": "700 välilehteä"
+  },
+  "tabs70Label": {
+    "message": "70 välilehteä"
+  },
+  "tabs80Label": {
+    "message": "80 välilehteä"
+  },
+  "tabs90Label": {
+    "message": "90 välilehteä"
+  },
+  "tabsCount": {
+    "message": "$count$ välilehteä",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "15"
+      }
+    }
+  },
+  "tabsNavigationLabel": {
+    "message": "Asetusosiot"
+  },
+  "time10Label": {
+    "message": "10 minuuttia"
+  },
+  "time10Menu": {
+    "message": "10 min."
+  },
+  "time15Label": {
+    "message": "15 minuuttia"
+  },
+  "time15Menu": {
+    "message": "15 min."
+  },
+  "time1Label": {
+    "message": "1 minuutti"
+  },
+  "time1Menu": {
+    "message": "1 min."
+  },
+  "time20Label": {
+    "message": "20 minuuttia"
+  },
+  "time20Menu": {
+    "message": "20 min."
+  },
+  "time2Label": {
+    "message": "2 minuuttia"
+  },
+  "time2Menu": {
+    "message": "2 min."
+  },
+  "time30Label": {
+    "message": "30 minuuttia"
+  },
+  "time30Menu": {
+    "message": "30 min."
+  },
+  "time5Label": {
+    "message": "5 minuuttia"
+  },
+  "time5Menu": {
+    "message": "5 min."
+  },
+  "time60Label": {
+    "message": "60 minuuttia"
+  },
+  "time60Menu": {
+    "message": "60 min."
+  },
+  "timeHalfLabel": {
+    "message": "0,5 minuuttia"
+  },
+  "timeHalfMenu": {
+    "message": "0,5 min"
+  },
+  "unloadMinimizedWindowInactiveTabs": {
+    "message": "Poista muistista passiiviset välilehdet pienennetyissä ikkunoissa"
+  },
+  "unloadWhenBrowserInactive": {
+    "message": "Poista muistista passiiviset välilehdet kun selain ei ole kohdistettu"
+  },
+  "whyNotInExtensionHeading": {
+    "message": "Miksi laajennus ei voi muuttaa tätä itse"
+  },
+  "whyNotInExtensionParagraph1": {
+    "message": "Nämä asetukset kuuluvat selaimen sisäisiin istunnon palautusasetuksiin."
+  },
+  "whyNotInExtensionParagraph2": {
+    "message": "Tavallinen WebExtension ei voi vapaasti muuttaa <code>about:config</code>-arvoja eikä puuttua toimintaan ennen kuin selaimen istunnon palautusmekanismi käynnistyy."
+  },
+  "whyNotInExtensionParagraph3": {
+    "message": "Siksi HiberTab ei näytä kytkintä, joka ei oikeasti pystyisi muuttamaan tätä asetusta."
+  },
+  "whyNotInExtensionParagraph4": {
+    "message": "Todellinen suoja ennen latausta on otettava käyttöön manuaalisesti selaimen asetuksissa. Selaimen käynnistyttyä laajennus jatkaa välilehtien muistista vapauttamisen hallintaa omien sääntöjensä mukaan."
+  },
+  "windowFocusUnloadSection": {
+    "message": "Ikkuna- ja kohdistuspoisto"
+  },
+  "windowTabsProtection": {
+    "message": "Älä poista muistista välilehdet tässä ikkunassa"
+  },
+  "windowTabsUnprotection": {
+    "message": "Salli muistista poisto välilehdet tässä ikkunassa"
+  },
+  "contextUnmuteMutedTabsInWindow": {
+    "message": "Poista mykistys mykistetyt välilehdet tässä ikkunassa"
+  },
+  "mutedTabsUnmuteFailedCount": {
+    "message": "Ei voitu Poista mykistys mykistetyt välilehdet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "mutedTabsUnmutedAndFailedCount": {
+    "message": "Poista mykistys mykistetyt välilehdet: $changed$, epäonnistui: $failed$",
+    "placeholders": {
+      "changed": {
+        "content": "$1",
+        "example": "3"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "mutedTabsUnmutedCount": {
+    "message": "Poista mykistys mykistetyt välilehdet: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "noMutedTabsFound": {
+    "message": "Tässä ikkunassa ei ole mykistettyjä välilehtiä"
+  },
+  "hotkeysTab": {
+    "message": "Pikanäppäimet"
+  },
+  "hotkeysCommandColumn": {
+    "message": "Nimi"
+  },
+  "hotkeysShortcutColumn": {
+    "message": "Pikanäppäin"
+  },
+  "hotkeysNoShortcut": {
+    "message": "Ei asetettu"
+  },
+  "hotkeysShortcutSettingsUnavailable": {
+    "message": "Pikanäppäinasetukset eivät ole käytettävissä tässä selaimessa."
+  },
+  "hotkeyCommandDiscardAllInactive": {
+    "message": "Poista muistista kaikki välilehdet"
+  },
+  "hotkeyCommandDiscardAllUnprotectedInactive": {
+    "message": "Poista muistista kaikki suojaamattomat välilehdet"
+  },
+  "hotkeyCommandDiscardInactiveInWindow": {
+    "message": "Poista muistista passiiviset välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandDiscardUnprotectedInactiveInWindow": {
+    "message": "Poista muistista passiiviset suojaamattomat välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandDiscardAudibleTabsInWindow": {
+    "message": "Poista muistista ääntä toistavat välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandDiscardOtherWindows": {
+    "message": "Poista muistista passiiviset välilehdet muissa ikkunoissa"
+  },
+  "hotkeyCommandDiscardUnprotectedOtherWindows": {
+    "message": "Poista muistista passiiviset suojaamattomat välilehdet muissa ikkunoissa"
+  },
+  "hotkeyCommandLoadAllTabsInWindow": {
+    "message": "Lataa kaikki välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandCancelTabLoadingInWindow": {
+    "message": "Peruuta Välilehtien lataus kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandMuteAudibleTabsInWindow": {
+    "message": "Mykistä ääntä toistavat välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandUnmuteMutedTabsInWindow": {
+    "message": "Poista mykistys mykistetyt välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandToggleCurrentTabProtection": {
+    "message": "Vaihda tämän välilehden vapautussuojausta"
+  },
+  "hotkeyCommandToggleWindowTabsProtection": {
+    "message": "Vaihda Suojaus välilehtien muistista poistolta kohdistetussa ikkunassa"
+  },
+  "hotkeyCommandClearAllTabProtections": {
+    "message": "Tyhjennä Suojaus välilehtien muistista poistolta"
+  },
+  "hotkeyCommandOpenOptions": {
+    "message": "Avaa HiberTab Asetukset"
+  },
+  "hotkeysActionsColumn": {
+    "message": "Toiminnot"
+  },
+  "hotkeysChange": {
+    "message": "Muuta"
+  },
+  "hotkeysClear": {
+    "message": "Tyhjennä"
+  },
+  "hotkeysCancel": {
+    "message": "Peruuta"
+  },
+  "hotkeysPressShortcut": {
+    "message": "Paina uutta pikanäppäintä…"
+  },
+  "hotkeysShortcutSaved": {
+    "message": "Pikanäppäin tallennettu."
+  },
+  "hotkeysShortcutCleared": {
+    "message": "Pikanäppäin tyhjennetty."
+  },
+  "hotkeysShortcutUpdateUnavailable": {
+    "message": "Pikanäppäinten muokkaus ei ole käytettävissä tässä selaimessa."
+  },
+  "hotkeysShortcutUpdateFailed": {
+    "message": "Pikanäppäintä ei voitu tallentaa. Kokeile toista."
+  },
+  "hotkeysShortcutInvalid": {
+    "message": "Paina pikanäppäintä, jossa on Ctrl, Alt tai Command ja toinen näppäin."
+  },
+  "hotkeysCaptureCanceled": {
+    "message": "Pikanäppäimen muutos peruttu."
+  },
+  "hotkeysCommandsGroup": {
+    "message": "Komennot"
+  },
+  "hotkeysSettingsGroup": {
+    "message": "Asetukset"
+  },
+  "hotkeySettingToggleUnloadMinimizedWindowInactiveTabs": {
+    "message": "Vaihda Poista muistista passiiviset välilehdet pienennetyissä ikkunoissa"
+  },
+  "hotkeySettingToggleAutoLoadFocusedWindowTabs": {
+    "message": "Vaihda Lataa välilehdet kohdistetussa ikkunassa"
+  },
+  "hotkeySettingToggleSkipPinnedTabs": {
+    "message": "Vaihda Älä poista muistista välilehdet"
+  },
+  "hotkeySettingToggleSkipAudibleTabs": {
+    "message": "Vaihda Älä poista muistista ääntä toistavat välilehdet"
+  },
+  "hotkeySettingToggleSkipActiveWindowTabs": {
+    "message": "Vaihda Älä poista muistista välilehdet aktiivisessa ikkunassa"
+  },
+  "hotkeySettingToggleSkipPrivateTabs": {
+    "message": "Vaihda Älä poista muistista välilehdet"
+  },
+  "hotkeySettingToggleShowInContextMenu": {
+    "message": "Vaihda välilehden pikavalikossa"
+  },
+  "hotkeysCommandsTableLabel": {
+    "message": "Komennot — Pikanäppäin"
+  },
+  "hotkeysSettingsTableLabel": {
+    "message": "Asetukset — Pikanäppäin"
+  },
+  "unloadedTabAppearanceTab": {
+    "message": "Puretut välilehdet"
+  },
+  "unloadedTabAppearanceWhyHeading": {
+    "message": "Miksi HiberTab ei tee tätä itse"
+  },
+  "unloadedTabAppearanceWhyParagraph1": {
+    "message": "HiberTab poistaa välilehtiä muistista selaimen sisäisen hylkäysmekanismin kautta."
+  },
+  "unloadedTabAppearanceWhyParagraph2": {
+    "message": "Firefox ei tarjoa WebExtensions-laajennuksille turvallista virallista APIa yksittäisten välilehtien tyylittelyyn selaimen välilehtipalkissa."
+  },
+  "unloadedTabAppearanceWhyParagraph3": {
+    "message": "Siksi muistista poistettujen välilehtien ulkoasu täytyy määrittää selaimen mukautetun userChrome.css-teematiedoston kautta, ei laajennuksen kautta."
+  },
+  "unloadedTabAppearanceEnableHeading": {
+    "message": "userChrome.css-tiedoston käyttöönotto"
+  },
+  "unloadedTabAppearanceStepOpenConfig": {
+    "message": "Avaa <code>about:config</code>."
+  },
+  "unloadedTabAppearanceStepEnablePref": {
+    "message": "Etsi <code>toolkit.legacyUserProfileCustomizations.stylesheets</code> ja aseta arvoksi <code>true</code>."
+  },
+  "unloadedTabAppearanceStepOpenSupport": {
+    "message": "Avaa <code>about:support</code>."
+  },
+  "unloadedTabAppearanceStepOpenProfile": {
+    "message": "Etsi <code>Profile Folder</code> / <code>Profiilikansio</code> ja avaa kyseinen kansio."
+  },
+  "unloadedTabAppearanceStepCreateChrome": {
+    "message": "Luo profiilikansioon kansio nimeltä <code>chrome</code>, jos sitä ei vielä ole."
+  },
+  "unloadedTabAppearanceStepCreateFile": {
+    "message": "Luo <code>chrome</code>-kansioon tiedosto nimeltä <code>userChrome.css</code>."
+  },
+  "unloadedTabAppearanceStepPasteCss": {
+    "message": "Liitä alla oleva CSS-esimerkki."
+  },
+  "unloadedTabAppearanceStepRestart": {
+    "message": "Käynnistä Firefox tai LibreWolf kokonaan uudelleen."
+  },
+  "unloadedTabAppearancePathsHeading": {
+    "message": "Tyypilliset macOS-polut"
+  },
+  "unloadedTabAppearancePathsLabel": {
+    "message": "Tyypilliset userChrome.css-polut"
+  },
+  "unloadedTabAppearancePathsParagraph": {
+    "message": "Turvallisin tapa on edelleen avata oikea profiilikansio about:support-sivulta, koska profiilien nimet vaihtelevat asennuksittain."
+  },
+  "unloadedTabAppearanceCssHeading": {
+    "message": "CSS-esimerkki"
+  },
+  "unloadedTabAppearanceCssParagraph": {
+    "message": "Favicon-tehoste kohdistuu vain favicon-kuvaan. Se ei lisää suodatintehosteita koko välilehteen."
+  },
+  "unloadedTabAppearanceCssLabel": {
+    "message": "CSS-esimerkki muistista poistetuille välilehdille"
+  },
+  "unloadedTabAppearanceOptionalHeading": {
+    "message": "Tarpeettomien tehosteiden poistaminen käytöstä"
+  },
+  "unloadedTabAppearanceOptionalParagraph1": {
+    "message": "Kaikki CSS-lohkot ovat riippumattomia. Sinun ei tarvitse käyttää niitä kaikkia."
+  },
+  "unloadedTabAppearanceOptionalParagraph2": {
+    "message": "Voit poistaa lohkon käytöstä lisäämällä <code>/*</code> sen eteen ja <code>*/</code> sen perään. Ota se takaisin käyttöön poistamalla nämä kaksi kommenttimerkintää."
+  },
+  "unloadedTabAppearanceOptionalParagraph3": {
+    "message": "Älä ota käyttöön samaan aikaan tavallista harmaasävyistä favicon-lohkoa ja valinnaista harmaasävy + kääntö -favicon-lohkoa. Valitse yksi favicon-tyyli."
+  },
+  "unloadedTabAppearancePerformanceHeading": {
+    "message": "Suorituskyky"
+  },
+  "unloadedTabAppearancePerformanceParagraph1": {
+    "message": "Tehosteen pitäisi olla kevyt, koska suodatin rajoittuu pieneen favicon-kuvaan."
+  },
+  "unloadedTabAppearancePerformanceParagraph2": {
+    "message": "Kevyin järjestys on: tyylittele teksti, lisää valinnainen kuumerkki faviconin viereen ja käytä harmaasävyä vain faviconissa. Täysi kääntö kannattaa jättää valinnaiseksi."
+  },
+  "unloadedTabAppearancePerformanceParagraph3": {
+    "message": "Vältä sumennusta, animaatioita, suuria varjoja ja koko välilehteen kohdistuvia suodattimia. Ne ovat raskaampia eikä niitä tarvita tässä."
+  },
+  "unloadedTabAppearancePerformanceParagraph4": {
+    "message": "Jos pidät satoja välilehtiä auki ja haluat kevyimmän asetuksen, jätä vain tekstityylin ja favicon-tyylin lohkot."
+  },
+  "unloadedTabAppearanceWarningHeading": {
+    "message": "Tärkeä rajoitus"
+  },
+  "unloadedTabAppearanceWarningParagraph": {
+    "message": "userChrome.css on selainprofiilin mukautus, ei osa HiberTabia. Firefoxin tai LibreWolfin päivitykset voivat muuttaa sisäisiä välilehtivalitsimia, joten CSS voi vaatia myöhemmin säätöä."
+  },
+  "tabLoadingSpeedProfile": {
+    "message": "Välilehtien latausnopeus"
+  },
+  "tabLoadingSpeedFast": {
+    "message": "Nopea"
+  },
+  "tabLoadingSpeedSlow": {
+    "message": "Hidas"
+  },
+  "infoTabLoadingParagraph": {
+    "message": "HiberTab voi ladata puretut välilehdet automaattisesti aktiiviseen ikkunaan lyhyen viiveen jälkeen. Välilehtien latausnopeuden asetus koskee sekä aktiivisen ikkunan automaattista latausta että manuaalista latauskomentoa: nopea tila lähettää uudelleenlatauskomennot nopeasti erissä, kun taas hidas tila käynnistää välilehdet varovaisemmin ja voidaan peruuttaa ennen kuin loput välilehdet käynnistetään."
+  },
+  "infoProtectionParagraph": {
+    "message": "HiberTab voi suojata kiinnitetyt välilehdet, ääntä toistavat välilehdet, aktiivisen ikkunan välilehdet, äskettäin käytetyt välilehdet, käsin suojatut välilehdet ja yksityiset välilehdet, kun pääsy yksityisiin ikkunoihin on sallittu. Selaimen suojaamia välilehtiä kunnioitetaan aina automaattisissa ja pehmeissä tiloissa."
+  },
+  "infoManualControlsParagraph": {
+    "message": "Manuaalisilla komennoilla voi purkaa tai ladata välilehtiä nykyisessä ikkunassa, muissa ikkunoissa tai kaikissa ikkunoissa. Äänikomennot voivat purkaa ääntä toistavia välilehtiä, mykistää niitä tai poistaa mykistyksen nykyisen ikkunan mykistetyiltä välilehdiltä. Pikanäppäimet voivat suorittaa komentoja ja vaihtaa valittuja asetuksia avaamatta ponnahdusikkunaa."
+  },
+  "infoInterfaceParagraph": {
+    "message": "Ponnahdusikkunassa on Komennot- ja Asetukset-välilehdet nopeita toimintoja ja usein käytettyjä asetuksia varten. Täysi asetussivu sisältää välilehdet Asetukset, Pikanäppäimet, Käynnistyksen lataus, Purettujen välilehtien näkymä ja Tiedot. HiberTab-merkintä selaimen välilehden kontekstivalikossa voidaan näyttää tai piilottaa, ja purettujen välilehtien näkymä selittää, miten niitä voi tyylitellä userChrome.css-tiedostolla."
+  }
+}
