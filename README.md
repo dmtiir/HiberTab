@@ -47,7 +47,7 @@ The full settings page contains separate tabs for:
 - **Settings** — automatic unloading, loaded-tab limit, focused-window loading, tab check frequency, protection options, and interface preferences;
 - **Hotkeys** — browser-native extension shortcuts for commands and supported toggle settings;
 - **Startup loading** — Firefox startup/session-restore loading notes and related browser preferences;
-- **Unloaded tab view** — optional `userChrome.css` instructions for marking unloaded tabs in the native tab strip;
+- **Unloaded tab view** — an optional settings-page guide for marking unloaded tabs through browser UI customization;
 - **Information** — general extension information.
 
 The tab context menu provides quick manual unload commands, tab and window protection controls, focused-window tab loading commands, selected settings shortcuts, and direct access to the extension settings. If you prefer a cleaner browser tab menu, you can disable the HiberTab context-menu entry with **Show in the tab context menu** in the full settings page. Disabling it does not remove the toolbar popup, full settings page, hotkeys, or automatic rules.
@@ -262,86 +262,14 @@ After Firefox has started, HiberTab applies its own unloading rules, focused-win
 - The extension does not show protected-tab lists with URLs or titles because it does not read URLs or tab titles.
 - The extension does not limit memory in megabytes. It uses understandable rules: time in memory and loaded-tab count.
 - Startup session-restore loading is controlled by the browser, not by this extension. See **Browser startup loading** for the related Firefox settings.
-- HiberTab does not draw custom markers on native Firefox tabs. Firefox does not provide a low-permission WebExtension API for per-tab visual markers in the native tab strip.
+- HiberTab cannot change the appearance of individual unloaded tabs in the native Firefox tab strip through the extension itself. Firefox does not provide a low-permission WebExtension API for per-tab native tab styling, and workarounds such as changing titles/favicons or injecting page scripts would conflict with HiberTab's privacy-first design. Advanced users can still style unloaded tabs through browser UI themes such as `userChrome.css`; the full settings page includes an optional **Unloaded tab view** guide.
 
 
-### Optional native tab-strip marker with userChrome.css
+### Optional unloaded-tab appearance guide
 
-HiberTab intentionally does not modify the native Firefox tab strip.
+HiberTab includes an **Unloaded tab view** page in the full settings for users who want a visual marker for unloaded tabs.
 
-Adding a marker from the extension itself would require changing page titles/favicons or injecting scripts into pages. That would conflict with the extension's low-permission privacy model.
-
-Advanced Firefox/LibreWolf users can add a visual marker with `userChrome.css`. This is a browser UI customization, not a HiberTab setting. It requires enabling Firefox userChrome customization and may need adjustment after browser UI changes.
-
-Example: dim unloaded-tab text, make the favicon grayscale, and show a small moon marker to the right of the favicon:
-
-```css
-/* HiberTab / Unloaded tab appearance
-   Put this file here:
-   <Firefox profile>/chrome/userChrome.css
-
-   Every block below is optional.
-   Do not enable two different favicon blocks at the same time.
-*/
-
-/* 1. Unloaded tab text: dimmer + italic */
-.tabbrowser-tab[pending] {
-  --hibertab-unloaded-tab-color: color-mix(in srgb, currentColor 55%, transparent);
-  --hibertab-unloaded-moon-color: color-mix(in srgb, currentColor 52%, black);
-}
-
-.tabbrowser-tab[pending] .tab-label-container {
-  color: var(--hibertab-unloaded-tab-color) !important;
-  font-style: italic !important;
-}
-
-.tabbrowser-tab[pending] .tab-label {
-  color: currentColor !important;
-  font-style: inherit !important;
-}
-
-/* 2. Favicon only: black-and-white + dim
-   Default lightweight variant.
-*/
-.tabbrowser-tab[pending] .tab-icon-image,
-.tab-icon-image[pending] {
-  filter: grayscale(1) !important;
-  opacity: 0.58 !important;
-}
-
-/* 3. Optional moon mark to the right of the favicon */
-.tabbrowser-tab[pending] .tab-icon-stack {
-  position: relative !important;
-  overflow: visible !important;
-  margin-inline-end: 10px !important;
-}
-
-.tabbrowser-tab[pending] .tab-icon-stack::after {
-  content: "☾";
-  position: absolute !important;
-  top: -6px;
-  inset-inline-start: 16px;
-  z-index: 2;
-  pointer-events: none;
-  font-size: 10px;
-  line-height: 1;
-  font-style: normal;
-  color: var(--hibertab-unloaded-moon-color);
-}
-
-/* 4. Optional stronger favicon variant: black-and-white + full invert.
-   Use this instead of block 2, not together with block 2.
-*/
-/*
-.tabbrowser-tab[pending] .tab-icon-image,
-.tab-icon-image[pending] {
-  filter: grayscale(1) invert(1) contrast(0.95) !important;
-  opacity: 0.68 !important;
-}
-*/
-```
-
-If you already use a custom Firefox UI theme or an existing `userChrome.css`, do not replace your existing file. Add the CSS block above to the end of your existing `userChrome.css`, or import a separate file from there.
+That guide uses Firefox/LibreWolf browser UI customization through a custom browser theme file such as `userChrome.css`. It is not part of the extension runtime, does not require additional HiberTab permissions, and may need adjustment after browser UI changes.
 
 ### Active tab limitation
 

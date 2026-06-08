@@ -2,7 +2,7 @@
 
 var HiberTab = globalThis.HiberTab || (globalThis.HiberTab = {});
 
-HiberTab.VERSION = "1.0.1";
+HiberTab.VERSION = "1.0.2";
 
 HiberTab.MIN_LOADED_TABS_LIMIT = 1;
 HiberTab.MAX_LOADED_TABS_LIMIT = 9999;
