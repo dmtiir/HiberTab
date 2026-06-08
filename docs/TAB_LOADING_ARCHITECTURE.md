@@ -133,7 +133,6 @@ Cancel is enabled only when the active task belongs to the focused target window
 Minimized-window unloading must not depend only on the periodic alarm. The browser API exposes window state values such as `minimized`, but there is no dedicated WebExtensions minimized-state event in the current event model. Therefore the extension uses an event-assisted scan:
 
 - schedule a short delayed scan after window focus changes;
-- schedule a scan after window bounds changes when the browser exposes `windows.onBoundsChanged`;
 - schedule a scan on startup/install and when the minimized-window setting is enabled;
 - keep the periodic alarm as a fallback.
 

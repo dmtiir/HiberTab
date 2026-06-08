@@ -133,12 +133,6 @@ browser.windows.onFocusChanged.addListener((windowId) => {
 });
 
 
-if (browser.windows && browser.windows.onBoundsChanged) {
-  browser.windows.onBoundsChanged.addListener((_windowInfo) => {
-    HiberTab.enqueueOperation(() => HiberTab.scheduleMinimizedWindowInactiveDiscard("bounds-changed")).catch(HiberTab.logError);
-  });
-}
-
 browser.menus.onClicked.addListener((info, tab) => {
   if (info && info.menuItemId === HiberTab.MENU.CANCEL_TAB_LOADING_IN_WINDOW) {
     HiberTab.handleMenuClickedWithoutQueue(info, tab).catch(HiberTab.logError);

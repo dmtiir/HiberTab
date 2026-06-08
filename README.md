@@ -52,7 +52,23 @@ The full settings page contains separate tabs for:
 
 The tab context menu provides quick manual unload commands, tab and window protection controls, focused-window tab loading commands, selected settings shortcuts, and direct access to the extension settings. If you prefer a cleaner browser tab menu, you can disable the HiberTab context-menu entry with **Show in the tab context menu** in the full settings page. Disabling it does not remove the toolbar popup, full settings page, hotkeys, or automatic rules.
 
-![HiberTab settings page](docs/screenshots/settings.png)
+## Screenshots
+
+### Popup commands
+
+![HiberTab popup commands](docs/screenshots/popup-commands.png)
+
+### Popup settings
+
+![HiberTab popup settings](docs/screenshots/popup-settings.png)
+
+### Full settings
+
+![HiberTab full settings](docs/screenshots/settings.png)
+
+### Tab context menu
+
+![HiberTab tab context menu](docs/screenshots/context-menu.png)
 
 
 ## Compatibility
